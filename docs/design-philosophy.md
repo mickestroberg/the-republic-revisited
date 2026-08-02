@@ -33,11 +33,17 @@ The project therefore uses the following chain:
 ```text
 Empirical finding
     ↓
+Interpretation and scope
+    ↓
 Functional consequence
+    +
+Explicit normative commitment
+    ↓
+Conditional design implication
     ↓
 Design principle
     ↓
-Institutional mechanism
+Competing institutional mechanisms
     ↓
 Prototype
     ↓
@@ -47,9 +53,12 @@ Evaluation
 Example:
 
 - **Finding:** Public disagreement can trigger identity defence and conformity.
+- **Interpretation and scope:** In specified public settings, reputational or identity pressures may suppress warranted revision or minority information.
 - **Functional consequence:** Valuable minority information may disappear before it is evaluated.
+- **Normative commitment:** A legitimate and corrigible process should preserve participants' ability to form and express independent judgements.
+- **Design implication:** The process should protect an independent contribution stage when conformity risk is material.
 - **Design principle:** Preserve independent judgement before social influence begins.
-- **Mechanism:** Private initial estimates, anonymous dissent channels, and documented opinion change.
+- **Competing mechanisms:** Private initial estimates, anonymous dissent channels, and documented opinion change.
 - **Prototype:** A deliberative process that records pre-deliberation and post-deliberation judgements separately.
 - **Evaluation:** Compare accuracy, learning, legitimacy, and minority-information retention across process designs.
 

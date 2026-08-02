@@ -16,6 +16,8 @@ Deliverables:
 
 ## Phase 0 — Conceptual framework
 
+**Status:** Stable draft; reviewed as ready for Phase I.
+
 Purpose:
 
 - define the object of study;
@@ -27,6 +29,15 @@ Purpose:
 Primary deliverable:
 
 - a stable conceptual framework for later research.
+
+Completed outputs:
+
+- [`conceptual-framework.md`](conceptual-framework.md);
+- [`normative-minimum.md`](normative-minimum.md);
+- [`evidence-protocol.md`](evidence-protocol.md);
+- revised [`terminology.md`](terminology.md);
+- [`decisions/`](decisions/) records;
+- and the [`Phase 0 review`](../reviews/phase-0-review.md).
 
 ## Phase I — Human nature as institutional material
 

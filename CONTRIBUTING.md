@@ -22,12 +22,16 @@ Discussion outside the repository may occur in other languages.
 Contributors should distinguish among:
 
 1. empirical findings;
-2. interpretations of those findings;
+2. theoretical claims and interpretations of those findings;
 3. normative commitments;
 4. design implications;
-5. speculative proposals.
+5. design hypotheses;
+6. analogies;
+7. speculation.
 
 These categories may interact, but they should not be presented as interchangeable.
+
+The definitions and rules for inferential transitions are in [`docs/evidence-protocol.md`](docs/evidence-protocol.md).
 
 ### Cite claims
 
@@ -49,6 +53,8 @@ Where possible, use the following provisional scale:
 - **B — Strong but conditional:** Well supported, with known scope conditions.
 - **C — Plausible and contested:** Meaningful evidence exists, but interpretation or generality remains disputed.
 - **D — Exploratory:** Speculative, metaphorical, or insufficiently tested.
+
+Grades attach to exact empirical, theoretical, or interpretive claims within stated scope conditions—not to papers, authors, fields, normative claims, or analogies. Follow the assignment and revision procedure in [`docs/evidence-protocol.md`](docs/evidence-protocol.md).
 
 ### Preserve competing hypotheses
 

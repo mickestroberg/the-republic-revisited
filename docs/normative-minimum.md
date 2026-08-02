@@ -133,7 +133,7 @@ These questions cannot be removed by definition and should enter later normative
 
 The proposed minimum draws from several traditions rather than claiming a single foundation:
 
-- United Nations, [*Universal Declaration of Human Rights*](https://www.ohchr.org/en/human-rights/universal-declaration/translations/english) (1948), especially equal dignity, non-discrimination, security, freedoms, participation, and remedy.
+- United Nations, [*Universal Declaration of Human Rights*](https://www.ohchr.org/en/UDHR/Documents/60UDHR/DECLARATION.pdf) (1948), especially equal dignity, non-discrimination, security, freedoms, participation, and remedy.
 - John Rawls, *Political Liberalism*, expanded ed. (Columbia University Press, 2005), on free and equal citizens, reasonable pluralism, and public justification.
 - Philip Pettit, [*Republicanism: A Theory of Freedom and Government*](https://doi.org/10.1093/0198296428.001.0001) (Oxford University Press, 1997/1999), on non-domination and contestable power.
 - Jürgen Habermas, *Between Facts and Norms* (MIT Press, 1996), on rights, democratic law-making, and communicative legitimacy.

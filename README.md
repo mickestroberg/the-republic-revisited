@@ -35,7 +35,9 @@ The purpose of bio-inspired institutional design is therefore twofold:
 
 The project does not begin by attempting to design an entire state.
 
-Its initial object is the **collective judgement process**: the process through which dispersed knowledge, experience, interests, values, and perspectives are transformed into shared understanding, legitimate decisions, and coordinated action.
+Its initial object is **institutionally structured collective judgement, decision-making, and coordinated action**: the connected processes through which dispersed knowledge, experience, interests, values, and perspectives contribute to assessments, consequential choices, and implementation.
+
+Phase 0 distinguishes the three functions because a well-supported judgement does not by itself determine a legitimate decision, and a legitimate decision does not guarantee effective or just coordination. See the [`conceptual framework`](docs/conceptual-framework.md) for the full definitions and open alternatives.
 
 The project distinguishes four problems that are often conflated:
 
@@ -59,13 +61,13 @@ Interaction patterns
         ↓
 Collective emergence
         ↓
-Design principles
-        ↓
-Institutional mechanisms
-        ↓
-Competing prototypes
-        ↓
-Evaluation and revision
+Empirical findings and interpretations ──┐
+                                         ├─→ Conditional design implications
+Explicit normative commitments ─────────┘
+                                                    ↓
+                                      Competing mechanisms and prototypes
+                                                    ↓
+                                         Evaluation and revision
 ```
 
 This sequence is intended to prevent a common failure in political thought: beginning with a desired institution and searching afterwards for arguments to support it.
@@ -133,16 +135,21 @@ The project is committed to the following principles:
 ## Repository map
 
 - [`docs/`](docs/) — vision, methodology, roadmap, research questions, terminology, and design philosophy.
+- [`docs/conceptual-framework.md`](docs/conceptual-framework.md) — the Phase 0 object of study, analytical levels, performance dimensions, and inferential boundaries.
+- [`docs/normative-minimum.md`](docs/normative-minimum.md) — provisional minimum conditions for candidate institutions.
+- [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
+- [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
+- [`reviews/phase-0-review.md`](reviews/phase-0-review.md) — coherence review and readiness assessment for Phase I.
 
 ## Current status
 
-This repository is at **Milestone 1 / version 0.1**.
+This repository has completed **Phase 0 as a stable draft** and is ready to begin Phase I under the controls in the [`Phase 0 review`](reviews/phase-0-review.md).
 
-At this stage, the project has established its purpose, scope, methodology, terminology, research structure, and initial roadmap. It has not endorsed a final institutional model.
+The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, and initial roadmap. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 
 ## Contributing
 

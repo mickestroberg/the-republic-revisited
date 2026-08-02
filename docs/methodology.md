@@ -2,7 +2,7 @@
 
 ## Research objective
 
-The project seeks to identify how contemporary knowledge about human beings should influence the design of institutions for collective judgement, legitimate decision-making, and coordinated action.
+The project seeks to identify how contemporary knowledge about human beings should influence the design of institutions for collective judgement, legitimate decision-making, and coordinated action. The Phase 0 definitions and boundaries are in [`conceptual-framework.md`](conceptual-framework.md).
 
 The method is deliberately staged. Institutional proposals are developed only after the relevant human and collective mechanisms have been mapped.
 
@@ -66,6 +66,8 @@ Claims are provisionally graded:
 
 Grades should be justified and revised as the evidence base changes.
 
+The canonical assignment criteria, claim taxonomy, revision rules, and research-record template are in [`evidence-protocol.md`](evidence-protocol.md).
+
 ### 3. Mechanism mapping
 
 For each phenomenon, document:
@@ -125,8 +127,11 @@ Research findings are translated through a standard sequence:
 | Stage | Question |
 |---|---|
 | Finding | What does the evidence indicate? |
+| Interpretation | Which mechanism or synthesis best explains the finding, and what alternatives remain? |
 | Functional consequence | Why does it matter for collective judgement or cooperation? |
-| Design principle | What general requirement follows? |
+| Normative commitment | Which value, right, purpose, or constraint makes the consequence design-relevant? |
+| Design implication | What conditional requirement follows if the evidence, interpretation, and normative commitment hold? |
+| Design principle | Can the implication be expressed as a general institutional requirement? |
 | Mechanism | What rule, role, procedure, or architecture could implement it? |
 | Trade-off | What might the mechanism weaken or endanger? |
 | Test | How could the proposal be evaluated? |
@@ -145,19 +150,9 @@ Design proposals move through:
 
 ## Standard research record
 
-Each substantive research entry should record:
+Each substantive research entry should use the reusable template in [`evidence-protocol.md`](evidence-protocol.md#reusable-research-record-template). The template records exact claim wording, type, causal status, evidence grade, scope conditions, source appraisal, replication, competing interpretations, normative commitments, conditional design implications, risks, and revision history.
 
-| Field | Content |
-|---|---|
-| Phenomenon | The behaviour or process under study |
-| Evidence | Strength, methods, and scope conditions |
-| Level | Individual, interaction, collective, or institutional |
-| Function | The problem the mechanism may solve |
-| Risk | Its destructive or distorting expression |
-| Design implication | What institutions should enable or constrain |
-| Candidate mechanisms | Possible implementations |
-| Trade-offs | Costs and conflicting values |
-| Evaluation | How the implication could be tested |
+Phase-specific documents may add fields, but they should not remove the separation among evidence, interpretation, values, and design.
 
 ## Guard against common errors
 
