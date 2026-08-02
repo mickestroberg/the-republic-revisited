@@ -1,0 +1,114 @@
+# Contributing to The Republic Revisited
+
+The Republic Revisited is an open research and design project. Contributions are welcome from researchers, practitioners, students, and other careful readers.
+
+## Language
+
+All repository content must be written in English, including:
+
+- documents and research notes;
+- issue titles and descriptions;
+- branch names;
+- commit messages;
+- pull request descriptions;
+- comments intended to become part of the permanent project record.
+
+Discussion outside the repository may occur in other languages.
+
+## Core research standards
+
+### Separate evidence from argument
+
+Contributors should distinguish among:
+
+1. empirical findings;
+2. interpretations of those findings;
+3. normative commitments;
+4. design implications;
+5. speculative proposals.
+
+These categories may interact, but they should not be presented as interchangeable.
+
+### Cite claims
+
+Substantive empirical and historical claims should cite reliable sources. Prefer, where available:
+
+- systematic reviews and meta-analyses;
+- major review articles;
+- primary research;
+- authoritative editions of historical texts;
+- official datasets and institutional reports.
+
+Popular summaries may be useful for orientation but should not be the sole foundation for important claims.
+
+### Grade uncertainty
+
+Where possible, use the following provisional scale:
+
+- **A — Robust:** Supported across methods, samples, and contexts.
+- **B — Strong but conditional:** Well supported, with known scope conditions.
+- **C — Plausible and contested:** Meaningful evidence exists, but interpretation or generality remains disputed.
+- **D — Exploratory:** Speculative, metaphorical, or insufficiently tested.
+
+### Preserve competing hypotheses
+
+The goal is not premature consensus. Alternative explanations, unresolved disputes, and negative findings should be documented.
+
+### Design for strategic behaviour
+
+Institutional proposals should not assume unusually virtuous participants. Contributors should examine:
+
+- incentives;
+- power accumulation;
+- agenda control;
+- information asymmetry;
+- coalition formation;
+- institutional capture;
+- and long-term self-preservation.
+
+## Recommended document structure
+
+Research documents should normally include:
+
+1. **Question**
+2. **Why it matters**
+3. **Current state of evidence**
+4. **Competing interpretations**
+5. **Institutional implications**
+6. **Risks and trade-offs**
+7. **Open questions**
+8. **Key sources**
+
+Design proposals should normally include:
+
+1. **Function to be performed**
+2. **Empirical foundation**
+3. **Normative assumptions**
+4. **Proposed mechanism**
+5. **Expected benefits**
+6. **Failure modes**
+7. **Anti-capture safeguards**
+8. **Evaluation method**
+9. **Conditions for revision or termination**
+
+## Editorial style
+
+- Use clear, direct prose.
+- Define technical terms.
+- Avoid treating metaphors as evidence.
+- Avoid disciplinary gatekeeping.
+- Prefer precise disagreement over rhetorical certainty.
+- Mark unfinished or speculative work clearly.
+
+## Pull requests
+
+A pull request should explain:
+
+- what was changed;
+- why the change matters;
+- which claims or sections remain uncertain;
+- and whether the contribution concerns evidence, interpretation, design, or editorial structure.
+
+## Conduct
+
+Disagreement is expected. Personal attacks, contempt, harassment, and bad-faith misrepresentation are not acceptable. See [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).

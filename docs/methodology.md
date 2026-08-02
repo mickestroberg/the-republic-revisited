@@ -1,0 +1,173 @@
+# Methodology
+
+## Research objective
+
+The project seeks to identify how contemporary knowledge about human beings should influence the design of institutions for collective judgement, legitimate decision-making, and coordinated action.
+
+The method is deliberately staged. Institutional proposals are developed only after the relevant human and collective mechanisms have been mapped.
+
+## Analytical levels
+
+The project distinguishes four levels:
+
+1. **Individual:** cognition, emotion, motivation, learning, fairness, status, and identity.
+2. **Interaction:** communication, imitation, reciprocity, deliberation, conflict, sanction, and persuasion.
+3. **Collective emergence:** intelligence, norms, coordination, polarisation, cascades, groupthink, and collective passions.
+4. **Institution:** rules, roles, procedures, incentives, authority, memory, safeguards, and adaptation.
+
+Explanations should avoid jumping directly from individual traits to large-scale institutional conclusions.
+
+## Four dimensions of institutional performance
+
+Institutional proposals are evaluated across at least four dimensions:
+
+### Epistemic performance
+
+Can the institution identify, aggregate, test, and revise claims about reality?
+
+### Normative justification
+
+Are its purposes, rights, burdens, and distributions defensible?
+
+### Coordinative capacity
+
+Can it enable sustained cooperation among people with different interests and identities?
+
+### Legitimacy
+
+Can those subject to its decisions understand, contest, and reasonably accept its authority?
+
+No single dimension is treated as sufficient.
+
+## Research methods
+
+### 1. Scoping reviews
+
+Each research domain begins with a structured mapping of:
+
+- major theories;
+- review literature;
+- meta-analyses;
+- landmark primary studies;
+- replication disputes;
+- cross-cultural evidence;
+- and unresolved questions.
+
+The goal is orientation and coverage before detailed synthesis.
+
+### 2. Evidence grading
+
+Claims are provisionally graded:
+
+- **A — Robust**
+- **B — Strong but conditional**
+- **C — Plausible and contested**
+- **D — Exploratory**
+
+Grades should be justified and revised as the evidence base changes.
+
+### 3. Mechanism mapping
+
+For each phenomenon, document:
+
+- inputs;
+- actors;
+- incentives;
+- interaction structure;
+- feedback loops;
+- thresholds;
+- outputs;
+- failure modes;
+- and correction mechanisms.
+
+The project is interested not only in whether an effect exists, but in the conditions under which it appears.
+
+### 4. Comparative institutional anatomy
+
+Different institutional families are compared using a common set of questions:
+
+- How is information gathered?
+- Who may participate?
+- How is expertise recognised?
+- How is expertise constrained?
+- How is disagreement preserved?
+- How are errors detected?
+- How are decisions appealed or revised?
+- How is institutional memory maintained?
+- How is capture resisted?
+- How does the institution terminate obsolete functions?
+
+Initial comparison cases include science, courts and juries, commons governance, deliberative mini-publics, open-source communities, Wikipedia, high-reliability organisations, and polycentric governance systems.
+
+### 5. Failure-mode analysis
+
+The project will develop an atlas of collective and institutional pathologies, including:
+
+- groupthink;
+- conformity cascades;
+- moral panic;
+- scapegoating;
+- mob dynamics;
+- affective polarisation;
+- bureaucratic self-preservation;
+- elite capture;
+- agenda capture;
+- technocratic insulation;
+- majority domination;
+- and institutional sclerosis.
+
+Each pathology should be analysed mechanistically rather than used only as a historical example.
+
+### 6. Translation into design
+
+Research findings are translated through a standard sequence:
+
+| Stage | Question |
+|---|---|
+| Finding | What does the evidence indicate? |
+| Functional consequence | Why does it matter for collective judgement or cooperation? |
+| Design principle | What general requirement follows? |
+| Mechanism | What rule, role, procedure, or architecture could implement it? |
+| Trade-off | What might the mechanism weaken or endanger? |
+| Test | How could the proposal be evaluated? |
+
+### 7. Iterative prototyping
+
+Design proposals move through:
+
+1. conceptual specification;
+2. process mapping;
+3. adversarial review;
+4. simulation or structured scenario testing;
+5. small-scale pilot;
+6. empirical evaluation;
+7. revision or termination.
+
+## Standard research record
+
+Each substantive research entry should record:
+
+| Field | Content |
+|---|---|
+| Phenomenon | The behaviour or process under study |
+| Evidence | Strength, methods, and scope conditions |
+| Level | Individual, interaction, collective, or institutional |
+| Function | The problem the mechanism may solve |
+| Risk | Its destructive or distorting expression |
+| Design implication | What institutions should enable or constrain |
+| Candidate mechanisms | Possible implementations |
+| Trade-offs | Costs and conflicting values |
+| Evaluation | How the implication could be tested |
+
+## Guard against common errors
+
+The methodology is designed to avoid:
+
+- deriving moral conclusions directly from nature;
+- treating a single study as a universal law;
+- confusing analogy with evidence;
+- designing only for cooperative participants;
+- assuming that diversity automatically produces useful information;
+- assuming that deliberation automatically produces wisdom;
+- assuming that formal equality guarantees real influence;
+- and confusing institutional persistence with institutional success.

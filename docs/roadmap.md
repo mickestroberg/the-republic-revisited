@@ -1,0 +1,205 @@
+# Research Roadmap
+
+## Milestone 1 — Project foundation
+
+**Status:** Established in version 0.1.
+
+Deliverables:
+
+- project manifesto and scope;
+- research and contribution standards;
+- methodological framework;
+- terminology;
+- research-domain structure;
+- preliminary manuscript outline;
+- and phased research plan.
+
+## Phase 0 — Conceptual framework
+
+Purpose:
+
+- define the object of study;
+- distinguish epistemic, normative, coordinative, and legitimacy questions;
+- identify normative minimum conditions;
+- establish evidential standards;
+- and refine core terminology.
+
+Primary deliverable:
+
+- a stable conceptual framework for later research.
+
+## Phase I — Human nature as institutional material
+
+Purpose:
+
+- identify recurring human capacities, constraints, motivations, and failure modes that materially affect institutional design.
+
+Domains:
+
+- fairness and norm psychology;
+- social cognition;
+- bounded rationality;
+- emotion;
+- status and dominance;
+- identity and coalition psychology;
+- learning and imitation;
+- cultural variation.
+
+Primary deliverable:
+
+- an evidence-graded map of approximately 20–30 institutionally relevant human characteristics.
+
+## Phase II — Cooperation
+
+Purpose:
+
+- examine how stable cooperation emerges and fails.
+
+Domains:
+
+- reciprocity;
+- reputation;
+- partner choice;
+- trust;
+- sanctions;
+- shared norms;
+- collective-action problems;
+- common-pool resources;
+- cultural evolution.
+
+Primary deliverable:
+
+- a functional map of cooperation mechanisms and their institutional implications.
+
+## Phase III — Collective intelligence and collective failure
+
+Purpose:
+
+- explain when groups become more capable than their members and when collective interaction degrades judgement.
+
+Domains:
+
+- Condorcet-style aggregation;
+- cognitive diversity;
+- information independence;
+- deliberation;
+- distributed problem solving;
+- group memory;
+- information cascades;
+- groupthink;
+- polarisation;
+- emotional synchronisation.
+
+Primary deliverable:
+
+- a theory and typology of positive and negative collective amplification.
+
+## Phase IV — Comparative institutional anatomy
+
+Purpose:
+
+- compare institutions that organise knowledge, judgement, conflict, and correction.
+
+Cases:
+
+- science;
+- courts and juries;
+- commons governance;
+- citizen assemblies;
+- open-source projects;
+- Wikipedia;
+- high-reliability organisations;
+- federal and polycentric governance.
+
+Primary deliverable:
+
+- a comparative map of recurring institutional mechanisms.
+
+## Phase V — Institutional pathologies and guardrails
+
+Purpose:
+
+- catalogue recurring modes of capture, escalation, exclusion, and decay.
+
+Primary deliverables:
+
+- a failure-mode atlas;
+- indicators of destructive feedback;
+- and a guardrail catalogue.
+
+## Phase VI — Design constitution
+
+Purpose:
+
+- derive a set of requirements that any candidate institution must satisfy.
+
+Questions include:
+
+- How is voice distributed?
+- How is agenda power constrained?
+- How is minority information preserved?
+- How is expertise used without becoming sovereign?
+- How is correction initiated?
+- How is power withdrawn?
+- How are obsolete components terminated?
+
+Primary deliverable:
+
+- a versioned set of institutional design principles.
+
+## Phase VII — Institutional families
+
+Purpose:
+
+- create several competing institutional models rather than a single preferred solution.
+
+Possible families:
+
+- permanent citizen colleges;
+- national future assemblies;
+- distributed knowledge councils;
+- polycentric problem-solving networks;
+- independent agenda-setting institutions;
+- hybrid representative-deliberative systems.
+
+Primary deliverable:
+
+- comparable institutional specifications with explicit assumptions and failure modes.
+
+## Phase VIII — Evaluation
+
+Methods may include:
+
+- agent-based simulation;
+- scenario analysis;
+- red-team review;
+- constitutional stress tests;
+- role-playing experiments;
+- deliberative pilots;
+- and comparative case studies.
+
+Primary deliverable:
+
+- evidence-based revision, selection, combination, or rejection of prototypes.
+
+## Phase IX — Political integration
+
+Purpose:
+
+- assess how successful institutional models could coexist or compete with existing systems.
+
+Interfaces include:
+
+- legislatures;
+- executives;
+- courts;
+- public administration;
+- municipalities;
+- supranational institutions;
+- universities;
+- media;
+- and civil society.
+
+Primary deliverable:
+
+- transition and coexistence strategies rather than a single revolutionary blueprint.
