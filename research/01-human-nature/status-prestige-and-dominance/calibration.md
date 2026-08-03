@@ -9,7 +9,7 @@
 - **Pass A:** Narrow to distinguishable correlates in reviewed small-group studies; Grade B.
 - **Pass B:** Reject exhaustiveness and universality; note shared peer-report methods and sparse cultures. Grade C for a broad claim, B for the bounded empirical distinction.
 - **Disagreement:** Wording and scope; letters converge after narrowing.
-- **Reconciled result:** Canonical [STATUS-01](claim-syntheses.md#status-01--prestige-and-dominance-can-be-empirically-distinguished), Grade B.
+- **Reconciled result:** Canonical [STATUS-01](claim-syntheses.md#status-01-prestige-and-dominance-can-be-empirically-distinguished), Grade B.
 - **Lesson:** A productive typology is not an exhaustive ontology.
 
 ## STATUS-CAL-02 — Prestige as a competence cue
@@ -19,7 +19,7 @@
 - **Pass A:** Replace with a context-dependent claim about imperfect cue validity; Grade C.
 - **Pass B:** Emphasise that task influence, nomination, knowledge, and prestige are separate outcomes; Grade C.
 - **Disagreement:** Wording and causal-status disagreement resolved by removing “therefore.”
-- **Reconciled result:** Canonical [STATUS-02](claim-syntheses.md#status-02--prestige-is-an-imperfect-competence-cue), Grade C.
+- **Reconciled result:** Canonical [STATUS-02](claim-syntheses.md#status-02-prestige-is-an-imperfect-competence-cue), Grade C.
 - **Lesson:** Visibility and deference may transmit information without reliably identifying expertise.
 
 No Grade A was assigned. Both canonical claims include revision notes.

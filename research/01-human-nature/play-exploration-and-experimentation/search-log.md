@@ -1,7 +1,9 @@
 # Play, Exploration, and Experimentation: Search Log
 
-**Search date:** 2026-08-03  
-**Coverage dates:** Platform coverage not reported; no date filter  
+**Search date:** 2026-08-03
+
+**Coverage dates:** Platform coverage not reported; no date filter
+
 **Review type:** Exploratory discovery followed by checks of publisher, PubMed, or PubMed Central records
 
 | Query version | Platform | Exact query | Filters | Results and use |

@@ -1,7 +1,9 @@
 # Status, Prestige, and Dominance: Search Log
 
-**Search date:** 2026-08-03  
-**Coverage dates:** Platform coverage not reported; no date filter  
+**Search date:** 2026-08-03
+
+**Coverage dates:** Platform coverage not reported; no date filter
+
 **Review type:** Exploratory web discovery with publisher, PubMed, or PubMed Central record checks
 
 | Version | Platform | Exact query | Filters | Result and use |

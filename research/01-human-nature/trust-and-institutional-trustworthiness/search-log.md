@@ -1,7 +1,9 @@
 # Trust and Institutional Trustworthiness: Search Log
 
-**Search date:** 2026-08-03  
-**Coverage dates:** Platform coverage not reported; no date filter  
+**Search date:** 2026-08-03
+
+**Coverage dates:** Platform coverage not reported; no date filter
+
 **Review type:** Exploratory discovery with official journal and PubMed verification
 
 | Version | Platform | Exact query | Filters | Result and use |

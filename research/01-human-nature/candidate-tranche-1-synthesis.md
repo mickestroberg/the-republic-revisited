@@ -11,7 +11,7 @@ This controlled tranche applies the canonical workflow to four distinct mechanis
 3. [`social identity and coalition formation`](social-identity-and-coalition-formation/);
 4. [`trust and institutional trustworthiness`](trust-and-institutional-trustworthiness/).
 
-It does not collapse them into one theory. Twelve graded claims and four withheld or disputed records were built from sixteen principal source records. Eight exact claims received structured same-project dual-pass calibration. No Grade A was assigned.
+It does not collapse them into one theory. Thirteen claims with a selected grade, one claim with a retained B/C disagreement, and two withheld claims were built from sixteen principal source records. Eight exact claims received structured same-project dual-pass calibration. No Grade A was assigned.
 
 ## Recurring contextual modifiers
 
