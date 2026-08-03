@@ -11,7 +11,9 @@ This page is the concise entry point to the project's evidence standards. The ca
 3. Separate empirical findings, interpretations, normative commitments, design implications, and design hypotheses.
 4. Do not give normative claims or analogies empirical evidence grades.
 5. Preserve conflicting findings and live alternative explanations.
-6. Revise grades when new evidence or better claim wording changes the assessment.
+6. Evaluate mechanisms by function, level, scale, intensity, context, and interaction rather than as inherently good or bad.
+7. Do not transfer findings or mechanisms across contexts or analytical levels without justification.
+8. Revise grades when new evidence or better claim wording changes the assessment.
 
 ## Evidence grades
 

@@ -32,6 +32,7 @@ Contributors should distinguish among:
 These categories may interact, but they should not be presented as interchangeable.
 
 The definitions and rules for inferential transitions are in [`docs/evidence-protocol.md`](docs/evidence-protocol.md).
+The project's cross-cutting commitments are summarised in [`docs/research-principles.md`](docs/research-principles.md).
 
 ### Cite claims
 
@@ -59,6 +60,10 @@ Grades attach to exact empirical, theoretical, or interpretive claims within sta
 ### Preserve competing hypotheses
 
 The goal is not premature consensus. Alternative explanations, unresolved disputes, and negative findings should be documented.
+
+### Evaluate mechanisms in context
+
+Do not classify a behavioural or institutional mechanism as inherently desirable or undesirable. State its function, level of operation, scale, intensity, scope conditions, beneficial and pathological expressions, interactions, trade-offs, and correction mechanisms. Any transfer across contexts or analytical levels requires an explicit warrant.
 
 ### Design for strategic behaviour
 
@@ -92,10 +97,11 @@ Design proposals should normally include:
 3. **Normative assumptions**
 4. **Proposed mechanism**
 5. **Expected benefits**
-6. **Failure modes**
-7. **Anti-capture safeguards**
-8. **Evaluation method**
-9. **Conditions for revision or termination**
+6. **Level, scale, scope, and surrounding institutional ecology**
+7. **Failure modes and cross-mechanism interactions**
+8. **Anti-capture and third-party safeguards**
+9. **Evaluation method**
+10. **Conditions for revision or termination**
 
 ## Editorial style
 

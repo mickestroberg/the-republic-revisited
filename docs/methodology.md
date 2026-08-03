@@ -8,14 +8,15 @@ The method is deliberately staged. Institutional proposals are developed only af
 
 ## Analytical levels
 
-The project distinguishes four levels:
+The project distinguishes five levels:
 
 1. **Individual:** cognition, emotion, motivation, learning, fairness, status, and identity.
 2. **Interaction:** communication, imitation, reciprocity, deliberation, conflict, sanction, and persuasion.
 3. **Collective emergence:** intelligence, norms, coordination, polarisation, cascades, groupthink, and collective passions.
 4. **Institution:** rules, roles, procedures, incentives, authority, memory, safeguards, and adaptation.
+5. **Institutional ecology:** relationships among institutions, jurisdictions, organisations, and adaptive centres, including overlap, competition, cooperation, redundancy, nesting, dependency, conflict, mutual correction, and propagation of failure.
 
-Explanations should avoid jumping directly from individual traits to large-scale institutional conclusions.
+Explanations should avoid jumping directly from individual traits to large-scale institutional conclusions. An institution can perform well internally while harming the wider ecology; a locally costly mechanism can also provide system-level redundancy or resilience. Claims must identify their level and the mechanism connecting levels.
 
 ## Four dimensions of institutional performance
 
@@ -70,8 +71,15 @@ The canonical assignment criteria, claim taxonomy, revision rules, and research-
 
 ### 3. Mechanism mapping
 
-For each phenomenon, document:
+No institutional or behavioural mechanism should be classified as inherently desirable or undesirable independently of its function, scale, intensity, context, level of operation, and relationship to other mechanisms.
 
+For each mechanism or phenomenon, document:
+
+- function;
+- level of operation;
+- scale;
+- intensity;
+- scope conditions;
 - inputs;
 - actors;
 - incentives;
@@ -79,10 +87,15 @@ For each phenomenon, document:
 - feedback loops;
 - thresholds;
 - outputs;
-- failure modes;
+- beneficial expression;
+- pathological expression and failure modes;
+- interactions with other mechanisms;
+- trade-offs;
 - and correction mechanisms.
 
-The project is interested not only in whether an effect exists, but in the conditions under which it appears.
+The project is interested not only in whether an effect exists, but in the conditions under which it appears, reverses, or changes value. Conformity, emotional synchronisation, competition, hierarchy, anonymity, redundancy, scepticism, and norm enforcement provide possible illustrations: each may support or impair different functions under different conditions. The examples are research prompts, not universal classifications.
+
+Do not transfer a mechanism from one context, population, scale, intensity, or analytical level to another without an explicit empirical and theoretical warrant. Similar labels can conceal different causal processes, and the same formal mechanism can interact differently with its institutional ecology.
 
 ### 4. Comparative institutional anatomy
 
@@ -98,6 +111,8 @@ Different institutional families are compared using a common set of questions:
 - How is institutional memory maintained?
 - How is capture resisted?
 - How does the institution terminate obsolete functions?
+- How does the institution cooperate, compete, overlap, or depend on other centres?
+- Which failures can propagate beyond it, and which redundancies or boundaries support mutual correction and resilience?
 
 Initial comparison cases include science, courts and juries, commons governance, deliberative mini-publics, open-source communities, Wikipedia, high-reliability organisations, and polycentric governance systems.
 
@@ -150,7 +165,7 @@ Design proposals move through:
 
 ## Standard research record
 
-Each substantive research entry should use the reusable template in [`evidence-protocol.md`](evidence-protocol.md#reusable-research-record-template). The template records exact claim wording, type, causal status, evidence grade, scope conditions, source appraisal, replication, competing interpretations, normative commitments, conditional design implications, risks, and revision history.
+Each substantive research entry should use the reusable template in [`evidence-protocol.md`](evidence-protocol.md#reusable-research-record-template). The template records exact claim wording, type, causal status, evidence grade, scope conditions, contextual mechanism analysis, source appraisal, replication, competing interpretations, normative commitments, conditional design implications, risks, and revision history.
 
 Phase-specific documents may add fields, but they should not remove the separation among evidence, interpretation, values, and design.
 
@@ -164,5 +179,8 @@ The methodology is designed to avoid:
 - designing only for cooperative participants;
 - assuming that diversity automatically produces useful information;
 - assuming that deliberation automatically produces wisdom;
+- treating a mechanism as inherently beneficial or harmful apart from function and context;
+- transferring evidence across levels or scales without justification;
+- evaluating an institution without its surrounding institutional ecology;
 - assuming that formal equality guarantees real influence;
 - and confusing institutional persistence with institutional success.

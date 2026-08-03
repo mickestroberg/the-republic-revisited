@@ -68,6 +68,8 @@ Example: “Independent appeal channels may perform an error-detection function 
 
 An analogy is not empirical evidence for the target domain and does not receive an evidence grade. It must state the relevant correspondence, important disanalogies, proposed mechanism, and a test independent of the source analogy.
 
+When biological material is used across domains, label it as an **empirical comparison**, **heuristic analogy**, or **proposed design inspiration**. None of these statuses establishes a normative principle or demonstrates target-domain effectiveness.
+
 ### Speculation
 
 A possibility offered with insufficient evidence or specification for a stronger claim type. Speculation can orient search or prototype generation but must be labelled and must not carry argumentative weight beyond that role.
@@ -129,7 +131,7 @@ For each graded claim:
 
 1. **Write the narrowest useful claim.** State units, conditions, outcome, direction, and causal status.
 2. **Classify the claim type.** Split mixed descriptive, normative, and design language.
-3. **Define scope conditions.** Record population, culture, time, task, setting, group size, incentives, institutional context, and material exclusions.
+3. **Define scope conditions.** Record population, culture, time, task, setting, group size, level of organisation, scale, intensity, incentives, institutional context and ecology, and material exclusions.
 4. **Map the evidence base.** Identify reviews, meta-analyses, primary studies, replications, null findings, qualitative evidence, and relevant cases.
 5. **Appraise each source.** Assess design fitness, measurement validity, risk of bias, precision, transparency, independence, and directness.
 6. **Compare findings.** Examine effect direction and magnitude, heterogeneity, competing explanations, and missing evidence.
@@ -238,10 +240,13 @@ Every Grade A–C claim should state material limits, including where known:
 - developmental stage;
 - task and measurement;
 - group size and composition;
+- level of organisation and scale;
+- mechanism intensity and duration;
 - incentives and stakes;
 - communication structure and time horizon;
 - authority and institutional context;
 - technology or media environment;
+- surrounding institutions, dependencies, and relevant cross-level interactions;
 - and conditions under which the effect weakens, reverses, or is unknown.
 
 Unknown scope is not evidence of broad scope.
@@ -266,9 +271,9 @@ Verify author, title, year, venue, edition, DOI or stable URL, and the propositi
 
 ## Design threshold
 
-No single Grade C or D claim may serve as the sole empirical foundation for a high-stakes institutional mechanism. Convergent Grade B or A evidence is preferred, but strong background evidence still does not validate a novel design. High-stakes proposals require explicit normative justification, competing mechanisms, failure-mode analysis, anti-capture safeguards, and staged, reversible evaluation.
+No single Grade C or D claim may serve as the sole empirical foundation for a high-stakes institutional mechanism. Convergent Grade B or A evidence is preferred, but strong background evidence still does not validate a novel design. High-stakes proposals require explicit normative justification, competing mechanisms, contextual and cross-level analysis, failure-mode analysis, anti-capture safeguards, and staged, reversible evaluation.
 
-Exploratory evidence may justify a low-risk research question, simulation, or institutional sandbox when exposure is bounded and stopping rules are explicit.
+Exploratory evidence may justify a low-risk research question, simulation, or institutional sandbox when exposure is bounded; consent, monitoring, third-party protection, and stopping rules are appropriate; and local failure is contained from systemic propagation.
 
 ## Reusable research-record template
 
@@ -302,10 +307,25 @@ Copy the following template into a research note or synthesis record.
 - Developmental stage:
 - Task and measures:
 - Group or interaction structure:
+- Level of organisation:
+- Scale:
+- Mechanism intensity and duration:
 - Incentives and stakes:
 - Institutional context:
+- Surrounding institutional ecology:
 - Time horizon:
 - Known boundaries or reversals:
+
+## Contextual mechanism analysis
+
+- Function:
+- Inputs, actors, and interaction structure:
+- Beneficial expression:
+- Pathological expression:
+- Interactions with other mechanisms:
+- Trade-offs:
+- Correction or containment mechanisms:
+- Warrant for transfer across contexts or levels:
 
 ## Evidence base
 

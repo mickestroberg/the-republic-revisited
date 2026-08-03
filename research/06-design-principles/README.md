@@ -17,6 +17,8 @@ These are hypotheses, not conclusions:
 - modularity;
 - redundancy;
 - polycentricity;
+- preservation of lower-level agency unless overriding it is justified;
+- function- and scale-sensitive allocation of authority;
 - transparent justification;
 - minority-information retention;
 - reversible authority;
@@ -26,6 +28,7 @@ These are hypotheses, not conclusions:
 - plasticity without volatility;
 - termination mechanisms;
 - anti-capture safeguards;
+- protected experimentation with systemic-risk containment;
 - corrigibility.
 
 ## Central question
@@ -40,4 +43,6 @@ Each principle must be linked to:
 - normative assumptions;
 - candidate mechanisms;
 - expected trade-offs;
+- function, level, scale, intensity, and scope conditions;
+- beneficial and pathological expressions and cross-mechanism interactions;
 - and evaluation methods.
