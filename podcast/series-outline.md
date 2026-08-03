@@ -139,3 +139,25 @@ The first season is provisionally organised as twelve episodes. The number, orde
 ## Revision rule
 
 Episode status may move to **research-supported** only when the central public claims link to reviewed canonical records, material challenges are represented, and the proposed narrative does not depend on evidence still marked exploratory. Season order should change when research creates a clearer or more honest narrative arc.
+
+## Phase I pilot integration notes
+
+These notes map research to possible episodes; they do not authorise scripting. The canonical records, not this outline, control claim wording and evidence status.
+
+### Fairness sensitivity and norm monitoring
+
+- **Canonical record:** [`../research/01-human-nature/fairness-and-norm-monitoring/`](../research/01-human-nature/fairness-and-norm-monitoring/)
+- **Likely episodes:** 4, 5, and 10.
+- **Central illustrative questions:** What is actually observed when a child rejects an allocation? How do equality, contribution, need, entitlement, intention, and procedure alter appraisal? Why might repair matter more than punishment?
+- **Evidence not yet strong enough for narrative assertion:** A universal developmental sequence, innate possession of a complete justice theory, or a direct causal bridge from childhood tasks to institutional legitimacy.
+- **Risks of oversimplification:** Collapsing expectations, feelings, choices, learned norms, and explicit reasoning; treating one society or task as representative; or narrating punishment as inherently cooperative.
+- **Status effect:** Episode 4 remains **evidence pending**. The pilot supplies an auditable map and several provisional claims, but no complete public synthesis.
+
+### Conformity and dissent
+
+- **Canonical record:** [`../research/01-human-nature/conformity-and-dissent/`](../research/01-human-nature/conformity-and-dissent/)
+- **Likely episodes:** 6, 7, 8, and 10.
+- **Central illustrative questions:** When does observing consensus convey information, and when does it merely reveal copying or sanction? Can a group act while protecting independent judgement? When does dissent correct error, and when does it obstruct or fragment?
+- **Evidence not yet strong enough for narrative assertion:** A universal benefit of private judgement, anonymity, or dissent; a settled “blind obedience” account of Milgram; a complete groupthink explanation; or a synthesised causal account of emotional synchronisation.
+- **Risks of oversimplification:** Presenting conformity as bad and dissent as good, turning public agreement into evidence of private belief, or using one laboratory paradigm to explain a historical catastrophe.
+- **Status effect:** Episodes 6–8 and 10 remain **evidence pending**. The pilot establishes contextual pathways and challenges but not finished scripts.
