@@ -1,29 +1,46 @@
 # Phase I Synthesis Template
 
 **Record status:** Draft | Under review | Stable draft
+**Synthesis record ID:** SYN-[domain]-[number]
 **Author(s):**
 **Reviewer(s):**
 **Created:** YYYY-MM-DD
 **Last evidence search:** YYYY-MM-DD
 **Revision trigger:**
 
+## Record relationship
+
+- **Linked source-record IDs:** [One or more IDs from source-extraction records]
+- **Linked search-log IDs:** [One or more IDs, or `Not applicable for legacy pilot`]
+- **Source records checked:** Complete | Partial | Not yet checked
+
+A synthesis record normally references one or more [`source-extraction records`](source-extraction-template.md). It combines their contributions into an exact claim and should not duplicate every source-level sample, task, or statistical detail already stored in those records.
+
 ## Question
 
 [The narrow question answered by this record.]
 
-## Exact claim
+## Exact graded claim
 
 - **Wording:**
+- **Claim wording alternatives considered:**
+- **Scope of the claim:** [Population, development, culture, task, setting, level, time, and material exclusions]
 - **Claim type:** Empirical | Theoretical | Interpretive synthesis
 - **Causal status:** Descriptive | Correlational | Causal | Predictive
 - **Evidence grade:** A | B | C | D | Withheld during scoping
-- **Grade rationale:**
+- **Reason for selected evidence grade:**
+
+> Claim wording must be calibrated before evidence grades are compared. Reviewers may appear to disagree about grade when they are actually grading claims of different breadth.
 
 ## Evidence summary
 
 [Direction, magnitude, uncertainty, heterogeneity, and limits.]
 
-## Methods represented
+- **Source convergence:** [Where independent sources agree, or `Not established`]
+- **Source conflict:** [Material disagreement, null findings, or `None identified in linked records`]
+- **Methodological heterogeneity:** [Differences in constructs, samples, designs, tasks, outcomes, or analysis]
+
+## Methods represented in synthesis
 
 - Reviews or meta-analyses:
 - Experiments:
@@ -37,6 +54,7 @@
 - Countries, communities, languages, and institutional settings:
 - Measurement comparability:
 - Materially absent populations:
+- Cultural variation relevant to wording or grade:
 
 ## Developmental range
 
@@ -107,11 +125,11 @@ This implication is not a proposed institution and does not establish that any c
 
 [New review, replication, reanalysis, cross-cultural result, conceptual conflict, or date.]
 
-## Source table
+## Source-record contribution map
 
-| Source | Design and sample | Result and uncertainty | Scope and directness | Risk of bias or challenge | Contribution |
-|---|---|---|---|---|---|
-| | | | | | |
+| Source-record ID | Contribution to exact claim | Conflict or limitation carried forward |
+|---|---|---|
+| SRC-[domain]-[number] | | |
 
 ## Revision history
 

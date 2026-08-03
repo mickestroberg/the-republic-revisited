@@ -11,13 +11,25 @@ This document operationalises the project-wide [`evidence protocol`](../../docs/
 1. Define the exact question, proposed construct, analytical level, and institutional relevance.
 2. Record neighbouring constructs and plausible alternative explanations before searching.
 3. Run a broad discovery search for vocabulary, reviews, controversies, and landmark studies.
-4. Run a reproducible focused search in appropriate disciplinary databases.
-5. Screen reviews and primary studies against explicit criteria.
-6. Follow citation chains for landmark findings, replications, corrections, and challenges.
-7. Extract study and scope information into evidence records.
-8. Compare findings before assigning a narrow claim and provisional grade.
-9. Conduct an independent check for high-confidence, cross-cultural, or design-relevant claims.
-10. Record stopping conditions, missing evidence, and the next review trigger.
+4. Preserve the discovery search and every later query in a search log.
+5. Run a reproducible focused search in appropriate disciplinary databases.
+6. Screen reviews and primary studies against explicit criteria and record material exclusions.
+7. Follow and log citation chains for landmark findings, replications, corrections, and challenges.
+8. Extract each principal source into a source-extraction record without assigning the paper a project grade.
+9. Compare linked source records before writing an exact synthesis claim and provisional grade.
+10. Calibrate claim wording and grades under the project calibration procedure.
+11. Record stopping conditions, missing evidence, and the next review trigger.
+
+## Record architecture
+
+Phase I uses four linked research layers:
+
+1. a [`search log`](search-log-template.md) records how sources were located and screened;
+2. a [`source-extraction record`](source-extraction-template.md) records what one source contributes;
+3. a [`synthesis record`](synthesis-template.md) combines one or more source records into an exact graded claim;
+4. a conditional design implication states a function or risk that later design research may need to address if the evidence and explicit normative premise hold.
+
+Bibliographic citations identify sources but do not replace source extraction. Public book and podcast interpretations must trace important claims back to canonical synthesis and source records.
 
 ## Search strategy
 
@@ -30,6 +42,8 @@ Each review record must report:
 - backward and forward citation searches;
 - searches for preregistrations, registered reports, data, code, corrections, retractions, dissertations, and null findings where material;
 - and any author, venue, or geography filters.
+
+Every expanded candidate review requires a [`search log`](search-log-template.md). Preserve exact executed queries, query versions, search dates, database coverage dates, filters, result counts, screening stages, material exclusions, and backward and forward citation searches. If vocabulary differs across disciplines, record the vocabulary problem and revise the query explicitly. A substantial revision receives a new version or log entry; it must not overwrite the earlier query.
 
 Discovery tools and popular summaries may identify vocabulary or sources but cannot be the primary support for a substantive claim. Search should begin with recent major reviews, then test their coverage and update them with primary research.
 
@@ -71,6 +85,12 @@ Exclude from evidential support:
 - and normative or design claims presented as if they were empirical findings.
 
 Record borderline exclusions when they could materially change the synthesis.
+
+## Source extraction
+
+Use the compact [`source-extraction template`](source-extraction-template.md) for each principal included source before combining sources into a claim synthesis.
+
+> A source-extraction record does not receive a project evidence grade. Evidence grades attach to exact synthesis claims, not to papers as wholes.
 
 ## Required extraction fields
 
@@ -141,6 +161,8 @@ Withhold a grade when:
 - or conflicts have not been investigated sufficiently.
 
 The pilot may assign provisional grades to a few narrow claims to test consistency. It does not grade the full candidate list.
+
+Claim wording must be calibrated before evidence grades are compared. Reviewers may appear to disagree about grade when they are actually grading claims of different breadth. Use the project [`evidence-grade calibration protocol`](evidence-grade-calibration.md) for the current limited calibration and future controlled expansion.
 
 ## Stopping and expansion rules
 

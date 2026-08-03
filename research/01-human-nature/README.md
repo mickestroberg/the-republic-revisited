@@ -52,7 +52,11 @@ Architecture:
 
 - [`scoping-map.md`](scoping-map.md) — provisional map of major domains;
 - [`research-protocol.md`](research-protocol.md) — Phase I search, appraisal, and stopping rules;
+- [`search-log-template.md`](search-log-template.md) — reproducible query and screening record;
+- [`source-extraction-template.md`](source-extraction-template.md) — compact record of what one source contributes;
 - [`candidate-characteristics.md`](candidate-characteristics.md) — ungraded initial candidate list;
-- [`synthesis-template.md`](synthesis-template.md) — standard record for later evidence-graded syntheses.
+- [`synthesis-template.md`](synthesis-template.md) — claim-level record that links source records and assigns a grade;
+- [`evidence-grade-calibration.md`](evidence-grade-calibration.md) — structured dual-pass calibration protocol;
+- [`calibration/`](calibration/) — bounded calibration records for the existing pilots.
 
 The pilot review is maintained in [`../../reviews/phase-1-pilot-review.md`](../../reviews/phase-1-pilot-review.md). The full 20–30-characteristic inventory has not begun.
