@@ -162,12 +162,13 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
 - [`podcast/`](podcast/) — the parallel podcast manuscript, series architecture, and spoken-research standards.
 - [`reviews/phase-0-review.md`](reviews/phase-0-review.md) — coherence review and readiness assessment for Phase I.
+- [`reviews/phase-1-pilot-review.md`](reviews/phase-1-pilot-review.md) — assessment of the two scoping pilots and conditions for expansion.
 
 ## Current status
 
-This repository has completed **Phase 0 as a stable draft** and is ready to begin Phase I under the controls in the [`Phase 0 review`](reviews/phase-0-review.md).
+This repository has completed **Phase 0 as a stable draft** and begun Phase I through a scoping architecture and two bounded pilots. The [`Phase I pilot review`](reviews/phase-1-pilot-review.md) recommends controlled expansion after specific protocol refinements; it does not declare the full Phase I inventory complete.
 
-The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, and initial roadmap. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
+The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 
 ## Contributing
 

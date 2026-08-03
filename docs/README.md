@@ -22,4 +22,4 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 
 Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions.
 
-The current readiness assessment is in the [`Phase 0 review`](../reviews/phase-0-review.md).
+The [`Phase 0 review`](../reviews/phase-0-review.md) records readiness to begin Phase I. The current assessment of the bounded Phase I pilots is in the [`Phase I pilot review`](../reviews/phase-1-pilot-review.md).
