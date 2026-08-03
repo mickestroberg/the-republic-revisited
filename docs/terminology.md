@@ -6,11 +6,35 @@ These definitions coordinate usage across the project; they do not settle discip
 
 ## Institution
 
-- **Working definition:** A durable and socially recognised configuration of formal or informal rules, roles, practices, expectations, incentives, authority relations, and enforcement or correction mechanisms that structures recurring interaction.
+- **Working definition:** A durable system of formal or informal rules, roles, practices, and expectations that structures recurring human interaction and collective action.
 - **Purpose in this project:** Identifies the main objects whose information flow, power, performance, failure, and revision the project compares.
 - **Related concepts:** Organisation, convention, norm, regime, rule system, practice, governance arrangement.
 - **Exclusions:** Durability does not imply permanence or success; an institution is not limited to a building or formal organisation; a written rule with no recognised practical effect may not be institutional.
 - **Unresolved questions:** When does a convention become sufficiently durable, how should overlapping institutions be individuated, and when is a digital platform an institution rather than infrastructure?
+
+## Autonomy
+
+- **Working definition:** A person's effective capacity and protected standing to form, revise, and act on judgements and commitments that can be regarded as their own, without domination or unjustified substitution by others.
+- **Purpose in this project:** Grounds a normative presumption that functions remain under individual control when competent exercise does not impose unacceptable costs or risks on others.
+- **Related concepts:** Personal autonomy, agency, independence, self-government, responsibility, consent, non-domination, capabilities.
+- **Exclusions:** Social isolation, unlimited choice, immunity from law, equal competence in every domain, or a principle derived directly from biology.
+- **Unresolved questions:** Which relational and material conditions autonomy requires, when collective-action constraints justify limits, and how autonomy interacts with care, equality, protection, and third-party rights.
+
+## Adaptive agent
+
+- **Working definition:** An agent capable of perceiving aspects of an environment, selecting or revising action, and learning from feedback within some domain.
+- **Purpose in this project:** Describes individuals as active sources of judgement, learning, responsibility, and change rather than merely as inputs into collective processes.
+- **Related concepts:** Agency, autonomy, learning, bounded rationality, adaptive system, practical reason.
+- **Exclusions:** Perfect rationality, complete independence, equal capacity, constant adaptation, or a claim that every adaptive system has moral standing.
+- **Unresolved questions:** Which capacities are necessary for different forms of agency, how institutions enable or suppress them, and how impairment, dependence, or delegated action affect responsibility.
+
+## Adaptive centre
+
+- **Working definition:** A project-specific working concept for an agent or organised unit capable of perceiving relevant conditions, exercising some degree of judgement, acting within a domain, and learning from feedback.
+- **Purpose in this project:** Provides a common analytical unit for studying polycentric coordination among individuals and organised bodies without assuming a single societal centre.
+- **Related concepts:** Adaptive agent, decision centre, organisation, jurisdiction, node, polycentricity, collective agency.
+- **Exclusions:** Equal authority, competence, responsibility, consciousness, autonomy, or moral standing among all centres.
+- **Unresolved questions:** How much integration or learning makes an organised unit a centre, how centres should be individuated when they overlap, and when agency language obscures internal power.
 
 ## Collective judgement
 
@@ -126,15 +150,15 @@ These definitions coordinate usage across the project; they do not settle discip
 
 ## Institutional sandbox
 
-- **Working definition:** A bounded institutional setting in which specified rules, roles, or processes can be tried with limited authority, monitored exposure, explicit safeguards, and stopping conditions.
-- **Purpose in this project:** Gives concrete form to low-risk learning about institutional design before significant authority is granted.
-- **Related concepts:** Regulatory sandbox, pilot, testbed, living lab, policy experiment, safe-to-fail experiment.
-- **Exclusions:** A rights-free zone, uncontrolled experimentation on participants, a simulation with no real interaction, or an automatic route to wider adoption.
-- **Unresolved questions:** Who may consent, who bears residual risk, how representative a sandbox must be, and when bounded results justify scaling.
+- **Working definition:** A bounded institutional setting in which specified ideas, practices, rules, roles, or processes can be expressed or tried with limited authority, contained exposure, monitoring, explicit safeguards, and stopping conditions.
+- **Purpose in this project:** Supports protected dissent, error containment, norm testing, safety-valve functions, experimental jurisdictions, and learning before significant authority or systemic exposure is granted.
+- **Related concepts:** Regulatory sandbox, pilot, testbed, living lab, policy experiment, safe-to-fail experiment, norm laboratory, protected space.
+- **Exclusions:** A rights-free zone, uncontrolled experimentation, immunity from law or ethics, risk transfer to non-consenting third parties, or an automatic route to wider adoption.
+- **Unresolved questions:** Who may consent, who bears residual risk, how boundaries and reversibility work in public settings, and when bounded results justify scaling.
 
 ## Protected experimentation
 
-- **Working definition:** The broader principle that exploratory ideas and practices should have spaces to be tested while participants, outsiders, and larger systems are protected through proportional limits, monitoring, review, and remedy.
+- **Working definition:** The broader principle that exploratory ideas and practices should have spaces to be expressed, tested, evaluated, and corrected while participants, outsiders, and larger systems are protected through consent where relevant, proportional limits, reversibility, monitoring, review, stopping rules, and remedy.
 - **Purpose in this project:** Connects innovation and fallibilism to the normative requirement that mistakes be containable and learnable.
 - **Related concepts:** Institutional sandbox, pilot, reversible governance, safe-to-fail design, freedom of inquiry, experimentalism.
 - **Exclusions:** Immunity from law or ethics, secrecy from affected people, risk transfer to the powerless, or an assumption that experimentation is always desirable.
@@ -201,24 +225,96 @@ These definitions coordinate usage across the project; they do not settle discip
 - **Working definition:** A concrete rule, role, procedure, incentive, interface, or structural arrangement proposed to produce a specified function under stated conditions.
 - **Purpose in this project:** Provides the testable unit linking design principles to observable institutional effects.
 - **Related concepts:** Causal mechanism, policy instrument, organisational routine, procedure, architecture.
-- **Exclusions:** A metaphor, aspiration, broad institutional label, or assumed effect without a causal account.
-- **Unresolved questions:** The appropriate grain of description, how mechanisms interact, and when the same formal mechanism performs differently across contexts.
+- **Exclusions:** A metaphor, aspiration, broad institutional label, assumed effect without a causal account, or classification as inherently good or bad apart from context.
+- **Unresolved questions:** The appropriate grain of description, how mechanisms interact, and how function, level, scale, intensity, and institutional ecology change their expression.
 
 ## Political technology
 
-- **Working definition:** A deliberately shaped method or arrangement for organising public authority, participation, information, conflict, accountability, or collective action.
-- **Purpose in this project:** Emphasises that institutional arrangements can be analysed and revised while remaining embedded in history and power.
+- **Working definition:** A project metaphor and functional perspective for a deliberately shaped method or arrangement that organises public authority, participation, information, conflict, accountability, or collective action.
+- **Purpose in this project:** Emphasises that institutional mechanisms can be analysed and revised while keeping their historical, normative, relational, and power-constituting dimensions visible.
 - **Related concepts:** Institution, governance mechanism, constitutional design, social technology, policy instrument.
-- **Exclusions:** Political neutrality, purely technical optimisation, or the assumption that society is raw material controlled by a designer.
+- **Exclusions:** A complete definition of institution, an established empirical classification, political neutrality, purely technical optimisation, or the assumption that society is raw material controlled by a designer.
 - **Unresolved questions:** Whether the engineering metaphor obscures emergence and democratic authorship, and who has authority to design.
 
 ## Polycentricity
 
-- **Working definition:** An arrangement with multiple formally independent or partially autonomous decision centres that interact through cooperation, competition, conflict, and mutual adjustment under some shared or overlapping rules.
+- **Working definition:** An arrangement with multiple formally independent or partially autonomous centres that interact through cooperation, competition, conflict, and mutual adjustment under shared, nested, or overlapping rules.
 - **Purpose in this project:** Identifies a structural alternative to both a single centre and uncoordinated fragmentation.
-- **Related concepts:** Federalism, multi-level governance, decentralisation, institutional diversity, network governance.
-- **Exclusions:** Any system with many offices, complete autonomy, absence of hierarchy, or guaranteed resilience and freedom.
+- **Related concepts:** Adaptive centre, federalism, multi-level governance, decentralisation, institutional ecology, institutional diversity, network governance.
+- **Exclusions:** Any system with many offices, complete autonomy, absence of hierarchy, automatic preference for decentralisation, or guaranteed resilience and freedom.
 - **Unresolved questions:** Which forms preserve accountability and learning, how coordination costs scale, and when polycentricity entrenches inequality or veto power.
+
+## Polycentric coordination
+
+- **Working definition:** A project-specific working principle that institutions should coordinate autonomous centres across multiple levels without replacing their capacities unnecessarily, locating authority at the level best able to address the relevant problem while remaining accountable to those affected.
+- **Purpose in this project:** Replaces the binary question of centralisation versus decentralisation with analysis of function, level, control, feedback, and safeguards.
+- **Related concepts:** Polycentricity, subsidiarity, multi-level governance, decentralisation, federalism, orchestration, institutional ecology.
+- **Exclusions:** A rule that the lowest level always governs, an assumption that all centres are equally capable, or opposition to higher-level and cross-level authority.
+- **Unresolved questions:** How to compare local knowledge with spillovers and enforcement capacity, how affected people control cross-level arrangements, and when coordination becomes domination.
+
+## Subsidiarity
+
+- **Working definition:** A family of principles under which a function should remain with a lower or more immediate unit unless assigning it to a higher unit is comparatively justified by the function's requirements and the interests of those affected.
+- **Purpose in this project:** Supplies one tradition for testing when higher-level authority may override or replace lower-level agency.
+- **Related concepts:** Autonomy, decentralisation, federalism, proportionality, competence allocation, polycentric coordination.
+- **Exclusions:** Automatic localism, institutional isolation, a denial of common standards, or proof that lower levels are always more legitimate or effective.
+- **Unresolved questions:** Which comparative criteria govern allocation, who bears the burden of justification, how lower-level incapacity is assessed, and when rights or externalities require intervention.
+
+## Institutional ecology
+
+- **Working definition:** The analytical level concerned with relationships among multiple institutions, jurisdictions, organisations, and adaptive centres, including overlap, competition, cooperation, redundancy, nesting, dependency, conflict, mutual correction, and propagation of failure.
+- **Purpose in this project:** Makes system-level effects visible when evaluating arrangements that may perform differently internally and within a wider order.
+- **Related concepts:** Institutional interplay, regime complex, polycentricity, multi-level governance, ecosystem, network governance, resilience.
+- **Exclusions:** A claim that institutions are organisms, a presumption of harmony or self-regulation, or a complete theory imported from ecology.
+- **Unresolved questions:** How to bound an ecology, measure cross-institution effects, attribute responsibility for propagated failure, and value redundancy against cost.
+
+## Scale
+
+- **Working definition:** The magnitude or reach relevant to a claim or mechanism, such as the number and diversity of people, geographic extent, temporal horizon, resource volume, network reach, or potential consequence.
+- **Purpose in this project:** Prevents findings from small or bounded settings from being assumed to hold under wider participation, longer horizons, or larger risks.
+- **Related concepts:** Scope, size, scaling, jurisdiction, externality, level of organisation, system boundary.
+- **Exclusions:** A single universal measure, an analytical level, or an assumption that larger or smaller is inherently preferable.
+- **Unresolved questions:** Which scale dimensions matter for each function, where thresholds occur, and how several scales interact.
+
+## Level of organisation
+
+- **Working definition:** The analytical location at which a mechanism or outcome is described: individual, interaction, collective emergence, institution, or institutional ecology.
+- **Purpose in this project:** Disciplines causal claims, comparison, and transfer across connected but non-identical forms of organisation.
+- **Related concepts:** Level of analysis, micro–macro relation, emergence, scale, cross-level mechanism, institutional ecology.
+- **Exclusions:** A rigid hierarchy, a claim that causation moves only upward, or a ranking of moral importance.
+- **Unresolved questions:** How to handle mechanisms spanning several levels, when a collective counts as an agent, and how technical infrastructures fit the scheme.
+
+## Context-dependent mechanism
+
+- **Working definition:** A behavioural or institutional mechanism whose value and effects depend on its function, level of operation, scale, intensity, scope conditions, surrounding mechanisms, and institutional ecology.
+- **Purpose in this project:** Requires researchers to identify beneficial and pathological expressions, interactions, trade-offs, and correction rather than attach fixed approval or disapproval to a mechanism label.
+- **Related concepts:** Scope condition, mechanism, institutional fit, interaction effect, level of organisation, scale, trade-off.
+- **Exclusions:** The claim that no generalisation is possible, that all contexts are unique, or that normative evaluation is merely relative.
+- **Unresolved questions:** Which contextual features are causally decisive, how stable mechanism families are across cases, and what evidence warrants transfer.
+
+## Externality
+
+- **Working definition:** A material cost, risk, or benefit of an action or institutional arrangement borne by people or systems not fully represented in the actor's decision.
+- **Purpose in this project:** Identifies one class of reasons why individual or lower-level control may require coordination, constraint, compensation, or third-party safeguards.
+- **Related concepts:** Spillover, affected interests, collective-action problem, public good, risk transfer, accountability.
+- **Exclusions:** Every effect on another person, a presumption that state intervention is the remedy, or a conclusion about how costs and benefits should be weighted.
+- **Unresolved questions:** Which effects count as substantial, how diffuse and future impacts are represented, and which level can address them without creating greater harms.
+
+## Non-domination
+
+- **Working definition:** Secure freedom from subjection to another agent's or institution's uncontrolled capacity for arbitrary interference.
+- **Purpose in this project:** Evaluates power structures that can constrain agency even when interference is infrequent, benevolent, or formally lawful.
+- **Related concepts:** Republican freedom, autonomy, arbitrary power, contestability, dependence, rule of law.
+- **Exclusions:** Freedom from every interference, absence of all authority, or the assumption that benevolent outcomes cure uncontrolled power.
+- **Unresolved questions:** What makes interference arbitrary, which controls are sufficiently effective, and how domination operates through private, collective, or diffuse structural power.
+
+## Systemic risk
+
+- **Working definition:** The possibility that disruption, error, abuse, or failure propagates across connected institutions or centres and materially impairs the functioning or rights-protecting capacity of the wider system.
+- **Purpose in this project:** Sets a boundary for autonomy and protected experimentation and directs attention to containment, modularity, redundancy, monitoring, and stopping conditions.
+- **Related concepts:** Cascading failure, contagion, fragility, resilience, containment, institutional ecology, tail risk.
+- **Exclusions:** Every local loss, a rhetorical label for suppressing unconventional conduct, or a licence for unbounded precautionary authority.
+- **Unresolved questions:** Which propagation pathways and thresholds matter, who may impose safeguards, and how to balance low-probability harm against autonomy and experimentation.
 
 ## Prototype
 

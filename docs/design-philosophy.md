@@ -2,9 +2,11 @@
 
 ## Institutions are technologies
 
-An institution is not only a rule, an organisation, or a building. It is a technology for shaping recurring patterns of human interaction.
+An institution is a durable system of formal or informal rules, roles, practices, and expectations that structures recurring human interaction and collective action. It is not identical to an organisation, legal body, building, or written rule.
 
 Institutions distribute attention, authority, information, voice, incentives, responsibility, memory, and opportunities for correction. They influence not only what people may do, but what they notice, how they interpret one another, which behaviours are rewarded, and which forms of cooperation become stable.
+
+Describing institutions as **coordination technologies** is a functional perspective: it directs attention to what institutional arrangements do and how their mechanisms work. It is neither a complete definition nor a claim that institutions are neutral instruments. Institutions also constitute relationships, identities, rights, obligations, authority, and meaning. The older phrase **political technology** is used only when discussing this functional lens in explicitly political settings; it is a project metaphor, not an established empirical fact.
 
 ## Bio-inspired institutional design
 
@@ -23,6 +25,8 @@ It means that biological and behavioural knowledge can reveal:
 - and useful design analogies.
 
 Biological systems provide concepts such as variation, selection, feedback, redundancy, modularity, distributed control, memory, plasticity, homeostasis, immune response, and programmed termination. These concepts may inspire institutional mechanisms, but every translation from biology to politics must be justified rather than assumed.
+
+Each use must state whether a biological concept is an **empirical comparison**, a **heuristic analogy**, or a **proposed design inspiration**. None of these statuses independently supplies normative authority. In particular, individual autonomy, subsidiarity, decentralisation, and polycentricity are not biologically mandated.
 
 ## From metaphor to mechanism
 
@@ -62,11 +66,39 @@ Example:
 - **Prototype:** A deliberative process that records pre-deliberation and post-deliberation judgements separately.
 - **Evaluation:** Compare accuracy, learning, legitimacy, and minority-information retention across process designs.
 
+## Begin with individual autonomy
+
+The individual is an autonomous adaptive agent and the first centre of judgement, experimentation, learning, responsibility, and action. The project therefore adopts this normative presumption:
+
+> **Institutional design should begin with a presumption of individual autonomy. Functions should remain under the control of individuals whenever those individuals can perform them competently without imposing unacceptable costs or risks on others. Higher institutional levels require justification when they override or replace lower-level agency.**
+
+This presumption guards against over-collectivisation. It does not make autonomy absolute, deny social dependence, or assume equal competence. Institutions can enable autonomy through rights, education, resources, information, association, and protection from domination. They may limit conduct where substantial externalities, coercion, domination, systemic risk, or third-party rights make independent action unjustifiable. Such limits must identify the affected interests, the collective-action problem, the appropriate level, less restrictive alternatives, accountability, and correction.
+
+Empirical research can test autonomy's functional conditions and consequences. It cannot derive its moral importance from biology or behavioural prevalence.
+
+## Coordinate a polycentric adaptive order
+
+Society contains multiple **adaptive centres**: agents or organised units able to perceive relevant conditions, exercise some judgement, act within a domain, and learn from feedback. Individuals, households, associations, workplaces, communities, municipalities, regions, states, supranational bodies, professional communities, and temporary problem-solving bodies may all function as centres, without thereby having equal authority, competence, responsibility, or moral standing.
+
+> **Institutions should coordinate autonomous centres across multiple levels without replacing their capacities unnecessarily. Authority should be located at the level best able to address the relevant problem while remaining accountable to those affected.**
+
+Polycentric coordination is not decentralisation by default. Scale, spillovers, information, enforcement, rights protection, and systemic risk can justify higher-level or cross-level action. Local knowledge, responsibility, diversity, and reversibility can justify lower-level control. Design must ask which function belongs at which level, under whose control, with what feedback, and subject to which safeguards.
+
+The surrounding **institutional ecology** matters. Overlap, competition, cooperation, redundancy, nesting, dependency, conflict, mutual correction, and failure propagation can change the value of an arrangement. Local efficiency can create system fragility; local redundancy can create system resilience.
+
+## Evaluate mechanisms in context
+
+> **No institutional or behavioural mechanism should be classified as inherently desirable or undesirable independently of its function, scale, intensity, context, level of operation, and relationship to other mechanisms.**
+
+For example, conformity can support coordination or contribute to groupthink; competition can support discovery or destructive status races; hierarchy can permit rapid coordination or domination; anonymity can protect dissent or weaken accountability; redundancy can improve resilience or increase cost; scepticism can support error correction or paralyse cooperation; and norm enforcement can sustain cooperation or persecute dissent. These pairings illustrate questions to investigate, not universal claims.
+
+Every mechanism proposal should specify its function, level, scale, intensity, scope conditions, beneficial and pathological expressions, interactions, trade-offs, and correction mechanisms. A mechanism supported in one setting or analytical level must not be transferred to another without an explicit warrant.
+
 ## Human nature is both resource and risk
 
 Bio-inspired institutional design begins from the observation that human beings are neither purely rational nor inherently irrational. The objective is to design institutions for the humans we actually are.
 
-The same human capacities often have constructive and destructive expressions.
+The same human capacities often have constructive, destructive, or mixed expressions.
 
 - Loyalty can sustain cooperation or suppress truth.
 - Moral conviction can motivate courage or persecution.
@@ -79,15 +111,30 @@ Institutional design must therefore avoid a simplistic division between good and
 
 ## Channel, don't suppress
 
-Institutions should understand and channel human nature rather than attempt to suppress it.
+Institutions should understand and channel human nature rather than attempt to suppress it or pretend it can be designed away.
 
-Curiosity, play, dissent, status-seeking, myth-making, emotional commitment, and experimentation have all contributed to human progress while also carrying genuine risks. Healthy institutions should regulate and channel these capacities rather than eliminate them.
+Curiosity, play, dissent, myth-making, identity, status-seeking, emotional commitment, competition, risk-taking, and experimentation may be productive, destructive, or mixed depending on their expression and regulation. The purpose of channelling is not to celebrate every expression. It is to create incentives, boundaries, feedback, and routes of correction that preserve constructive capacities while limiting domination, coercion, violence, deception, and systemic harm.
+
+> **Intelligent institutions do not attempt to eliminate error, variation, or unconventional thought. They create conditions in which these can be explored, evaluated, and corrected without allowing local failure to become systemic failure.**
 
 ## Institutional sandboxes and protected experimentation
 
-Healthy societies require protected environments where unconventional ideas, social innovations, mistaken hypotheses, and institutional experiments can be explored without exposing the larger system to unacceptable risk.
+Healthy societies require protected environments where unconventional ideas, social innovations, mistaken hypotheses, dissent, and institutional experiments can be explored without exposing the larger system to unacceptable risk.
 
-Science, artistic expression, pilot projects, regulatory sandboxes, and open-source communities all illustrate this principle. Intelligent institutions do not eliminate error. They make it possible to make mistakes safely, detect them early, learn from them, and adapt.
+Institutional sandboxes are not merely innovation programmes. Depending on their purpose, they may serve as protected spaces for dissent, error-containing environments, norm laboratories, safety valves, experimental jurisdictions, or learning systems. Science, artistic expression, pilot projects, regulatory sandboxes, and open-source communities illustrate different aspects of the principle without establishing a universal model.
+
+Protected experimentation requires boundary conditions. A proposal should specify:
+
+- the domain and duration of the experiment;
+- who participates and whose informed consent is required;
+- which harms and rights violations remain prohibited;
+- how effects on non-participants and affected third parties are prevented or remedied;
+- what monitoring, independent review, and stopping rules apply;
+- which decisions and consequences are reversible;
+- how evidence and dissent are preserved;
+- and how local failure is prevented from propagating into systemic failure.
+
+A sandbox contains risk; it does not make harmful conduct acceptable or shift experimental costs onto people without justification.
 
 ## Guardrails are part of intelligence
 

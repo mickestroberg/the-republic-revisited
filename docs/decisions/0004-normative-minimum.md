@@ -15,6 +15,7 @@ Phase 0 cannot provide a complete theory of justice or settle all conflicts amon
 Adopt [`../normative-minimum.md`](../normative-minimum.md) as a threshold framework for evaluating candidate institutions. Its current conditions concern:
 
 - equal moral standing and non-discrimination;
+- a presumption of individual autonomy;
 - security, bodily integrity, and basic agency;
 - freedom from domination and arbitrary power;
 - meaningful voice and contestability;
