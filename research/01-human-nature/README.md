@@ -1,6 +1,6 @@
 # 01 — Human Nature
 
-**Status: Seed**
+**Status: Scoping pilot**
 
 ## Purpose
 
@@ -38,3 +38,21 @@ The objective is not a complete theory of human nature. It is an evidence-graded
 - unresolved disputes.
 
 Evidence about a characteristic at one level or in one context must not be transferred to another without justification. This programme may investigate the functional conditions of autonomy, but it does not establish autonomy's moral status or begin institutional design.
+
+## Phase I pilot
+
+The current work establishes the research architecture and tests it on two contrasting mechanism families:
+
+1. [`fairness sensitivity and norm monitoring`](fairness-and-norm-monitoring/);
+2. [`conformity and dissent`](conformity-and-dissent/).
+
+These pilots were selected because each can have beneficial, pathological, or mixed expressions depending on function, level, scale, intensity, context, and institutional ecology.
+
+Architecture:
+
+- [`scoping-map.md`](scoping-map.md) — provisional map of major domains;
+- [`research-protocol.md`](research-protocol.md) — Phase I search, appraisal, and stopping rules;
+- [`candidate-characteristics.md`](candidate-characteristics.md) — ungraded initial candidate list;
+- [`synthesis-template.md`](synthesis-template.md) — standard record for later evidence-graded syntheses.
+
+The pilot review is maintained in [`../../reviews/phase-1-pilot-review.md`](../../reviews/phase-1-pilot-review.md). The full 20–30-characteristic inventory has not begun.
