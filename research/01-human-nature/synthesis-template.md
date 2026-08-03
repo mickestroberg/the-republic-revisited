@@ -48,6 +48,19 @@ A synthesis record normally references one or more [`source-extraction records`]
 - Qualitative, ethnographic, historical, or comparative work:
 - Replications and reanalyses:
 
+## Developmental and cultural coverage plan
+
+- **Relevant age ranges or life stages:**
+- **Expected developmental change and proposed pathway:**
+- **Cultures, communities, languages, and social settings studied:**
+- **Task meaning across settings:** Equivalent | Partly comparable | Not comparable | Not established
+- **Translation and measurement equivalence:**
+- **Populations and institutional contexts absent:**
+- **Claim narrowing required by missing coverage:** Yes | No | Unresolved — [reason]
+- **Grade withholding required because generality exceeds sampling:** Yes | No | Unresolved — [reason]
+
+“Not sampled” must never be translated into either “absent” or “universal.”
+
 ## Populations and cultures
 
 - Populations and recruitment:

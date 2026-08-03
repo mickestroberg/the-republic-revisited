@@ -157,6 +157,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
 - [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
+- [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.

@@ -165,7 +165,11 @@ Design proposals move through:
 
 ## Standard research record
 
-Each substantive research entry should use the reusable template in [`evidence-protocol.md`](evidence-protocol.md#reusable-research-record-template). The template records exact claim wording, type, causal status, evidence grade, scope conditions, contextual mechanism analysis, source appraisal, replication, competing interpretations, normative commitments, conditional design implications, risks, and revision history.
+Research should preserve a traceable sequence: search documentation, bibliographic citation, source extraction, exact claim synthesis, evidence grade, conditional design implication, and any later book or podcast interpretation. These are connected records with distinct purposes, not interchangeable labels.
+
+Each substantive research entry should use the reusable template in [`evidence-protocol.md`](evidence-protocol.md#reusable-research-record-template) or an approved phase-specific layered equivalent. The Phase I [`research protocol`](../research/01-human-nature/research-protocol.md) separates compact source records from exact claim syntheses and adds reproducible search logs and bounded grade calibration.
+
+Source records do not receive project evidence grades. Claim syntheses normally link one or more source IDs, state convergence and conflict, calibrate wording before comparing grades, and preserve developmental, cultural, contextual, cross-level, ecological, normative, and design boundaries.
 
 Phase-specific documents may add fields, but they should not remove the separation among evidence, interpretation, values, and design.
 

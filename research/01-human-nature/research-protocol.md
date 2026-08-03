@@ -110,6 +110,26 @@ Every included empirical source should record, where available:
 
 If an effect size is unavailable, record that absence and do not infer magnitude from a *p* value or qualitative label.
 
+## Quantitative extraction rules
+
+For quantitative evidence, record where available:
+
+- sample size and the unit counted;
+- direction of effect;
+- effect-size estimate and metric;
+- confidence interval or another stated uncertainty measure;
+- heterogeneity across studies, sites, groups, tasks, or model specifications;
+- preregistration status and material deviations;
+- correction for multiple testing;
+- attrition, exclusions, and the analysis population;
+- and statistical significance only alongside magnitude and uncertainty.
+
+Use `Reported`, `Derivable`, `Unavailable`, `Not reported`, `Not applicable`, or `Not yet extracted` rather than leaving a field blank. Record `Unclear` when the source cannot be classified reliably from the material checked.
+
+Do not fabricate an effect size or calculate one retrospectively when the source does not supply sufficient data. A derived value must identify the formula, inputs, assumptions, and contributor. Statistical significance is not substantive magnitude, and a non-significant result is not evidence of equivalence without an appropriate design and interval.
+
+At synthesis level, compare metrics only when the constructs, units, and designs make that comparison meaningful. Preserve material heterogeneity rather than hiding it behind a pooled or narrative average.
+
 ## Developmental evidence
 
 Separate:
@@ -123,6 +143,23 @@ Separate:
 
 Age differences in cross-sectional studies are not automatically developmental causes. Claims of early emergence do not establish innateness, genetic specification, universality, completeness, moral authority, or stability into adulthood.
 
+## Developmental and cultural coverage plan
+
+Before expanding any candidate domain, create a domain-specific plan that answers:
+
+- Which age ranges or life stages are relevant?
+- Is the construct expected to change developmentally, and through which proposed pathways?
+- Which cultures, communities, languages, or social settings have been studied?
+- Are task meanings equivalent across settings?
+- Are translation, construct comparability, and measurement equivalence addressed?
+- Which populations and institutional contexts remain absent?
+- Do sampling limitations require narrower claim wording?
+- Should the grade be withheld because apparent generality exceeds the sampled evidence?
+
+The plan must cover developmental evidence, cross-cultural evidence, construct comparability, measurement equivalence, sampling limitations, and institutional-context variation. It should guide queries and inclusion before searching, then be updated after screening to show actual coverage and material gaps.
+
+> “Not sampled” must never be translated into either “absent” or “universal.”
+
 ## Cross-cultural evidence
 
 A claim is not cross-cultural because participants have different nationalities within one convenience sample. Record the societies, communities, languages, livelihoods, institutions, recruitment practices, and measurement-equivalence evidence represented.
@@ -134,7 +171,7 @@ Use the following distinctions explicitly:
 - **Conditional:** reliable under stated developmental, cultural, task, motivational, or institutional conditions.
 - **Culturally variable:** form, prevalence, meaning, magnitude, or normative interpretation differs materially across cultural settings.
 
-Absence of evidence in a population is not evidence of universality, and it is not evidence that the mechanism is absent there.
+Absence of evidence in a population is not evidence of universality, and it is not evidence that the mechanism is absent there. Narrow or withhold a claim when its apparent generality exceeds sampling, construct comparability, translation quality, or measurement equivalence.
 
 ## Replication and contested landmarks
 
@@ -163,6 +200,8 @@ Withhold a grade when:
 The pilot may assign provisional grades to a few narrow claims to test consistency. It does not grade the full candidate list.
 
 Claim wording must be calibrated before evidence grades are compared. Reviewers may appear to disagree about grade when they are actually grading claims of different breadth. Use the project [`evidence-grade calibration protocol`](evidence-grade-calibration.md) for the current limited calibration and future controlled expansion.
+
+The current dual-pass exercise is a same-project procedural calibration, not inter-rater reliability or independent peer review. Grade A must not be assigned during the next expansion tranche unless the exact claim has passed calibration and received an independent external review. Same-author or Codex-based dual-pass work does not meet that external-review condition.
 
 ## Stopping and expansion rules
 

@@ -15,6 +15,14 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`bibliography.md`](bibliography.md) — working source map.
 - [`decisions/`](decisions/) — versioned conceptual decisions and their conditions for revision.
 
+## Phase I methodology
+
+- [`../research/01-human-nature/research-protocol.md`](../research/01-human-nature/research-protocol.md) — operational search, extraction, coverage, synthesis, calibration, and stopping rules.
+- [`../research/01-human-nature/search-log-template.md`](../research/01-human-nature/search-log-template.md) — reproducible query and screening record.
+- [`../research/01-human-nature/source-extraction-template.md`](../research/01-human-nature/source-extraction-template.md) — compact source-level extraction without a project evidence grade.
+- [`../research/01-human-nature/synthesis-template.md`](../research/01-human-nature/synthesis-template.md) — exact claim synthesis linked to source records.
+- [`../research/01-human-nature/evidence-grade-calibration.md`](../research/01-human-nature/evidence-grade-calibration.md) — limited dual-pass calibration and Grade A restriction.
+
 ## Public outputs
 
 - [`../manuscript/`](../manuscript/) — book manuscript and exploratory outline.

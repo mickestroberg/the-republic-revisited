@@ -39,9 +39,9 @@ Do not leave a field blank when its status matters. Use `Reported`, `Not reporte
 | Task, treatment, or exposure | [Description or explicit status] |
 | Comparison or control | [Description or explicit status] |
 | Outcome measures | [Description or explicit status] |
-| Preregistration status | Reported \| Not reported \| Not applicable \| Not yet searched \| Unclear |
-| Attrition or exclusions | Reported \| Not reported \| Not applicable \| Not extracted \| Unclear — [value if known] |
-| Multiple-testing correction | Reported \| Not reported \| Not applicable \| Not extracted \| Unclear — [method if known] |
+| Preregistration status | Reported \| Unavailable \| Not reported \| Not applicable \| Not yet searched \| Unclear |
+| Attrition or exclusions | Reported \| Derivable \| Unavailable \| Not reported \| Not applicable \| Not yet extracted \| Unclear — [value if known] |
+| Multiple-testing correction | Reported \| Derivable \| Unavailable \| Not reported \| Not applicable \| Not yet extracted \| Unclear — [method if known] |
 
 ## Results and causal status
 

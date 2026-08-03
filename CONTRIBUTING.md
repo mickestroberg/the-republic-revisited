@@ -46,6 +46,19 @@ Substantive empirical and historical claims should cite reliable sources. Prefer
 
 Popular summaries may be useful for orientation but should not be the sole foundation for important claims.
 
+### Preserve the research chain
+
+Contributors should distinguish and link:
+
+1. a bibliographic citation, which identifies a source;
+2. a source-extraction record, which documents what that source contributes without grading the paper as a whole;
+3. an exact claim synthesis, which combines one or more source records within stated scope;
+4. an evidence grade, which attaches only to that exact empirical, theoretical, or interpretive claim;
+5. a conditional design implication, which also requires an explicit normative premise and is not an institution;
+6. a manuscript or podcast interpretation, which communicates the canonical research without becoming an unsupported parallel source.
+
+Phase I contributors should use the [`search log`](research/01-human-nature/search-log-template.md), [`source-extraction template`](research/01-human-nature/source-extraction-template.md), [`synthesis template`](research/01-human-nature/synthesis-template.md), and [`calibration protocol`](research/01-human-nature/evidence-grade-calibration.md). Do not reconstruct a search log retrospectively as though it were contemporaneous.
+
 ### Grade uncertainty
 
 Where possible, use the following provisional scale:
@@ -56,6 +69,8 @@ Where possible, use the following provisional scale:
 - **D — Exploratory:** Speculative, metaphorical, or insufficiently tested.
 
 Grades attach to exact empirical, theoretical, or interpretive claims within stated scope conditions—not to papers, authors, fields, normative claims, or analogies. Follow the assignment and revision procedure in [`docs/evidence-protocol.md`](docs/evidence-protocol.md).
+
+Claim wording and scope must be compared before letter grades. Same-author or Codex dual-pass calibration is a structured protocol check, not independent peer review. Grade A requires the review conditions stated in the evidence protocol.
 
 ### Preserve competing hypotheses
 
