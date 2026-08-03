@@ -166,10 +166,14 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-1-pilot-review.md`](reviews/phase-1-pilot-review.md) — assessment of the two scoping pilots and conditions for expansion.
 - [`research/01-human-nature/candidate-tranche-1-synthesis.md`](research/01-human-nature/candidate-tranche-1-synthesis.md) — cross-candidate synthesis for the first controlled expansion.
 - [`reviews/phase-1-candidate-tranche-1-review.md`](reviews/phase-1-candidate-tranche-1-review.md) — assessment and next-step recommendation for candidate tranche 1.
+- [`research/01-human-nature/midpoint/`](research/01-human-nature/midpoint/) — draft comparison of six Phase I mechanism families and completion options.
+- [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-This repository has completed **Phase 0 as a stable draft** and merged the Phase I scoping architecture and two bounded pilots as the stable pilot foundation. Candidate tranche 1 is in progress on four mechanism families; it is not finalised and the full Phase I inventory is not complete.
+**Phase 0 is completed. The Phase I pilot and Candidate Tranche 1 are completed. The Phase I mid-point synthesis is in draft, and Phase I is not complete.**
+
+The draft midpoint compares six mechanism families and recommends a balanced final tranche covering bounded cognition, social cognition, affect and risk appraisal, and cultural learning. That recommendation remains subject to review and does not begin the tranche, Phase II, or institutional design.
 
 The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 

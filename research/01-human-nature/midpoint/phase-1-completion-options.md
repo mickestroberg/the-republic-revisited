@@ -8,14 +8,14 @@ Any option must preserve the canonical workflow, developmental and cultural cove
 
 ## Option A — Minimal completion
 
-### Scope
+### Option A scope
 
 Add two composite domains:
 
 1. bounded cognition, attention, memory, and social inference;
 2. affect, motivation, learning, and cultural transmission.
 
-### Assessment
+### Option A assessment
 
 - **Expected records:** Approximately 8–12 exact claims and 12–18 principal source records.
 - **Overlap:** High internal breadth; moderate overlap with Phases II and III.
@@ -25,13 +25,13 @@ Add two composite domains:
 - **Sprawl risk:** Low, but achieved partly by over-compression.
 - **Completion criterion:** Each composite must still separate attention, memory, perspective, affect, motivation, and transmission claims.
 
-### Judgment
+### Option A judgment
 
 This option is efficient but not sufficient. It closes headings more than explanatory gaps and would weaken the distinction-first method established by the first six families.
 
 ## Option B — Balanced completion
 
-### Scope
+### Option B scope
 
 Add four bounded mechanism families:
 
@@ -42,7 +42,7 @@ Add four bounded mechanism families:
 
 Apply autonomy and agency, development, culture, measurement equivalence, and institutional setting as cross-cutting requirements rather than extra candidate silos.
 
-### Assessment
+### Option B assessment
 
 - **Expected records:** Approximately 14–20 exact claims, 20–28 principal source records, and at least eight calibrated claims.
 - **Overlap:** Purposeful bridges to Phases II and III, with reciprocity, aggression, broad reputation, sanctions, and collective intelligence explicitly deferred.
@@ -58,11 +58,11 @@ The six completed families cover normative response, social influence, variation
 
 ## Option C — Expanded completion
 
-### Scope
+### Option C scope
 
 Create separate reviews for bounded attention, memory, motivated reasoning, perspective-taking, shared intentionality, emotion, moral emotion, risk perception, learning, imitation, cultural transmission, autonomy/agency, aggression, reciprocity, and reputation.
 
-### Assessment
+### Option C assessment
 
 - **Expected records:** Approximately 35–55 exact claims and 50–80 principal source records.
 - **Overlap:** Extensive overlap with Phases II, III, and V.
@@ -72,7 +72,7 @@ Create separate reviews for bounded attention, memory, motivated reasoning, pers
 - **Sprawl risk:** High. The candidate inventory could become encyclopaedic without improving later decisions.
 - **Completion criterion:** Difficult to state without arbitrary exhaustion; stopping would remain contested.
 
-### Judgment
+### Option C judgment
 
 This option is not justified at midpoint. Several proposed domains belong to later phases or are better treated as modifiers and subcomponents.
 

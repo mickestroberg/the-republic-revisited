@@ -28,7 +28,7 @@
 
 ## 3. Play, exploration, and experimentation
 
-- **Principal distinctions:** Play, exploration, exploitation, curiosity, novelty seeking, simulation, practice, risk taking, and institutional experimentation are separate constructs ([domain plan](../play-exploration-and-experimentation/domain-plan.md#required-distinctions)).
+- **Principal distinctions:** Play, exploration, exploitation, curiosity, novelty seeking, simulation, practice, risk taking, and institutional experimentation are separate constructs ([domain plan](../play-exploration-and-experimentation/domain-plan.md#domain-boundary)).
 - **Strongest bounded claims:** Some reviewed developmental tasks show broader option or hypothesis sampling by children ([PLAY-01](../play-exploration-and-experimentation/claim-syntheses.md#play-01-broader-search-in-some-developmental-tasks)); March's formal model demonstrates a model-bound time-horizon tension ([PLAY-03](../play-exploration-and-experimentation/claim-syntheses.md#play-03-explorationexploitation-tension-in-a-formal-model)).
 - **Withheld or contested:** [PLAY-02](../play-exploration-and-experimentation/claim-syntheses.md#play-02-historical-review-conclusion-and-current-evidence-status) gives Grade B only to the historical statement about a 2013 review; today's broad evidence state is withheld, and the original B/C calibration disagreement remains. Comparative play does not license design ([PLAY-04](../play-exploration-and-experimentation/claim-syntheses.md#play-04-comparative-play-does-not-license-institutional-design)).
 - **Coverage limits:** Cross-cultural development, adult field behaviour, harm distribution, and institutional experiments lack adequate synthesis.
