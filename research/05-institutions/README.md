@@ -4,7 +4,7 @@
 
 ## Purpose
 
-This programme compares institutions that organise knowledge, disagreement, authority, cooperation, and correction.
+This programme compares institutions that organise knowledge, disagreement, authority, cooperation, and correction. It evaluates both internal performance and **institutional ecology**: relationships among institutions, jurisdictions, organisations, and adaptive centres.
 
 ## Initial cases
 
@@ -30,7 +30,11 @@ This programme compares institutions that organise knowledge, disagreement, auth
 - How is memory maintained?
 - How is capture resisted?
 - How are obsolete procedures removed?
+- Which other centres does the institution overlap with, depend on, compete with, or support?
+- Which forms of cooperation, nesting, redundancy, conflict, and mutual correction affect performance?
+- Can internal efficiency create system-level fragility, or internal redundancy create system-level resilience?
+- How can failure propagate beyond the institution, and what contains it?
 
 ## Central question
 
-> Which institutional mechanisms repeatedly support legitimate, informed, and corrigible collective judgement?
+> Which institutional mechanisms and ecological relationships repeatedly support legitimate, informed, and corrigible judgement and action at the relevant level?

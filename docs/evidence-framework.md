@@ -2,70 +2,28 @@
 
 ## Purpose
 
-This framework is used to prevent strong institutional conclusions from resting on weak, narrow, or misunderstood evidence.
+This page is the concise entry point to the project's evidence standards. The canonical operational rules, claim taxonomy, grading procedure, source standards, revision rules, and reusable research-record template are in [`evidence-protocol.md`](evidence-protocol.md).
+
+## Core rules
+
+1. Grade a precisely worded claim, not a paper, author, method, or field.
+2. State scope conditions before assigning confidence.
+3. Separate empirical findings, interpretations, normative commitments, design implications, and design hypotheses.
+4. Do not give normative claims or analogies empirical evidence grades.
+5. Preserve conflicting findings and live alternative explanations.
+6. Evaluate mechanisms by function, level, scale, intensity, context, and interaction rather than as inherently good or bad.
+7. Do not transfer findings or mechanisms across contexts or analytical levels without justification.
+8. Revise grades when new evidence or better claim wording changes the assessment.
 
 ## Evidence grades
 
-### Grade A — Robust
-
-A finding is supported across several of the following:
-
-- independent research groups;
-- multiple methods;
-- large or representative samples;
-- cross-cultural contexts;
-- longitudinal or field evidence;
-- successful replication;
-- meta-analysis or high-quality systematic review.
-
-### Grade B — Strong but conditional
-
-The finding is well supported but depends on known conditions such as task type, culture, group composition, incentive structure, or measurement method.
-
-### Grade C — Plausible and contested
-
-Evidence is meaningful but competing interpretations, replication problems, limited generality, or unresolved methodological concerns remain.
-
-### Grade D — Exploratory
-
-The claim is speculative, metaphorical, based on limited evidence, or proposed primarily as a research hypothesis.
-
-## Separate claim types
-
-Each document should identify whether a statement is:
-
-- **descriptive** — what appears to occur;
-- **causal** — what produces what;
-- **functional** — what problem a mechanism may solve;
-- **normative** — what should be valued or protected;
-- **design-oriented** — what institutional consequence is proposed;
-- **predictive** — what outcome is expected under specified conditions.
-
-## Scope conditions
-
-Every important empirical claim should record where possible:
-
-- population;
-- culture;
-- time period;
-- task;
-- group size;
-- incentive structure;
-- institutional context;
-- and known boundary conditions.
-
-## Replication and publication bias
-
-The project should actively note:
-
-- preregistration status;
-- direct and conceptual replications;
-- effect-size uncertainty;
-- selective reporting concerns;
-- and whether a claim is popular beyond what the evidence supports.
+| Grade | Meaning | Minimum interpretation |
+|---|---|---|
+| **A — Robust within stated scope** | Convergent, independently scrutinised evidence with major bias and alternative explanations materially narrowed | Reliable for the exact population, setting, measure, and causal status stated; not universal or final |
+| **B — Strong but conditional** | Credible convergent support with known heterogeneity or boundary conditions | Useful when its conditions are carried into interpretation and design |
+| **C — Plausible and contested** | Meaningful but limited, inconsistent, indirect, or methodologically vulnerable evidence | Suitable for further research and low-risk exploration, not sole support for high-stakes design |
+| **D — Exploratory** | Preliminary, anecdotal, analogical, underspecified, or substantially untested support | A research lead, not an established finding |
 
 ## Design threshold
 
-No single Grade C or D claim should serve as the sole foundation for a major institutional mechanism.
-
-Exploratory evidence may inspire prototypes, but high-stakes design should rely on convergent evidence, explicit safeguards, and reversible testing.
+No single Grade C or D claim should serve as the sole empirical foundation for a high-stakes institutional mechanism. Stronger evidence still does not prove that a novel design is effective or normatively justified. Design proposals require separate value premises, alternative mechanisms, failure-mode analysis, safeguards, and staged evaluation.

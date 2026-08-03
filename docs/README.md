@@ -1,0 +1,18 @@
+# Documentation Index
+
+The Phase 0 documentation establishes the project's research boundaries and controls. Start with the concise [`research principles`](research-principles.md), then use the documents below for their full arguments and operational rules.
+
+- [`vision.md`](vision.md) — project purpose and long-term direction.
+- [`conceptual-framework.md`](conceptual-framework.md) — object of study, autonomy, polycentric coordination, analytical levels, and performance dimensions.
+- [`normative-minimum.md`](normative-minimum.md) — provisional floor for acceptable institutional arrangements.
+- [`methodology.md`](methodology.md) — research sequence, analytical levels, mechanism mapping, and comparative methods.
+- [`evidence-framework.md`](evidence-framework.md) — concise entry point to evidence standards.
+- [`evidence-protocol.md`](evidence-protocol.md) — claim taxonomy, evidence grading, source standards, and research-record template.
+- [`research-questions.md`](research-questions.md) — questions carried into Phase I and later work.
+- [`terminology.md`](terminology.md) — project working definitions and unresolved boundaries.
+- [`design-philosophy.md`](design-philosophy.md) — argument for autonomy, polycentric coordination, contextual mechanisms, channelling, and protected experimentation.
+- [`roadmap.md`](roadmap.md) — research phases and deliverables.
+- [`bibliography.md`](bibliography.md) — working source map.
+- [`decisions/`](decisions/) — versioned conceptual decisions and their conditions for revision.
+
+The current readiness assessment is in the [`Phase 0 review`](../reviews/phase-0-review.md).

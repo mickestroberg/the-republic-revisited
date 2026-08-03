@@ -20,7 +20,7 @@ This project therefore asks:
 
 ## The central hypothesis
 
-Institutions are technologies for organising human interaction.
+Institutions are durable systems of formal or informal rules, roles, practices, and expectations that structure recurring human interaction and collective action. Analysing them as **coordination technologies** is a functional perspective, not a complete definition or a claim of political neutrality.
 
 Good engineering begins by understanding the properties of the material involved. Political institutions operate through human beings. Institutional design should therefore begin with the best available knowledge about the biological, cognitive, emotional, social, and cultural characteristics of our species.
 
@@ -35,7 +35,11 @@ The purpose of bio-inspired institutional design is therefore twofold:
 
 The project does not begin by attempting to design an entire state.
 
-Its initial object is the **collective judgement process**: the process through which dispersed knowledge, experience, interests, values, and perspectives are transformed into shared understanding, legitimate decisions, and coordinated action.
+Its initial object is **institutionally structured collective judgement, decision-making, and coordinated action**: the connected processes through which dispersed knowledge, experience, interests, values, and perspectives contribute to assessments, consequential choices, and implementation.
+
+Phase 0 distinguishes the three functions because a well-supported judgement does not by itself determine a legitimate decision, and a legitimate decision does not guarantee effective or just coordination. See the [`conceptual framework`](docs/conceptual-framework.md) for the full definitions and open alternatives.
+
+The project also begins with a normative presumption of individual autonomy and treats society as a polycentric adaptive order. Individuals are the first centres of judgement and action; institutions coordinate many centres across levels and must justify unnecessary replacement of lower-level agency. This does not make autonomy absolute or decentralisation universally superior.
 
 The project distinguishes four problems that are often conflated:
 
@@ -59,13 +63,15 @@ Interaction patterns
         ↓
 Collective emergence
         ↓
-Design principles
+Institutions and institutional ecology
         ↓
-Institutional mechanisms
-        ↓
-Competing prototypes
-        ↓
-Evaluation and revision
+Empirical findings and interpretations ──┐
+                                         ├─→ Conditional design implications
+Explicit normative commitments ─────────┘
+                                                    ↓
+                                      Competing mechanisms and prototypes
+                                                    ↓
+                                         Evaluation and revision
 ```
 
 This sequence is intended to prevent a common failure in political thought: beginning with a desired institution and searching afterwards for arguments to support it.
@@ -118,7 +124,7 @@ The goal is not to produce a complete theory of human nature. It is to identify 
 
 ## Guiding commitments
 
-The project is committed to the following principles:
+The concise [`research principles`](docs/research-principles.md) are the project's anchor. In summary, the project is committed to:
 
 - **Evidence before opinion.** Empirical claims should be supported and graded by evidential strength.
 - **Normative transparency.** Moral and political assumptions must be stated rather than disguised as scientific conclusions.
@@ -126,23 +132,32 @@ The project is committed to the following principles:
 - **Corrigibility.** No claim, model, mechanism, or institution is beyond revision.
 - **Pluralism.** No single discipline has a sufficient model of the human being.
 - **Anti-capture design.** Institutions must be evaluated under strategic behaviour, not only under good intentions.
+- **Autonomy without absolutism.** Individual control is presumed, while substantial externalities, domination, collective-action constraints, systemic risk, and third-party rights can justify proportionate limits.
+- **Polycentric coordination.** Authority is allocated by function, level, control, feedback, and safeguards rather than a general preference for centralisation or decentralisation.
+- **Context-dependent analysis.** Mechanisms are evaluated by function, scale, intensity, level, context, interaction, and trade-offs rather than as inherently good or bad.
 - **Channel rather than suppress.** Human capacities such as curiosity, play, dissent, status-seeking, myth-making, emotional commitment, and experimentation should be directed toward constructive expression rather than treated as defects to eliminate.
 - **Protected experimentation.** New ideas and institutional mechanisms should be tested in bounded environments where mistakes can be detected and learned from without exposing the larger system to unacceptable risk.
 - **Open contribution.** The project is public, English-language, and designed for critical participation.
 
 ## Repository map
 
-- [`docs/`](docs/) — vision, methodology, roadmap, research questions, terminology, and design philosophy.
+- [`docs/`](docs/) — indexed documentation for the vision, methodology, roadmap, terminology, and design philosophy.
+- [`docs/research-principles.md`](docs/research-principles.md) — concise anchor for research and later design work.
+- [`docs/conceptual-framework.md`](docs/conceptual-framework.md) — the Phase 0 object of study, analytical levels, performance dimensions, and inferential boundaries.
+- [`docs/normative-minimum.md`](docs/normative-minimum.md) — provisional minimum conditions for candidate institutions.
+- [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
+- [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
+- [`reviews/phase-0-review.md`](reviews/phase-0-review.md) — coherence review and readiness assessment for Phase I.
 
 ## Current status
 
-This repository is at **Milestone 1 / version 0.1**.
+This repository has completed **Phase 0 as a stable draft** and is ready to begin Phase I under the controls in the [`Phase 0 review`](reviews/phase-0-review.md).
 
-At this stage, the project has established its purpose, scope, methodology, terminology, research structure, and initial roadmap. It has not endorsed a final institutional model.
+The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, and initial roadmap. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 
 ## Contributing
 

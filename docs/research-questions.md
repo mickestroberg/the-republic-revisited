@@ -13,6 +13,25 @@
 - How should institutions distinguish between stable human constraints and behaviours produced by existing institutions?
 - Which human capacities should be channelled rather than suppressed?
 
+## Individual autonomy and agency
+
+- What conceptions of personal autonomy are compatible with dependence, care, social formation, and unequal enabling conditions?
+- Which functions can individuals perform competently under specified conditions, and which forms of support expand rather than replace their agency?
+- When do externalities, domination, coercion, systemic risk, or affected third parties' rights justify limiting individual control?
+- How should responsibility be allocated when autonomy is enabled, constrained, or displaced by institutions?
+- How can empirical evidence clarify autonomy's functional value and practical conditions without being treated as a source of its moral authority?
+- Which tensions among autonomy, equality, non-domination, protection, and collective action remain genuinely normative?
+
+## Polycentric coordination and institutional ecology
+
+- Which individuals, organisations, jurisdictions, and temporary bodies function as adaptive centres for a specified problem?
+- Which function should be performed at which level, under whose control, with what feedback, and subject to which safeguards?
+- Under what conditions do subsidiarity, decentralisation, or higher-level coordination improve competence, accountability, learning, rights protection, and resilience?
+- How do scale, spillovers, information requirements, enforcement demands, and systemic risk alter the appropriate allocation of authority?
+- How do overlap, competition, cooperation, redundancy, nesting, dependency, conflict, and mutual correction affect institutional performance?
+- When does apparently inefficient redundancy provide system-level resilience, and when does it merely increase cost or diffuse responsibility?
+- How do failures propagate across an institutional ecology, and which boundaries contain them without preventing useful coordination?
+
 ## Cooperation
 
 - What mechanisms make cooperation stable among non-kin and strangers?
@@ -70,5 +89,9 @@
 - Which trade-offs recur among legitimacy, competence, speed, participation, stability, and adaptability?
 - How can institutional prototypes be stress-tested before they receive significant authority?
 - How should institutions provide safe environments for experimentation while protecting society from systemic risk?
+- When should a sandbox operate as a space for dissent, a norm laboratory, an experimental jurisdiction, a safety valve, or an error-containing environment?
+- What consent, boundary, monitoring, reversibility, stopping, and third-party protections make protected experimentation legitimate?
 - Which forms of institutional play increase long-term adaptability?
 - What evidence would justify abandoning a proposed institution?
+
+For every proposed behavioural or institutional mechanism, research should ask about function, level of operation, scale, intensity, scope conditions, beneficial expression, pathological expression, interaction with other mechanisms, trade-offs, and correction mechanisms. Evidence from one context or level should not be transferred to another without justification.

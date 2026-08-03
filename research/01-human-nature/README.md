@@ -32,6 +32,9 @@ The objective is not a complete theory of human nature. It is an evidence-graded
 
 - a list of 20–30 institutionally relevant characteristics;
 - evidence grades and scope conditions;
-- constructive and destructive expressions of each characteristic;
+- beneficial, pathological, and mixed expressions by function, level, scale, intensity, and context;
+- interactions with other mechanisms and correction conditions;
 - preliminary institutional implications;
 - unresolved disputes.
+
+Evidence about a characteristic at one level or in one context must not be transferred to another without justification. This programme may investigate the functional conditions of autonomy, but it does not establish autonomy's moral status or begin institutional design.
