@@ -112,3 +112,9 @@ These mappings identify possible destinations, not chapter claims. The linked re
 - **Useful but unvalidated examples:** Government trust indices, audit regimes, crisis communication, and institutional apologies need current comparative evidence.
 - **Evidence not ready for public narrative:** Trust as a cause of political performance; public confidence as proof of legitimacy; or one universal repair formula.
 - **Oversimplification risks:** Maximising trust as an objective or confusing trust, compliance, confidence, reliance, legitimacy, and trustworthiness.
+
+## Phase I midpoint integration
+
+The [`mid-point integration assessment`](../research/01-human-nature/midpoint/book-and-podcast-integration.md#book) groups the six completed mechanism families around project questions rather than academic disciplines. Outline-level development can now use bounded distinctions concerning fairness, social influence, exploration, rank, identity, and trust. Sustained arguments about political legitimacy, collective intelligence, elite capture, institutional sandboxes, or ecological failure remain evidence pending.
+
+The working labels “the status animal” and “the tribal animal” should be reconsidered after the recommended final tranche because the canonical records split status, prestige, dominance, identity, in-group favour, and out-group hostility rather than treating each cluster as one trait.

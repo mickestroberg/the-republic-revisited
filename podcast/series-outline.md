@@ -203,3 +203,7 @@ The tranche supplies provisional research records, not episode scripts or resear
 - **Oversimplification risks:** Equating distrust with cynicism, treating apologies as repair, or collapsing interpersonal and institutional levels.
 
 All affected episodes remain **evidence pending** or **concept only**. Status changes require reviewed canonical records and source notes under the revision rule above.
+
+## Phase I midpoint integration
+
+The [`mid-point integration assessment`](../research/01-human-nature/midpoint/book-and-podcast-integration.md#podcast) finds that the current 12-episode arc remains a useful provisional scaffold. Episodes 4 and 7 now have bounded research spines, while Episodes 3, 5, 6, 8, 10, and 11 still depend on final-tranche, later-phase, historical, or institutional research. No episode is ready for a full script, and no status is promoted to **research-supported**.
