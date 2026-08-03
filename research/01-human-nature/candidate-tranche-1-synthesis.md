@@ -11,7 +11,7 @@ This controlled tranche applies the canonical workflow to four distinct mechanis
 3. [`social identity and coalition formation`](social-identity-and-coalition-formation/);
 4. [`trust and institutional trustworthiness`](trust-and-institutional-trustworthiness/).
 
-It does not collapse them into one theory. Thirteen claims with a selected grade, one claim with a retained B/C disagreement, and two withheld claims were built from sixteen principal source records. Eight exact claims received structured same-project dual-pass calibration. No Grade A was assigned.
+It does not collapse them into one theory. Sixteen claim records were built from sixteen principal source records. Current-state or compound propositions are withheld where the extracted evidence is insufficient, and PLAY-02 retains its original B/C calibration disagreement while separating a bounded historical review claim from an ungraded current-state claim. Eight exact claims received structured same-project dual-pass calibration. No Grade A was assigned.
 
 ## Recurring contextual modifiers
 

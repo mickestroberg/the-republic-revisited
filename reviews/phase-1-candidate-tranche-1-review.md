@@ -10,7 +10,7 @@
 
 Candidate tranche 1 applies the merged pilot foundation to play and exploration, status, social identity, and trust without beginning Phase II or institutional design. The workflow scaled well enough to support a bounded merge: every candidate has a domain plan, preserved search log, stable source records, exact claim syntheses, mechanism map, conditional implications, open questions, and two same-project calibration records.
 
-The tranche does not complete Phase I. It establishes thirteen selected evidence grades, one explicit B/C disagreement, and two withheld grades from sixteen principal source records. Eight claims were calibrated. No Grade A was assigned, and no calibration is described as independent peer review.
+The tranche does not complete Phase I. It establishes sixteen claim records from sixteen principal source records. Current-state or compound propositions are withheld where required, and PLAY-02 preserves an explicit B/C calibration disagreement while distinguishing the 2013 review's conclusion from the unreviewed present evidence state. Eight claims were calibrated. No Grade A was assigned, and no calibration is described as independent peer review.
 
 ## Workflow scalability
 
@@ -24,7 +24,7 @@ This was manageable for a principal-source tranche, but it will not scale to hig
 
 Sixteen stable source IDs distinguish paper-level contribution from claim-level grading. Extraction remained manageable because records were limited to principal sources and used explicit “not reported,” “not applicable,” and “not yet extracted” states.
 
-The main weakness is incomplete quantitative extraction. Several meta-analytic confidence intervals, heterogeneity estimates, participant totals, exclusions, and primary-study effects remain “not yet extracted.” The source set is sufficient for bounded wording and workflow assessment, but not for pooled public claims or comparative effect ranking.
+The main weakness is incomplete quantitative extraction. Several meta-analytic confidence intervals, heterogeneity estimates, participant totals, exclusions, and primary-study effects remain “not yet extracted.” The source set is sufficient for bounded wording and workflow assessment, but not for pooled public claims, comparative effect ranking, or a current assessment of pretend-play evidence.
 
 ### Claim synthesis and grading
 
@@ -74,7 +74,7 @@ All four candidates are mapped in the book and podcast outlines through links to
 | Calibration | Principal lesson | Result |
 |---|---|---|
 | PLAY-CAL-01 | Task behaviour is not a universal developmental trait | Wording narrowed; C |
-| PLAY-CAL-02 | Rejecting a broad unique-effect claim is not proving no effect | B/C disagreement retained |
+| PLAY-CAL-02 | A historical review conclusion is distinct from the evidence available today | Historical claim B; current-state claim withheld; original B/C disagreement retained |
 | STATUS-CAL-01 | A useful typology is not exhaustive or universal | Wording narrowed; B |
 | STATUS-CAL-02 | Prestige, attention, and competence are not equivalent | Wording narrowed; C |
 | ID-CAL-01 | In-group cooperation does not establish out-group attack | Wording narrowed; B |

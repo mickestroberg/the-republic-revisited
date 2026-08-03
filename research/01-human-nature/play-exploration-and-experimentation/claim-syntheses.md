@@ -14,14 +14,18 @@ Grades apply only to the exact wording below. No Grade A is assigned.
 - **Calibration:** [PLAY-CAL-01](calibration.md#play-cal-01-developmental-exploration).
 - **Revision note (2026-08-03):** Calibration narrowed “children explore more” to reviewed task programmes and separated observation from evolutionary interpretation.
 
-## PLAY-02 — Strong unique-effect claims about pretend play are not established
+## PLAY-02 — Historical review conclusion and current evidence status
 
-- **Exact claim:** Lillard and colleagues' 2013 critical review did not find the then-available evidence sufficient to establish that pretend play uniquely causes broad developmental benefits, while leaving narrower effects and later evidence open.
-- **Grade:** B/C disagreement retained — Pass A proposed B for the claim about the review's conclusion; Pass B proposed C because the evidential-status implication requires an updated search.
+- **Historical review claim:** Lillard and colleagues' 2013 critical review found the then-available evidence insufficient to establish that pretend play uniquely causes broad developmental benefits, while leaving narrower effects open.
+- **Historical review grade:** B — bounded to accurate reporting of the review's conclusion and coverage period; author-assessed.
+- **Current-state evidence claim:** Whether the evidence available today supports broad causal benefits attributed to pretend play.
+- **Current-state evidence grade:** Withheld — an updated search of later studies, reviews, and competing interpretations has not been conducted.
+- **Calibration disagreement:** The original B/C disagreement remains visible. Pass A assigned B to the bounded historical review claim. Pass B assigned C to the earlier unsplit wording because it could be read as a present evidential assessment based on one dated review. Splitting the claims does not retrospectively turn the two passes into agreement.
 - **Sources:** [PLAY-SRC-01](source-records.md#play-src-01-lillard-et-al-2013).
-- **Scope / causal status:** Claim about a review's assessment through its search period, not proof of no benefit.
+- **Scope / causal status:** The historical claim reports a review's assessment through its coverage period. It is neither proof of no benefit nor a current synthesis.
 - **Calibration:** [PLAY-CAL-02](calibration.md#play-cal-02-pretend-play-causal-claims).
-- **Revision note (2026-08-03):** “Play has no developmental effect” was rejected; the canonical record preserves the unresolved grade disagreement.
+- **Revision note (2026-08-03):** “Play has no developmental effect” was rejected; the canonical record preserved the unresolved B/C disagreement.
+- **Revision note (2026-08-03, final verification):** Final verification separated the historical review claim from the current-state evidence question. The former retains bounded Grade B; the latter is withheld pending an updated search. The original disagreement remains recorded rather than being forced into consensus.
 
 ## PLAY-03 — Exploration–exploitation tension in a formal model
 

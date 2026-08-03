@@ -19,7 +19,8 @@
 - **Pass A:** Replace absence claim with a dated claim about the review's assessment; B for accurate reporting of a major critical review.
 - **Pass B:** Use the same narrow wording but assign C until later studies and competing reviews are extracted; the source is a single, dated review.
 - **Disagreement type:** Source-appraisal and genuine grade disagreement.
-- **Reconciled wording / grade:** Canonical [PLAY-02](claim-syntheses.md#play-02-strong-unique-effect-claims-about-pretend-play-are-not-established); B/C disagreement retained.
+- **Final-verification clarification:** Pass A's B applies to the historical claim about what the 2013 review concluded. Pass B's C challenge arose because the earlier unsplit wording could be read as assessing the evidence available today. The canonical record now separates these propositions: the historical claim retains bounded Grade B, and the current-state claim is withheld pending an updated search. This clarification does not erase or recode either pass.
+- **Reconciled wording / grade:** Canonical [PLAY-02](claim-syntheses.md#play-02-historical-review-conclusion-and-current-evidence-status); original B/C disagreement retained in the calibration history, with the present-state proposition withheld.
 - **Lesson:** Evidence against a broad unique-effect claim is not evidence of no effect; an updated search could change the grade.
 
 No Grade A was assigned. Both canonical records include revision notes.
