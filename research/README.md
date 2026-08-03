@@ -35,3 +35,5 @@ Documents should use one of the following labels near the top:
 - `Status: Stable draft`
 
 No document should be treated as final.
+
+The Phase I pilot foundation is merged. [`Candidate tranche 1`](01-human-nature/candidate-tranche-1-synthesis.md) is a controlled expansion covering play and exploration, status, social identity, and trust; it does not complete the inventory.

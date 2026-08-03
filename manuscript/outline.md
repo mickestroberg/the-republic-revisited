@@ -72,3 +72,43 @@ The research records remain canonical. This outline only identifies possible des
 - **Central illustrative questions:** When is consensus independent evidence? Why can public agreement conceal private disagreement? When does minority challenge improve correction, and when does persistent dissent become noise, obstruction, or sabotage?
 - **Evidence not ready for public narrative:** A context-free conformity magnitude; a settled interpretation of Milgram; a complete groupthink theory; universal benefits of anonymity, private initial judgement, or protected dissent; and a synthesised account of emotional synchronisation.
 - **Oversimplification risks:** Describing conformity as irrational, dissent as courageous by definition, or a famous experiment or historical case as proof of a general mechanism.
+
+## Candidate tranche 1 mapping
+
+These mappings identify possible destinations, not chapter claims. The linked research records remain authoritative.
+
+### Play, exploration, and experimentation
+
+- **Canonical record:** [`../research/01-human-nature/play-exploration-and-experimentation/`](../research/01-human-nature/play-exploration-and-experimentation/)
+- **Likely chapters:** 5, 8–10, 18–20, and 24.
+- **Central narrative questions:** When does variation create knowledge? What makes an error informative, reversible, and containable? Who bears the cost of experimentation?
+- **Useful but unvalidated examples:** Regulatory sandboxes, scientific pilots, role play, simulation, and experimental jurisdictions require separate case evidence.
+- **Evidence not ready for public narrative:** Universal benefits of play; a direct path from childhood or animal play to political design; or comparative effectiveness of institutional sandboxes.
+- **Oversimplification risks:** Merging curiosity, play, novelty, risk, and experimentation or treating failure as harmless.
+
+### Status, prestige, and dominance
+
+- **Canonical record:** [`../research/01-human-nature/status-prestige-and-dominance/`](../research/01-human-nature/status-prestige-and-dominance/)
+- **Likely chapters:** 3, 6, 10, 15, 16, and 18–20.
+- **Central narrative questions:** When does recognition locate expertise, and when does visibility reproduce itself? How does respected influence differ from coercive control?
+- **Useful but unvalidated examples:** Scientific prizes, celebrity expertise, party leadership, and elite closure need domain-specific historical or organisational evidence.
+- **Evidence not ready for public narrative:** Two universal routes to rank; culturally general prestige cues; or a direct causal path from status psychology to Michels-style oligarchy.
+- **Oversimplification risks:** Calling every hierarchy dominance, every admired person competent, or every durable expert an entrenched elite.
+
+### Social identity and coalition formation
+
+- **Canonical record:** [`../research/01-human-nature/social-identity-and-coalition-formation/`](../research/01-human-nature/social-identity-and-coalition-formation/)
+- **Likely chapters:** 4, 11–16, 20, and 21.
+- **Central narrative questions:** How can a shared identity enable sacrifice and cooperation without making hostility inevitable? When do boundaries become politically consequential?
+- **Useful but unvalidated examples:** Crowds, movements, moral panics, wartime coalitions, and cross-cutting civic associations require dedicated historical evidence.
+- **Evidence not ready for public narrative:** A general coalition module, universal identity-fusion effects, or causal explanations of contemporary polarisation from minimal-group tasks.
+- **Oversimplification risks:** Calling all group attachment tribalism or treating in-group preference as proof of out-group hate.
+
+### Trust and institutional trustworthiness
+
+- **Canonical record:** [`../research/01-human-nature/trust-and-institutional-trustworthiness/`](../research/01-human-nature/trust-and-institutional-trustworthiness/)
+- **Likely chapters:** 1, 9–11, 18–21, and 24.
+- **Central narrative questions:** What makes reliance warranted? How can trust be checked, revised, and repaired? When is distrust a safeguard?
+- **Useful but unvalidated examples:** Government trust indices, audit regimes, crisis communication, and institutional apologies need current comparative evidence.
+- **Evidence not ready for public narrative:** Trust as a cause of political performance; public confidence as proof of legitimacy; or one universal repair formula.
+- **Oversimplification risks:** Maximising trust as an objective or confusing trust, compliance, confidence, reliance, legitimacy, and trustworthiness.

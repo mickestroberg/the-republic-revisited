@@ -161,3 +161,45 @@ These notes map research to possible episodes; they do not authorise scripting. 
 - **Evidence not yet strong enough for narrative assertion:** A universal benefit of private judgement, anonymity, or dissent; a settled “blind obedience” account of Milgram; a complete groupthink explanation; or a synthesised causal account of emotional synchronisation.
 - **Risks of oversimplification:** Presenting conformity as bad and dissent as good, turning public agreement into evidence of private belief, or using one laboratory paradigm to explain a historical catastrophe.
 - **Status effect:** Episodes 6–8 and 10 remain **evidence pending**. The pilot establishes contextual pathways and challenges but not finished scripts.
+
+## Candidate tranche 1 integration notes
+
+The tranche supplies provisional research records, not episode scripts or research-supported status.
+
+### Play, exploration, and experimentation
+
+- **Canonical record:** [`../research/01-human-nature/play-exploration-and-experimentation/`](../research/01-human-nature/play-exploration-and-experimentation/)
+- **Likely episodes:** 3, 10, 11, and 12.
+- **Central narrative questions:** Why can broad search reveal what expertise misses? What separates a safe error from harm imposed on others?
+- **Useful but unvalidated examples:** A documented child search task, animal play observation, organisational simulation, or regulatory sandbox may illustrate only after source and transfer checks.
+- **Evidence not ready for narration:** A universal adaptive function of play or a biological justification for institutional sandboxes.
+- **Oversimplification risks:** Turning “children explore” into a trait law, romanticising failure, or ignoring consent and systemic risk.
+
+### Status, prestige, and dominance
+
+- **Canonical record:** [`../research/01-human-nature/status-prestige-and-dominance/`](../research/01-human-nature/status-prestige-and-dominance/)
+- **Likely episodes:** 3, 5, 6, 8, 10, and 12.
+- **Central narrative questions:** Why do people attend to some voices? When does reputation reveal expertise, and when does status substitute for it?
+- **Useful but unvalidated examples:** Scientific recognition, celebrity influence, and dominant political leadership require dedicated source records.
+- **Evidence not ready for narration:** A universal prestige–dominance binary or a direct psychological explanation of elite capture.
+- **Oversimplification risks:** Making prestige good and dominance bad, or treating rank, leadership, authority, visibility, and expertise as synonyms.
+
+### Social identity and coalition formation
+
+- **Canonical record:** [`../research/01-human-nature/social-identity-and-coalition-formation/`](../research/01-human-nature/social-identity-and-coalition-formation/)
+- **Likely episodes:** 5–10 and 12.
+- **Central narrative questions:** How can belonging enlarge agency and also narrow moral attention? When does in-group cooperation become exclusion or hostility?
+- **Useful but unvalidated examples:** Concerts, demonstrations, moral panics, and historical coalitions remain illustrative only after historical verification.
+- **Evidence not ready for narration:** Minimal grouping as an explanation of mass politics, universal contact effects, or a settled identity-fusion mechanism.
+- **Oversimplification risks:** Using “tribalism” as a cause, pathologising crowds, or implying solidarity eliminates individual judgment.
+
+### Trust and institutional trustworthiness
+
+- **Canonical record:** [`../research/01-human-nature/trust-and-institutional-trustworthiness/`](../research/01-human-nature/trust-and-institutional-trustworthiness/)
+- **Likely episodes:** 5, 6, 9–12.
+- **Central narrative questions:** When is trust earned? How can a listener distinguish confidence from dependence and trustworthiness from popularity?
+- **Useful but unvalidated examples:** Institutional failure and repair, audit, whistleblowing, and public-trust surveys require current case evidence.
+- **Evidence not ready for narration:** Increasing trust as a universal solution or public trust as proof that an institution deserves authority.
+- **Oversimplification risks:** Equating distrust with cynicism, treating apologies as repair, or collapsing interpersonal and institutional levels.
+
+All affected episodes remain **evidence pending** or **concept only**. Status changes require reviewed canonical records and source notes under the revision rule above.

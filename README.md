@@ -164,10 +164,12 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`podcast/`](podcast/) — the parallel podcast manuscript, series architecture, and spoken-research standards.
 - [`reviews/phase-0-review.md`](reviews/phase-0-review.md) — coherence review and readiness assessment for Phase I.
 - [`reviews/phase-1-pilot-review.md`](reviews/phase-1-pilot-review.md) — assessment of the two scoping pilots and conditions for expansion.
+- [`research/01-human-nature/candidate-tranche-1-synthesis.md`](research/01-human-nature/candidate-tranche-1-synthesis.md) — cross-candidate synthesis for the first controlled expansion.
+- [`reviews/phase-1-candidate-tranche-1-review.md`](reviews/phase-1-candidate-tranche-1-review.md) — assessment and next-step recommendation for candidate tranche 1.
 
 ## Current status
 
-This repository has completed **Phase 0 as a stable draft** and refined the Phase I scoping architecture and two bounded pilots into a merge-ready pilot foundation. The [`Phase I pilot review`](reviews/phase-1-pilot-review.md) recommends merging that foundation after ordinary review; the next candidate tranche has not begun, and the full Phase I inventory is not complete.
+This repository has completed **Phase 0 as a stable draft** and merged the Phase I scoping architecture and two bounded pilots as the stable pilot foundation. Candidate tranche 1 is in progress on four mechanism families; it is not finalised and the full Phase I inventory is not complete.
 
 The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 
