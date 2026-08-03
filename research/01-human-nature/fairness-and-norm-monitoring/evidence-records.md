@@ -4,11 +4,11 @@
 
 **Last evidence search:** 2026-08-03
 
-Grades apply only to the exact claims below. “Not reported in this scoping record” means that the original source must be revisited before quantitative synthesis; it does not mean that the source omitted the statistic.
+Grades apply only to the exact claims below. Linked [`source records`](source-records.md) preserve source-level details; the claim records combine those contributions without grading papers as wholes. “Not reported in this scoping record” means that the original source must be revisited before quantitative synthesis; it does not mean that the source omitted the statistic.
 
 ## FNM-01 — Developmental pathways vary across societies
 
-- **Exact claim:** In the allocation tasks used by Blake and colleagues across seven societies, rejection of disadvantageous inequity emerged more broadly and earlier than costly rejection of advantageous inequity, while the timing and presence of both responses varied across societies.
+- **Exact claim:** In Blake and colleagues' standardised allocation tasks with child pairs aged 4–15 in seven sampled societies, costly rejection of disadvantageous inequity was observed at younger ages and in more sites than costly rejection of advantageous inequity; age patterns and the presence of advantageous rejection varied among sites.
 - **Claim type:** Empirical, descriptive.
 - **Evidence grade:** B — strong but conditional; author-assessed.
 - **Evidence summary:** A coordinated cross-society design directly compared two directions of inequity and documented heterogeneous developmental trajectories.
@@ -18,6 +18,9 @@ Grades apply only to the exact claims below. “Not reported in this scoping rec
 - **Causal status:** The manipulated allocation supports task-level causal contrasts; age and society comparisons are descriptive.
 - **Scope conditions:** Stakes, anonymity, partner relation, task comprehension, and local meanings of rejection may alter behaviour.
 - **Uncertainty:** Cross-sectional data do not establish within-child development, and the task does not measure a complete fairness conception.
+- **Source-record IDs:** [FNM-SRC-01](source-records.md#fnm-src-01-blake-et-al-2015).
+- **Calibration:** [CAL-FNM-01](../calibration/pilot-claim-calibration.md#cal-fnm-01-developmental-pathways-across-societies).
+- **Revision note (2026-08-03):** Calibration replaced “emerged” with observed age-and-site wording to avoid implying longitudinal development. Grade B was retained.
 - **Source:** Blake et al. (2015), [doi:10.1038/nature15703](https://doi.org/10.1038/nature15703).
 
 ## FNM-02 — Collaborative production can change sharing
@@ -31,11 +34,13 @@ Grades apply only to the exact claims below. “Not reported in this scoping rec
 - **Task and effect size:** Collaborative versus windfall reward distributions; effect sizes are not extracted here.
 - **Scope conditions:** Prior ownership, contribution visibility, partner relationship, adult presence, and resource type may change the result.
 - **Competing explanations:** Equal sharing may reflect learned task scripts, joint commitment, entitlement, conflict avoidance, or fairness appraisal.
+- **Source-record IDs:** [FNM-SRC-02](source-records.md#fnm-src-02-hamann-et-al-2011).
+- **Calibration:** [CAL-FNM-02](../calibration/pilot-claim-calibration.md#cal-fnm-02-collaboration-and-sharing).
 - **Source:** Hamann et al. (2011), [doi:10.1038/nature10278](https://doi.org/10.1038/nature10278).
 
 ## FNM-03 — Norm acquisition and enforcement are separable
 
-- **Exact claim:** Across the developmental literature reviewed by Schmidt and Rakoczy, children can acquire and apply social norms during childhood, but recognition, endorsement, enforcement, and explicit justification do not emerge as one undifferentiated capacity.
+- **Exact claim:** Schmidt and Rakoczy's review treats children's norm acquisition, inference, endorsement, application, enforcement, and explicit understanding as related but operationally distinct research outcomes; it does not support using any one of them as a measure of a single undifferentiated capacity.
 - **Claim type:** Interpretive synthesis.
 - **Evidence grade:** B — strong but conditional; author-assessed.
 - **Evidence summary:** A recent major review integrates multiple paradigms and supports differentiation among normative capacities while identifying unresolved theoretical foundations.
@@ -44,6 +49,9 @@ Grades apply only to the exact claims below. “Not reported in this scoping rec
 - **Developmental range:** Childhood, with different ages and measures across studies.
 - **Scope conditions:** Rule type, adult authority, peer context, group membership, sanctions, and local conventions.
 - **Uncertainty:** Construct labels and tasks vary, and observed enforcement may combine norm concern with reputational or social motives.
+- **Source-record IDs:** [FNM-SRC-03](source-records.md#fnm-src-03-schmidt-and-rakoczy-2023).
+- **Calibration:** [CAL-FNM-03](../calibration/pilot-claim-calibration.md#cal-fnm-03-norm-capacities-as-distinct-outcomes).
+- **Revision note (2026-08-03):** Calibration narrowed a developmental claim to the review's analytical and operational distinctions. Grade B was retained for the narrower claim.
 - **Source:** Schmidt and Rakoczy (2023), [doi:10.1146/annurev-devpsych-120621-034731](https://doi.org/10.1146/annurev-devpsych-120621-034731).
 
 ## FNM-04 — Norm information affects enforcement conditionally

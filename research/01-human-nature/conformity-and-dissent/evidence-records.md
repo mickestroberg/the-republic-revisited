@@ -4,7 +4,7 @@
 
 **Last evidence search:** 2026-08-03
 
-Grades apply only to the exact claims below. Quantitative details not extracted during scoping must be added from the original report before a full synthesis.
+Grades apply only to the exact claims below. Linked [`source records`](source-records.md) preserve source-level details without grading papers as wholes. Quantitative details not extracted during scoping must be added from the original report before a full synthesis.
 
 ## CON-01 — Conformity in Asch-type tasks varies by context
 
@@ -17,6 +17,8 @@ Grades apply only to the exact claims below. Quantitative details not extracted 
 - **Causal status:** Majority-pressure effects are experimental within studies; cultural and temporal moderators are observational.
 - **Scope conditions:** Public response, unambiguous perceptual task, majority composition, period, and sampled population.
 - **Uncertainty:** Construct and procedural variation may partly account for between-study differences.
+- **Source-record IDs:** [CON-SRC-01](source-records.md#con-src-01-bond-and-smith-1996).
+- **Calibration:** [CAL-CON-01](../calibration/pilot-claim-calibration.md#cal-con-01-variation-in-asch-type-studies).
 - **Source:** Bond and Smith (1996), [doi:10.1037/0033-2909.119.1.111](https://doi.org/10.1037/0033-2909.119.1.111).
 
 ## CON-02 — Social information can reduce useful diversity
@@ -29,6 +31,8 @@ Grades apply only to the exact claims below. Quantitative details not extracted 
 - **Task and effect size:** Six estimation questions under different information conditions; estimates require extraction into a full record.
 - **Scope conditions:** Numerical questions, displayed social information, aggregation rule, initial estimate distribution, and laboratory incentives.
 - **Competing explanations:** Anchoring, shared information, confidence calibration, and properties of skewed initial estimates.
+- **Source-record IDs:** [CON-SRC-02](source-records.md#con-src-02-lorenz-et-al-2011).
+- **Calibration:** [CAL-CON-02](../calibration/pilot-claim-calibration.md#cal-con-02-social-information-and-estimate-diversity).
 - **Source:** Lorenz et al. (2011), [doi:10.1073/pnas.1008636108](https://doi.org/10.1073/pnas.1008636108).
 
 ## CON-03 — Crowd outcomes depend on task and learning strategy
@@ -82,13 +86,17 @@ Grades apply only to the exact claims below. Quantitative details not extracted 
 
 ## CON-07 — Blind obedience is not a settled explanation
 
-- **Exact claim:** The interpretation of Milgram's findings as blind obedience is materially contested by archival and experimental work reviewed by Haslam and Reicher, who propose identification and engaged followership as an alternative.
+- **Exact claim:** Haslam and Reicher's review documents material archival and experimental challenges to the blind-obedience interpretation of Milgram's findings and advances engaged followership as an alternative; the current pilot does not adjudicate among competing explanations.
 - **Claim type:** Theoretical and interpretive.
 - **Evidence grade:** C — contested; author-assessed.
 - **Methods represented:** Historical, archival, experimental, and theoretical review.
 - **Populations and cultures:** Primarily the original United States programme and related follow-up work.
 - **Scope conditions:** Authority legitimacy, identification, experimental scripts, participant beliefs, and historical setting.
 - **Uncertainty:** Alternative explanations remain debated; the review does not erase the observed behaviour within the studies.
+- **Source-record IDs:** [CON-SRC-03](source-records.md#con-src-03-haslam-and-reicher-2017).
+- **Calibration:** [CAL-CON-07](../calibration/pilot-claim-calibration.md#cal-con-07-contesting-blind-obedience).
+- **Calibration disagreement:** The canonical Grade C is retained for the narrow claim about documented contestation. Pass B withholds a grade pending balanced multi-source extraction.
+- **Revision note (2026-08-03):** Calibration separated evidence of contestation from endorsement of engaged followership. The wording changed; Grade C was retained with the unresolved withheld alternative.
 - **Source:** Haslam and Reicher (2017), [doi:10.1146/annurev-lawsocsci-110316-113710](https://doi.org/10.1146/annurev-lawsocsci-110316-113710).
 
 ## Cross-record synthesis
