@@ -1,6 +1,6 @@
 # 01 — Human Nature
 
-**Status: Scoping pilot**
+**Status: Refined pilot foundation; ready for pull-request review**
 
 ## Purpose
 
@@ -59,4 +59,4 @@ Architecture:
 - [`evidence-grade-calibration.md`](evidence-grade-calibration.md) — structured dual-pass calibration protocol;
 - [`calibration/`](calibration/) — bounded calibration records for the existing pilots.
 
-The pilot review is maintained in [`../../reviews/phase-1-pilot-review.md`](../../reviews/phase-1-pilot-review.md). The full 20–30-characteristic inventory has not begun.
+The [`pilot review`](../../reviews/phase-1-pilot-review.md) recommends merging this architecture as the Phase I pilot foundation, subject to ordinary pull-request review. The next candidate tranche and the full 20–30-characteristic inventory have not begun.

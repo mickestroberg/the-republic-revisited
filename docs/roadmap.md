@@ -43,7 +43,7 @@ Completed outputs:
 
 ## Phase I — Human nature as institutional material
 
-**Current status:** Scoping architecture and two bounded pilots completed in draft; controlled expansion is recommended after protocol refinements. The full inventory is not complete.
+**Current status:** The scoping architecture, two bounded pilots, and pre-expansion methodological refinements are complete in draft and reviewed as a merge-ready pilot foundation. The next tranche has not begun, and the full inventory is not complete.
 
 Purpose:
 
@@ -67,11 +67,14 @@ Primary deliverable:
 Initial pilot deliverables:
 
 - a scoping map and operational research protocol;
+- reproducible search-log and compact source-extraction templates;
+- a source-linked claim synthesis template;
+- a bounded dual-pass calibration protocol and six-claim exercise;
 - pilot records on fairness sensitivity and norm monitoring;
 - pilot records on conformity and dissent;
 - and mappings from canonical research records to the book and podcast manuscripts.
 
-Readiness and the required pre-expansion refinements are assessed in the [`Phase I pilot review`](../reviews/phase-1-pilot-review.md).
+The [`Phase I pilot review`](../reviews/phase-1-pilot-review.md) recommends merging the pilot foundation while preserving a separate review gate after the next controlled tranche.
 
 ## Phase II — Cooperation
 
