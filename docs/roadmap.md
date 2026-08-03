@@ -12,6 +12,7 @@ Deliverables:
 - terminology;
 - research-domain structure;
 - preliminary manuscript outline;
+- parallel book and podcast manuscript frameworks;
 - and phased research plan.
 
 ## Phase 0 — Conceptual framework
@@ -42,6 +43,8 @@ Completed outputs:
 
 ## Phase I — Human nature as institutional material
 
+**Current status:** Scoping architecture and two bounded pilot reviews in progress; the full inventory is not complete.
+
 Purpose:
 
 - identify recurring human capacities, constraints, motivations, and failure modes that materially affect institutional design.
@@ -60,6 +63,13 @@ Domains:
 Primary deliverable:
 
 - an evidence-graded map of approximately 20–30 institutionally relevant human characteristics.
+
+Initial pilot deliverables:
+
+- a scoping map and operational research protocol;
+- pilot records on fairness sensitivity and norm monitoring;
+- pilot records on conformity and dissent;
+- and mappings from canonical research records to the book and podcast manuscripts.
 
 ## Phase II — Cooperation
 

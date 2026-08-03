@@ -76,7 +76,7 @@ Explicit normative commitments ─────────┘
 
 This sequence is intended to prevent a common failure in political thought: beginning with a desired institution and searching afterwards for arguments to support it.
 
-## Two parallel outputs
+## Two layers of work
 
 The repository separates two forms of work.
 
@@ -103,6 +103,15 @@ This is the experimental layer:
 - and revised models.
 
 The distinction between **what is known** and **what is proposed** is foundational to the project.
+
+## Public manuscripts
+
+The research base supports two parallel public-facing manuscripts:
+
+- the [`book manuscript`](manuscript/), for sustained argument, qualification, source use, and conceptual precision;
+- the [`podcast manuscript`](podcast/), for narrative movement, historical scenes, accessible explanation, thought experiments, recurring questions, and spoken delivery.
+
+The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
 
 ## Phase I: Human nature as a foundation for institutional design
 
@@ -151,6 +160,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
+- [`podcast/`](podcast/) — the parallel podcast manuscript, series architecture, and spoken-research standards.
 - [`reviews/phase-0-review.md`](reviews/phase-0-review.md) — coherence review and readiness assessment for Phase I.
 
 ## Current status

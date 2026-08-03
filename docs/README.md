@@ -15,4 +15,11 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`bibliography.md`](bibliography.md) — working source map.
 - [`decisions/`](decisions/) — versioned conceptual decisions and their conditions for revision.
 
+## Public outputs
+
+- [`../manuscript/`](../manuscript/) — book manuscript and exploratory outline.
+- [`../podcast/`](../podcast/) — podcast manuscript framework, series outline, editorial principles, and episode template.
+
+Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions.
+
 The current readiness assessment is in the [`Phase 0 review`](../reviews/phase-0-review.md).

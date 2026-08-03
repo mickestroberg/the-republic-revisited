@@ -1,0 +1,141 @@
+# Provisional Series Outline
+
+**Status:** Concept architecture; evidence review incomplete
+
+The first season is provisionally organised as twelve episodes. The number, order, titles, and boundaries remain revisable as research develops. No entry below is a commitment to production, and **evidence pending** means that the narrative must not yet be scripted as settled fact.
+
+## 1. Why Revisit the Republic?
+
+- **Central question:** Why reopen one of political philosophy's oldest design questions now?
+- **Narrative opening or scene:** A documented description of the Athenian setting in which Plato's political questions emerged, followed by the same question asked under twenty-first-century knowledge.
+- **Core concepts:** Model of the human being, inherited institution, research before design, description versus prescription.
+- **Likely examples:** Plato's *Republic*; constitutional mechanisms built around assumptions about ambition and power; contemporary behavioural research as a new knowledge base.
+- **Connection to the book:** Prologue, “Why revisit the Republic?”
+- **Relevant research phases:** Phase 0 and the whole programme.
+- **Major risks of oversimplification:** Treating “the Greeks” as one view, claiming modern science replaces philosophy, or implying that inherited institutions are simply obsolete.
+- **Current status:** **Concept only.** Historical source work and narrative selection remain pending.
+
+## 2. The Artificial Person
+
+- **Central question:** Why have political thinkers repeatedly designed society through images of persons, bodies, and organisms?
+- **Narrative opening or scene:** The frontispiece of Hobbes's *Leviathan*: a sovereign body composed of many smaller people.
+- **Core concepts:** Political analogy, artificial person, sovereignty, institution, coordination technology, limits of biological metaphor.
+- **Likely examples:** Plato's city–soul analogy; Hobbes's Leviathan; later organismic and mechanical metaphors.
+- **Connection to the book:** Prologue and Chapter 17, “Institutions as political technologies.”
+- **Relevant research phases:** Phase 0 and later history of institutional thought.
+- **Major risks of oversimplification:** Collapsing Plato and Hobbes into one argument, treating an image as a causal theory, or using metaphor as evidence.
+- **Current status:** **Evidence pending.** Primary-text and historical-context verification are required.
+
+## 3. The Humans We Actually Are
+
+- **Central question:** What changes when institutional thought begins with observed human capacities and variation rather than an idealised citizen?
+- **Narrative opening or scene:** A thought experiment contrasting a perfectly attentive, dispassionate citizen with an ordinary day of limited attention, dependence, emotion, learning, and cooperation.
+- **Core concepts:** Evolution, development, social cognition, bounded rationality, cooperation, cultural variation, institutional plasticity.
+- **Likely examples:** Everyday coordination; cognitive limits; learning from others; variation across development and social settings.
+- **Connection to the book:** Part I, “The human material.”
+- **Relevant research phases:** Phase I and Phase II.
+- **Major risks of oversimplification:** Inventing a single “human nature,” confusing widespread with universal, or turning constraints into moral conclusions.
+- **Current status:** **Evidence pending.** The Phase I scoping map precedes synthesis.
+
+## 4. Why Children Care About Fairness
+
+- **Central question:** What develops when children notice, judge, and respond to unequal outcomes and social rules?
+- **Narrative opening or scene:** A documented laboratory allocation task described without attributing adult concepts or inner motives to the child.
+- **Core concepts:** Inequity sensitivity, equality, equity, merit, need, procedure, norm monitoring, first- and third-party response.
+- **Likely examples:** Sharing tasks; rejection of disadvantageous and advantageous inequity; punishment and compensation; cross-societal developmental comparisons.
+- **Connection to the book:** Chapter 2, “The fairness instinct” (working title subject to revision).
+- **Relevant research phases:** Phase I fairness pilot and Phase II.
+- **Major risks of oversimplification:** Claiming infants or young children possess an innate theory of justice, merging expectation with action, or ignoring task and cultural variation.
+- **Current status:** **Evidence pending.** A bounded scoping pilot is underway; no public synthesis is ready.
+
+## 5. The Cooperative Animal
+
+- **Central question:** How do people create and sustain joint benefit among kin, strangers, and institutions?
+- **Narrative opening or scene:** A documented common-pool or mutual-aid problem in which individual and shared interests do not align automatically.
+- **Core concepts:** Reciprocity, reputation, trust, punishment, partner choice, cultural learning, collective-action problem.
+- **Likely examples:** Repeated exchange; public-goods experiments; commons governance; developmental cooperation research.
+- **Connection to the book:** Chapter 1, “The cooperative animal,” and Chapter 11, “Cooperation at scale.”
+- **Relevant research phases:** Phase I and Phase II.
+- **Major risks of oversimplification:** Calling every coordination outcome cooperation, treating punishment as inherently prosocial, or generalising laboratory games directly to institutions.
+- **Current status:** **Evidence pending.** Phase II synthesis has not begun.
+
+## 6. When One Plus One Becomes Three
+
+- **Central question:** Under which conditions can interaction and aggregation produce judgement better than isolated individual performance?
+- **Narrative opening or scene:** Condorcet's jury problem or a carefully sourced estimation case that makes independence and aggregation visible.
+- **Core concepts:** Collective intelligence, independence, diversity, distributed knowledge, aggregation, deliberation, benchmark.
+- **Likely examples:** Jury theorems; estimation tasks; prediction; small-group deliberation; scientific collaboration.
+- **Connection to the book:** Part II, especially Chapters 7–10.
+- **Relevant research phases:** Phase III and Phase IV.
+- **Major risks of oversimplification:** Treating crowd wisdom as universal, ignoring correlated error and task structure, or equating accuracy with legitimacy.
+- **Current status:** **Evidence pending.** Relevant studies are mapped but not synthesised.
+
+## 7. When One Plus One Becomes Zero
+
+- **Central question:** How can the same social influence that enables learning suppress information and correction?
+- **Narrative opening or scene:** A documented decision failure or classic conformity task presented together with its methodological and interpretive limits.
+- **Core concepts:** Informational and normative conformity, cascade, pluralistic ignorance, groupthink, preference falsification, collective amplification.
+- **Likely examples:** Asch-type tasks; estimation cascades; witch-trial records used cautiously; contested groupthink cases.
+- **Connection to the book:** Part III, especially Chapters 12–14.
+- **Relevant research phases:** Phase I conformity pilot and Phase III.
+- **Major risks of oversimplification:** Treating conformity as irrational, using “groupthink” as a catch-all explanation, or making a historical horror into proof of a laboratory mechanism.
+- **Current status:** **Evidence pending.** The pilot explicitly preserves challenges to famous findings and labels.
+
+## 8. The Intoxication of Belonging
+
+- **Central question:** Why can synchrony and shared identity produce reward, solidarity, narrowed judgement, and danger?
+- **Narrative opening or scene:** A documented concert, ritual, demonstration, or crowd event described from sources rather than imagined interior experience.
+- **Core concepts:** Emotional synchronisation, identity, belonging, collective passion, deindividuation, shared attention, agency.
+- **Likely examples:** Music and ritual; social movements; political rallies; crowd coordination; solidarity under threat.
+- **Connection to the book:** Chapter 13, “Crowds, synchronisation, and collective passions.”
+- **Relevant research phases:** Phase I emotion and identity domains; Phase III.
+- **Major risks of oversimplification:** Pathologising crowds, assuming shared emotion eliminates agency, or equating mobilisation with violence.
+- **Current status:** **Evidence pending.** “Collective passion” remains under-operationalised.
+
+## 9. Every Person Is a Centre
+
+- **Central question:** How can institutions coordinate people and organisations without replacing individual agency unnecessarily?
+- **Narrative opening or scene:** A concrete multi-level problem viewed successively from the person, household, community, municipality, state, and cross-border levels.
+- **Core concepts:** Autonomy, adaptive agent, adaptive centre, non-domination, subsidiarity, polycentricity, institutional ecology.
+- **Likely examples:** Household and community action; municipal services; professional communities; cross-jurisdictional problems.
+- **Connection to the book:** Chapter 20, “Polycentricity, redundancy, and institutional ecology,” and Chapter 21 on normative limits.
+- **Relevant research phases:** Phase 0, Phase IV, and later normative work.
+- **Major risks of oversimplification:** Treating decentralisation as always superior, assuming all centres are equally competent or legitimate, or deriving autonomy from biology.
+- **Current status:** **Concept only.** The normative framework is stable, but comparative evidence and examples remain pending.
+
+## 10. Institutions That Can Be Wrong
+
+- **Central question:** What makes criticism, appeal, replication, and revision part of institutional competence rather than obstacles to it?
+- **Narrative opening or scene:** A documented correction in science or an appellate reversal showing an error trail and authorised route to revision.
+- **Core concepts:** Corrigibility, dissent, appeal, independent replication, due process, institutional memory, correction rights.
+- **Likely examples:** Scientific peer criticism and replication; courts and appeals; minority reports; high-reliability organisations.
+- **Connection to the book:** Chapters 10, 18, and 19.
+- **Relevant research phases:** Phase III, Phase IV, and Phase V.
+- **Major risks of oversimplification:** Romanticising science or courts, assuming every criticism is informative, or ignoring the costs and capture risks of review.
+- **Current status:** **Evidence pending.** Corrigibility is conceptually established but comparative institutional work remains ahead.
+
+## 11. Play, Error and Institutional Sandboxes
+
+- **Central question:** How can a society protect exploration and dissent while containing harm and failure propagation?
+- **Narrative opening or scene:** A clearly bounded pilot, artistic experiment, or regulatory sandbox with documented safeguards and stopping conditions.
+- **Core concepts:** Play, exploration, protected experimentation, institutional sandbox, reversibility, consent, third-party protection, systemic risk.
+- **Likely examples:** Scientific trials; regulatory sandboxes; experimental jurisdictions; open-source testing; protected artistic or dissenting spaces.
+- **Connection to the book:** Chapters 18–20 and later prototype-evaluation chapters.
+- **Relevant research phases:** Phase I exploration domain, Phase V, and Phase VIII.
+- **Major risks of oversimplification:** Treating all experimentation as harmless, calling ordinary innovation a sandbox, or shifting risk to non-consenting people.
+- **Current status:** **Concept only.** Boundary principles exist; empirical comparison and institutional design are deferred.
+
+## 12. The Republic Revisited
+
+- **Central question:** What has the research programme established, and what would it still need to know before institutional design becomes responsible?
+- **Narrative opening or scene:** Return to the opening question, now annotated with the distinctions and uncertainties accumulated across the season.
+- **Core concepts:** Bio-informed and bio-inspired design, inferential chain, research principles, competing design hypotheses, revisability.
+- **Likely examples:** Contrasting pathways from evidence to conditional implication; examples rejected because analogy or evidence was insufficient.
+- **Connection to the book:** Part V and the epilogue, “No final constitution.”
+- **Relevant research phases:** All phases, with design families still future work.
+- **Major risks of oversimplification:** Presenting a design blueprint prematurely, implying biology mandates politics, or manufacturing a resolved ending.
+- **Current status:** **Concept only.** It cannot be responsibly scripted before the research programme advances.
+
+## Revision rule
+
+Episode status may move to **research-supported** only when the central public claims link to reviewed canonical records, material challenges are represented, and the proposed narrative does not depend on evidence still marked exploratory. Season order should change when research creates a clearer or more honest narrative arc.
