@@ -38,4 +38,6 @@ For every domain:
 - Which neighbouring construct could explain the same evidence?
 - Does the research establish a widespread pattern, or only a result in a specific paradigm?
 
-The first pilots test this map on fairness and norm monitoring, and on conformity and dissent. Their inclusion does not give them priority in the final inventory.
+The first pilots tested this map on fairness and norm monitoring, and on conformity and dissent. Candidate tranche 1 now applies the refined workflow to play and exploration, status, social identity, and trust. All four are **tranche research in progress**, **not finalised**, and **not sufficient to complete Phase I**. Their inclusion does not give them priority in the final inventory.
+
+See the [`candidate tranche 1 synthesis`](candidate-tranche-1-synthesis.md) for cross-candidate transfer problems and provisional interactions.
