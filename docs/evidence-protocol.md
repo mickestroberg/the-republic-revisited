@@ -8,6 +8,19 @@ This protocol turns the project's A–D evidence framework into a repeatable res
 
 Grades attach to a precisely worded claim within stated scope conditions. They do not attach to an author, paper, method, journal, or research field as a whole. The protocol is an internal decision aid rather than a substitute for domain-specific appraisal tools, and its grades are not equivalent to GRADE or any other external rating system.
 
+## Record types and traceability
+
+The repository distinguishes six connected objects:
+
+1. a **bibliographic citation** identifies a source;
+2. a **source-extraction record** documents what one source reports and how it was appraised;
+3. an **exact claim synthesis** combines one or more source records within explicit scope;
+4. an **evidence grade** evaluates that exact empirical, theoretical, or interpretive claim, not its sources as wholes;
+5. a **conditional design implication** states a function or risk that follows only if the graded evidence and an explicit normative commitment are accepted;
+6. a **manuscript or podcast interpretation** communicates reviewed claims publicly while linking back to canonical research records.
+
+The Phase I implementation uses a [`search log`](../research/01-human-nature/search-log-template.md), [`source-extraction template`](../research/01-human-nature/source-extraction-template.md), and separate [`synthesis template`](../research/01-human-nature/synthesis-template.md). Later phases may adapt their fields but must preserve the distinctions above.
+
 ## Claim taxonomy
 
 Every substantive statement should be classifiable as one or more of the following. When a sentence combines types, split it or label the inferential transition.
@@ -140,6 +153,8 @@ For each graded claim:
 9. **Set review triggers.** State a date, event, or new evidence that should prompt reassessment.
 
 At least one reviewer other than the original author should examine Grade A claims and claims supporting high-stakes design. Until then, mark the grade as author-assessed.
+
+During the next Phase I expansion tranche, Grade A is prohibited unless the exact claim has passed the project calibration procedure and received an independent external review. A same-author or Codex dual pass is not independent external review.
 
 ## How grades are revised
 
@@ -276,6 +291,8 @@ No single Grade C or D claim may serve as the sole empirical foundation for a hi
 Exploratory evidence may justify a low-risk research question, simulation, or institutional sandbox when exposure is bounded; consent, monitoring, third-party protection, and stopping rules are appropriate; and local failure is contained from systemic propagation.
 
 ## Reusable research-record template
+
+The template below remains available as a stand-alone project record. Phase I normally separates its source-level fields from claim synthesis to avoid grading papers as wholes and duplicating extraction. Contributors should use the Phase I linked templates where they apply.
 
 Copy the following template into a research note or synthesis record.
 

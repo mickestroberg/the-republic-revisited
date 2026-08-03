@@ -76,7 +76,7 @@ Explicit normative commitments ─────────┘
 
 This sequence is intended to prevent a common failure in political thought: beginning with a desired institution and searching afterwards for arguments to support it.
 
-## Two parallel outputs
+## Two layers of work
 
 The repository separates two forms of work.
 
@@ -103,6 +103,15 @@ This is the experimental layer:
 - and revised models.
 
 The distinction between **what is known** and **what is proposed** is foundational to the project.
+
+## Public manuscripts
+
+The research base supports two parallel public-facing manuscripts:
+
+- the [`book manuscript`](manuscript/), for sustained argument, qualification, source use, and conceptual precision;
+- the [`podcast manuscript`](podcast/), for narrative movement, historical scenes, accessible explanation, thought experiments, recurring questions, and spoken delivery.
+
+The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
 
 ## Phase I: Human nature as a foundation for institutional design
 
@@ -148,16 +157,19 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
 - [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
+- [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
+- [`podcast/`](podcast/) — the parallel podcast manuscript, series architecture, and spoken-research standards.
 - [`reviews/phase-0-review.md`](reviews/phase-0-review.md) — coherence review and readiness assessment for Phase I.
+- [`reviews/phase-1-pilot-review.md`](reviews/phase-1-pilot-review.md) — assessment of the two scoping pilots and conditions for expansion.
 
 ## Current status
 
-This repository has completed **Phase 0 as a stable draft** and is ready to begin Phase I under the controls in the [`Phase 0 review`](reviews/phase-0-review.md).
+This repository has completed **Phase 0 as a stable draft** and refined the Phase I scoping architecture and two bounded pilots into a merge-ready pilot foundation. The [`Phase I pilot review`](reviews/phase-1-pilot-review.md) recommends merging that foundation after ordinary review; the next candidate tranche has not begun, and the full Phase I inventory is not complete.
 
-The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, and initial roadmap. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
+The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 
 ## Contributing
 
