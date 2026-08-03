@@ -1,6 +1,6 @@
 # 01 — Human Nature
 
-**Status: Refined pilot foundation; ready for pull-request review**
+**Status: Pilot foundation merged; candidate tranche 1 in progress**
 
 ## Purpose
 
@@ -59,4 +59,15 @@ Architecture:
 - [`evidence-grade-calibration.md`](evidence-grade-calibration.md) — structured dual-pass calibration protocol;
 - [`calibration/`](calibration/) — bounded calibration records for the existing pilots.
 
-The [`pilot review`](../../reviews/phase-1-pilot-review.md) recommends merging this architecture as the Phase I pilot foundation, subject to ordinary pull-request review. The next candidate tranche and the full 20–30-characteristic inventory have not begun.
+The [`pilot review`](../../reviews/phase-1-pilot-review.md) recommended merging this architecture as the Phase I pilot foundation. That merge is complete; the full 20–30-characteristic inventory remains incomplete.
+
+## Candidate tranche 1
+
+The first controlled expansion applies the same architecture to four candidates:
+
+- [`play, exploration, and experimentation`](play-exploration-and-experimentation/) — [search log](play-exploration-and-experimentation/search-log.md);
+- [`status, prestige, and dominance`](status-prestige-and-dominance/) — [search log](status-prestige-and-dominance/search-log.md);
+- [`social identity and coalition formation`](social-identity-and-coalition-formation/) — [search log](social-identity-and-coalition-formation/search-log.md);
+- [`trust and institutional trustworthiness`](trust-and-institutional-trustworthiness/) — [search log](trust-and-institutional-trustworthiness/search-log.md).
+
+The [`cross-candidate synthesis`](candidate-tranche-1-synthesis.md) compares recurring modifiers and transfer problems without collapsing the candidates. The [`tranche review`](../../reviews/phase-1-candidate-tranche-1-review.md) is the next review gate. The tranche is in progress, is not finalised, and does not complete Phase I.
