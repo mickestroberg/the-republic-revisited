@@ -13,3 +13,5 @@ The [`outline`](outline.md) now adopts an outline-level opening architecture beg
 Future chapters should be organised around questions and mechanisms rather than essentialised types such as “the fairness instinct,” “the status animal,” “the tribal animal,” “irrational voters,” or “collective stupidity.”
 
 The draft [`Phase II cooperation scoping checkpoint`](../research/02-cooperation/) maps future book questions about contribution, commitment, cheating, punishment, repair, commons, scale, collusion, and capture. Its [`public-output mapping`](../research/02-cooperation/public-output-mapping.md) is planning material only: Phase II empirical research has not begun, and no chapter claim is authorised.
+
+The recorded [`Phase II founder decisions`](../research/02-cooperation/founder-decisions.md) and draft [`pilot protocol`](../research/02-cooperation/pilot-protocol/) refine future research order but add no book evidence. Institutional reciprocity remains a project hypothesis and must not be narrated as an established mechanism.

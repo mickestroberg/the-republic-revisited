@@ -42,7 +42,10 @@ Both outputs must link important claims to canonical research records rather tha
 
 - [`../research/02-cooperation/`](../research/02-cooperation/) — draft cooperation scope, definitions, levels, normative boundaries, mechanism architecture, and completion options.
 - [`../research/02-cooperation/research-protocol-adaptation.md`](../research/02-cooperation/research-protocol-adaptation.md) — cooperation-specific fields for a future pilot; no source or claim records yet.
+- [`../research/02-cooperation/founder-decisions.md`](../research/02-cooperation/founder-decisions.md) — recorded scope, completion, pilot, comparative-budget, and protocol-gate decisions.
+- [`../research/02-cooperation/pilot-protocol/`](../research/02-cooperation/pilot-protocol/) — draft pre-launch gate; no search or evidence records.
 - [`../reviews/phase-2-scoping-review.md`](../reviews/phase-2-scoping-review.md) — assessment of founder-discussion readiness and the proposed bounded pilot.
+- [`../reviews/phase-2-pilot-protocol-review.md`](../reviews/phase-2-pilot-protocol-review.md) — assessment of protocol precision and readiness for founder discussion.
 
 Phase II empirical research has not begun.
 

@@ -36,4 +36,4 @@ Documents should use one of the following labels near the top:
 
 No document should be treated as final.
 
-Phase I is completed with the limitations recorded in its [`final synthesis`](01-human-nature/final-synthesis/) and review. The canonical project reframing is completed. The [`Phase II cooperation scoping checkpoint`](02-cooperation/) is in draft; Phase II empirical research has not begun.
+Phase I is completed with the limitations recorded in its [`final synthesis`](01-human-nature/final-synthesis/) and review. The canonical project reframing is completed. Phase II scoping is completed pending merge; [`founder decisions`](02-cooperation/founder-decisions.md) are recorded and the [`pilot protocol`](02-cooperation/pilot-protocol/) is in draft. Phase II empirical research has not begun.

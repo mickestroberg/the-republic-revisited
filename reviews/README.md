@@ -11,5 +11,6 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`phase-1-interpretive-checkpoint-review.md`](phase-1-interpretive-checkpoint-review.md) — approval of the completed non-canonical checkpoint and recorded founder decisions.
 - [`canonical-project-reframing-review.md`](canonical-project-reframing-review.md) — assessment of the canonical scope, comparison lens, reproduction, capture, and public-output reframing.
 - [`phase-2-scoping-review.md`](phase-2-scoping-review.md) — assessment of the Phase II cooperation scope, research architecture, and founder-discussion readiness.
+- [`phase-2-pilot-protocol-review.md`](phase-2-pilot-protocol-review.md) — assessment of the pre-launch Pilot A protocol gate; Pilot B remains unlaunched.
 
-Phase I is complete with the limits stated in the final review. The interpretive checkpoint and canonical reframing are complete. Phase II scoping is in draft and Phase II empirical research has not begun. No review in this directory begins empirical research or authorises detailed institutional design.
+Phase I is complete with the limits stated in the final review. The interpretive checkpoint and canonical reframing are complete. Phase II scoping is completed pending merge, the pilot protocol is in draft, and Phase II empirical research has not begun. No review in this directory begins empirical research or authorises detailed institutional design.

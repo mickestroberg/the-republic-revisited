@@ -84,15 +84,17 @@ If founder discussion approves empirical work later, use no more than two contra
 
 The pair tests maintenance versus breach response and should expose whether the protocol can distinguish contribution from compliance, deterrence from restoration, voluntary commitment from entrapment, and internal benefit from power or third-party cost. This review does not begin or automatically authorise either pilot.
 
-## Remaining founder decisions
+## Founder decisions recorded
 
-- Whether coerced contribution remains inside the descriptive cooperation map with a distinct status.
-- Whether the balanced six-family architecture is the intended completion target.
-- Whether networks remain a family or a cross-cutting modifier after pilot experience.
-- Whether commons governance remains combined with contribution dilemmas.
-- Whether the two proposed pilots are sufficiently contrasting.
-- Whether any comparative-living-systems work is permitted in the pilots, and under what budget and stopping rule.
-- Which explicit founder gate precedes empirical searches.
+The subsequent [`founder-decisions record`](../research/02-cooperation/founder-decisions.md) resolves the questions identified by this review:
+
+- compelled contribution remains within the broader coordinated-contribution field under distinct classifications;
+- the balanced six-family architecture is the completion target;
+- networks remain both a core family and a modifier;
+- commons remain within the contribution family under distinct evidence strata;
+- Pilot A studies cooperation before breach and Pilot B after breach;
+- comparative material has a separately indexed management budget of roughly ten percent or less unless explicitly revised;
+- and no empirical search may begin before the pilot protocol is reviewed and merged.
 
 ## Scope discipline
 
@@ -108,6 +110,6 @@ The checkpoint introduces no pilot directory, source extraction, search log, evi
 
 ## Recommendation
 
-**Ready for founder discussion.**
+**Historical recommendation: ready for founder discussion.**
 
-The scope is precise enough for founders to decide the remaining classification, architecture, pilot, and comparative-track questions. It should not proceed to empirical searches until those decisions are recorded. If the proposed pilot is later authorised, it must remain limited to the two contrasting families above and use the canonical workflow.
+That discussion is now completed and recorded. The scope proceeds only to the separate [`pilot protocol gate`](../research/02-cooperation/pilot-protocol/); empirical research remains prohibited until that gate is reviewed, approved, merged, and assessed for readiness.
