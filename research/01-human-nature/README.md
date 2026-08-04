@@ -94,3 +94,7 @@ The provisional [`final-tranche synthesis`](final-tranche-synthesis.md) compares
 The completed [`final synthesis`](final-synthesis/) integrates all ten families into a 27-entry functional map, 10 higher-order capacities, 10 constraints, recurring mechanisms, contextual moderators, a five-level transfer framework, 13 conditional design requirements, and later-phase handoffs. The [`final review`](../../reviews/phase-1-final-review.md) approves Phase I completion with documented limitations.
 
 Completion means sufficient, revisable material knowledge for later research. It does not mean exhaustive psychology, universal claims, external validation of grades, completed institutional evidence, or permission to skip Phase II. Phase II has not begun.
+
+## Non-canonical interpretive checkpoint
+
+The draft [`Phase I interpretive checkpoint`](../../reflection/phase-1/) sits outside this canonical research directory. It interprets the completed evidence base for founder discussion and may be revised or rejected. It creates no research claim, evidence status, or Phase II authorisation.

@@ -15,7 +15,7 @@ These questions must be answered before Phase II is scoped. They do not authoris
 ## Mechanism boundary
 
 6. **Which mechanisms belong centrally in Phase II?** The phase should prioritise mechanisms that explain the initiation, maintenance, breakdown, or repair of joint contribution rather than absorb every social process.
-7. **Which Phase I records are prerequisites?** At minimum, fairness and norm response, trust and trustworthiness, status and reputation cues, identity, conformity and dissent, bounded cognition, emotion, shared intention, and cultural learning require explicit reuse ([prerequisite ledger](../../research/01-human-nature/final-synthesis/phase-2-handoff.md#phase-i-prerequisite-ledger)).
+7. **Which Phase I records are prerequisites?** At minimum, fairness and norm response, trust and trustworthiness, status and reputation cues, identity, conformity and dissent, bounded cognition, emotion, shared intention, and cultural learning require explicit reuse ([what Phase I contributes](../../research/01-human-nature/final-synthesis/phase-2-handoff.md#what-phase-i-contributes)).
 8. **Which questions belong elsewhere?** Aggregation quality and diversity effects belong primarily to Phase III; mobs, collective passions, and destructive amplification belong to the pathology phase; comparative institutional performance requires later case research.
 9. **How should reciprocity, reputation, punishment, partner choice, free-riding, and repair be divided?** Are these separate families, linked stages, outcomes, or contextual modifiers?
 10. **How should commons governance and polycentric cooperation enter?** They may be institutional settings and mechanism configurations rather than candidate “human traits.”
