@@ -1,30 +1,71 @@
-# 02 — Cooperation
+# Phase II — Cooperation
 
-**Status: Seed**
+**Status: Phase II scoping — no empirical Phase II research begun**
 
-## Purpose
+## Why Phase II follows Phase I
 
-This programme studies how cooperation emerges, scales, persists, and fails among human beings.
+Phase I mapped bounded human capacities, constraints, mechanisms, moderators, and cross-level transfer risks relevant to institutions. It established prerequisites concerning fairness, trust, identity, status, social influence, cognition, emotion, learning, and experimentation. It did not explain how cooperative relations begin, persist, fail, or recover.
 
-## Initial domains
+Cooperation therefore requires a separate phase. The research object is relational and multi-level: what one actor is willing or able to do depends on other actors, expected futures, information, power, rules, networks, and institutional ecology.
 
-- kinship and reciprocity;
-- indirect reciprocity and reputation;
-- partner choice;
-- trust and commitment;
-- punishment and graduated sanctions;
-- norm formation;
-- public-goods dilemmas;
-- common-pool resources;
-- shared identity;
-- cultural group processes;
-- institutional incentives;
-- conflict between cooperation within groups and cooperation across groups.
+> **Cooperation is a mode of coordinated contribution among actors, not a guarantee of legitimacy, justice, or public benefit.**
 
-## Central question
+> **Phase II studies the mechanisms and conditions of cooperation. Normative evaluation remains separate and must consider purpose, distribution, consent, domination, externalities, and affected third parties.**
 
-> Which mechanisms allow self-interested, status-sensitive, norm-oriented humans to sustain cooperation without creating unaccountable domination?
+## What the phase will study
 
-## Design relevance
+Phase II will investigate how relatively autonomous actors:
 
-This programme should distinguish mechanisms that merely produce compliance from those that support legitimate, resilient, and adaptive cooperation.
+- initiate and sustain coordinated contributions;
+- form expectations, commitments, and reputations;
+- distribute benefits and burdens;
+- identify and respond to contribution and non-contribution;
+- use monitoring, sanction, compensation, restoration, and repair;
+- change partners, networks, and boundaries;
+- organise commons and cooperation across levels;
+- scale cooperation without concealing coercion or capture;
+- and revise or terminate cooperative arrangements.
+
+The controlling question is:
+
+> **Cooperation between whom, through which mechanisms, toward which ends, under whose rules, at whose cost, and subject to which forms of correction?**
+
+## Why cooperation is not inherently good
+
+Cooperation can support mutual benefit, public goods, legitimate collective action, learning, resilience, and conflict reduction. It can also support collusion, cartels, exploitation, domination, exclusion, elite capture, collective violence, and coordinated harm. Internal solidarity may impose costs on outsiders; effective contribution may be coerced; stable cooperation may reproduce power.
+
+The project therefore evaluates the mechanism and the resulting arrangement separately. Descriptive success cannot establish normative desirability.
+
+## Scoping deliverables
+
+- [`phase-2-scope.md`](phase-2-scope.md) — central object and boundary questions.
+- [`working-definitions.md`](working-definitions.md) — cooperation and neighbouring concepts.
+- [`units-and-levels-of-analysis.md`](units-and-levels-of-analysis.md) — actors and the project's five levels.
+- [`normative-boundaries.md`](normative-boundaries.md) — legitimacy, distribution, consent, power, and third parties.
+- [`candidate-mechanism-families.md`](candidate-mechanism-families.md) — provisional family architecture.
+- [`interaction-map.md`](interaction-map.md) — conceptual dependencies and future hypotheses.
+- [`comparative-living-systems-boundary.md`](comparative-living-systems-boundary.md) — separately bounded comparison track.
+- [`phase-1-prerequisites.md`](phase-1-prerequisites.md) — inherited canonical constraints.
+- [`research-protocol-adaptation.md`](research-protocol-adaptation.md) — Phase II-specific requirements for future records.
+- [`completion-options.md`](completion-options.md) — alternative architectures and completion gates.
+- [`public-output-mapping.md`](public-output-mapping.md) — non-canonical book and podcast destinations.
+- [`open-questions.md`](open-questions.md) — questions not answered by scoping.
+
+## Exclusions
+
+This checkpoint does not:
+
+- conduct a systematic or exploratory literature search;
+- create source-extraction, search-log, claim-synthesis, or evidence-grade records;
+- establish canonical Phase II empirical claims;
+- treat cooperation, trust, punishment, commons, or biological comparison as inherently desirable;
+- begin Phase III or institutional design;
+- or authorise book chapters or podcast episodes.
+
+## Repository status
+
+- Phase 0 completed.
+- Phase I completed with documented limitations.
+- Canonical project reframing completed.
+- Phase II scoping in draft.
+- Phase II empirical research not begun.
