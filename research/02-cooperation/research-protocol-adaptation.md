@@ -30,6 +30,8 @@ Source records, claim syntheses, evidence grades, normative evaluations, conditi
 In addition to the existing source fields, future records should extract or explicitly mark unavailable:
 
 - cooperation definition used by the source;
+- coordinated-contribution classification: voluntary, conditionally voluntary, institutionally required, structurally compelled, coerced, or compliance without cooperation;
+- degree of intentionality and responsiveness to others;
 - actor type and unit of analysis;
 - group size;
 - repeated or one-shot interaction;
@@ -52,6 +54,7 @@ In addition to the existing source fields, future records should extract or expl
 - developmental, cultural, and geographic setting;
 - outcome measure;
 - welfare, fairness, legitimacy, or trustworthiness measure;
+- institutional-reciprocity dimensions where applicable;
 - and whether harmful external cooperation is excluded by the study design or outcome definition.
 
 Use the established explicit statuses: reported, derivable, unavailable, not reported, not applicable, not yet extracted, and unclear where appropriate. Do not infer a missing field from a disciplinary convention.

@@ -6,6 +6,8 @@
 
 The comparative track must remain small, separately indexed, explicitly subordinate to human cooperation research, and governed by the canonical [`cross-domain transfer protocol`](../../docs/methodology.md#cross-domain-comparison-and-transfer-protocol).
 
+Founder review adds a management budget of roughly ten percent of pilot source effort unless explicitly revised later. This is a cap and review trigger, not a scientific threshold or quota. The operational rules are in the [`pilot comparative budget`](pilot-protocol/comparative-budget.md).
+
 > **Comparative evidence may generate or refine hypotheses about cooperation mechanisms. Human institutional claims require human institutional evidence.**
 
 No biological search, source record, claim synthesis, or transfer claim is created by this checkpoint.
@@ -54,6 +56,8 @@ If authorised later, the separate track should contain no more than a few questi
 - human evidence already answers the question more directly;
 - normative misuse risk exceeds likely analytical value;
 - or the comparison begins to drive the political question rather than serve it.
+
+Institutional reciprocity is excluded from non-human transfer because justification, transparency, contestability, influence, accountability, corrigibility, and moral standing are human institutional questions.
 
 ## Non-negotiable exclusions
 
