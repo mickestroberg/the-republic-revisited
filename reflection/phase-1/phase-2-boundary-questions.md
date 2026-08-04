@@ -62,6 +62,20 @@ A candidate should enter scope only if founders can state:
 - Which network and institutional conditions make local cooperation robust, exclusionary, or ecologically harmful?
 - How can cooperation remain corrigible when shared success creates identity, sunk costs, and self-protective institutions?
 
+## Comparative living systems boundary
+
+Comparative living systems may clarify selected cooperation questions, but it must not silently become Phase II's object. Founder scoping should leave these questions unresolved until a dedicated boundary decision:
+
+1. **Lens or workstream:** Is comparative biology a cross-cutting lens used only where a human cooperation question requires it, or a separately reviewed workstream with its own stopping rule?
+2. **Genuine contribution:** Which questions about partner choice, mutual dependence, policing, division of labour, conflict containment, or transition between levels can genuinely benefit from non-human evidence?
+3. **Exclusion:** When should a biological mechanism remain outside the cooperation synthesis because agency, transmission, level, or normative disanalogy makes transfer uninformative or dangerous?
+4. **Concept separation:** How should mutualism, symbiosis, policing, division of labour, partner choice, and major evolutionary transitions be distinguished from human cooperation rather than collected under one label?
+5. **Transfer controls:** What additional controls are required beyond ordinary cross-level analysis—source-level expertise, observed phenomenon, reproduction unit, disanalogies, power, affected parties, normative barriers, and a falsifiable institutional bridge?
+6. **Later phase:** Which questions about multicellularity, immune systems, mycorrhizal association, cancer, reproduction, or system defence belong in a dedicated comparative phase rather than Phase II?
+7. **Institutional focus:** What inclusion threshold prevents biological material from overwhelming the political-institutional question, source budget, and public narrative?
+
+The default should remain exclusion unless the comparison begins from a defined Phase II problem and can satisfy the [`comparative record`](comparative-living-systems.md#mandatory-comparison-record). **No analogy is evidence.**
+
 ## Explicit exclusions before authorisation
 
 No Phase II scope should silently become a theory of moral goodness, a catalogue of all prosocial behaviour, a collective-intelligence study, a history of atrocities, a comparative-institutions phase, or an institutional proposal. **Founder question:** Which two or three cooperation problems are indispensable to the project's central question, and which attractive topics should be excluded?

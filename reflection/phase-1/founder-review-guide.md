@@ -14,7 +14,12 @@ Before discussion, read:
 4. the [`normative tensions`](normative-tensions.md);
 5. the [`design-language assessment`](implications-for-design-language.md);
 6. the [`book and podcast implications`](implications-for-book-and-podcast.md); and
-7. the [`Phase II boundary questions`](phase-2-boundary-questions.md).
+7. the [`project reframing`](project-reframing.md);
+8. the [`comparative living-systems framework`](comparative-living-systems.md);
+9. the [`reproduction and institutional-evolution distinctions`](reproduction-inheritance-and-institutional-evolution.md);
+10. the [`stationary-bandit framing`](stationary-bandit-and-functional-order.md);
+11. the [`proposed opening`](proposed-opening.md); and
+12. the [`Phase II boundary questions`](phase-2-boundary-questions.md).
 
 For each answer, mark whether it is an **evidence-backed bounded finding**, **Phase I synthesis**, **project interpretation**, **normative commitment**, **open hypothesis**, or **founder question**.
 
@@ -42,6 +47,21 @@ For each answer, mark whether it is an **evidence-backed bounded finding**, **Ph
 - Which terms create misleading biological, cognitive, ecological, or engineering metaphors?
 - Does the proposed credo adequately prevent imitation and naturalistic inference?
 - When should established disciplinary language replace a project-specific term?
+
+## Project framing and opening
+
+- Is the child-and-campfire opening intellectually honest and narratively strong?
+- Does it distinguish a recurring legitimacy problem and possible evolved sensitivities from later democratic institutions?
+- Does representative government receive fair historical treatment as a situated response rather than a natural endpoint or a dismissed failure?
+- Is the stationary bandit an illuminating early example of function without legitimacy, or a distracting frame that overemphasises predation?
+- Should comparative living systems be visible in the root README, introduced later, or remain a specialist research lens?
+- Does attention to reproduction improve the project's account of capture and institutional continuity?
+- Are functional, organisational, normative, personnel, and power reproduction useful distinctions?
+- Is “institutional evolvability” a useful future property or a misleading engineering and evolutionary metaphor?
+- Does the project remain sufficiently bounded by the title *The Republic Revisited*?
+- Which claims require historical, anthropological, developmental, political-economic, or biological research before publication?
+- Does the science-revision parallel avoid false equivalence and triumphalism?
+- Which parts of the proposed opening belong in the README, the book, both, or neither?
 
 ## Book and podcast
 
@@ -83,6 +103,10 @@ For each answer, mark whether it is an **evidence-backed bounded finding**, **Ph
 ### Phase II scoping decisions
 
 <!-- Record decisions only after explicit founder agreement; do not begin research from this template alone. -->
+
+### Project-framing conclusions
+
+<!-- Record conclusions on scope, living systems, reproduction, capture, title, and opening without treating this template as canonical adoption. -->
 
 ## Closing check
 
