@@ -8,6 +8,7 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`normative-minimum.md`](normative-minimum.md) — provisional floor for acceptable institutional arrangements.
 - [`methodology.md`](methodology.md) — research sequence, analytical levels, mechanism mapping, and comparative methods.
 - [`comparative-living-systems.md`](comparative-living-systems.md) — canonical supporting lens and cross-domain comparison requirements.
+- [`institutional-reproduction-and-capture.md`](institutional-reproduction-and-capture.md) — project distinctions for continuity, inheritance, capture, and candidate evolvability.
 - [`evidence-framework.md`](evidence-framework.md) — concise entry point to evidence standards.
 - [`evidence-protocol.md`](evidence-protocol.md) — claim taxonomy, evidence grading, source standards, and research-record template.
 - [`research-questions.md`](research-questions.md) — questions carried into Phase I and later work.
