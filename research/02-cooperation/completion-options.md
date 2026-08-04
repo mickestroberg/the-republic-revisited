@@ -83,17 +83,19 @@ Eight to ten domains, keeping commons, networks, conflict, intergroup cooperatio
 - **Book and podcast value:** Many examples, weak narrative prioritisation.
 - **Principal risk:** Encyclopaedic expansion and delayed synthesis without proportional institutional value.
 
-## Provisional recommendation
+## Founder decision
 
-**Recommend Option B — Balanced architecture**, subject to founder discussion and a limited two-family pilot.
+**Adopt Option B — Balanced architecture as the canonical Phase II completion target.**
 
 The balanced option is sufficient because it covers the functional sequence of cooperation—initiation, partner information, contribution, breach response, structural scaling, and institutional stabilisation/pathology—while treating culture, development, power, and ecology as mandatory modifiers. It is not selected merely for convenience: the minimal option obscures network and boundary effects, while the expanded option duplicates later phases and weakens completion discipline.
 
+Completion concerns this functional coverage, not a fixed taxonomy. Families may later merge or split if all functions remain traceable and the change passes review.
+
 ## Proposed pilot gate
 
-If founder review accepts the scope, begin no more than two contrasting pilots:
+The founders retain no more than two contrasting pilot candidates behind the separate protocol gate:
 
 - **Reciprocity, commitment, and trust calibration**;
 - **Sanction, compensation, restoration, conflict, and repair**.
 
-The pilots should test whether the protocol distinguishes voluntary contribution from compliance, maintenance from repair, deterrence from restoration, and internal cooperation from external or power-related costs. The pilot is not begun by this recommendation.
+Pilot A studies cooperation before breach; Pilot B studies cooperation after breach. They should test whether the protocol distinguishes voluntary contribution from compliance, maintenance from repair, deterrence from restoration, and internal cooperation from external or power-related costs. No pilot is begun by this decision.

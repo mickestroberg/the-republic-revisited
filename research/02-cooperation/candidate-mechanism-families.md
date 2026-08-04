@@ -2,7 +2,7 @@
 
 **Status: Phase II scoping — no empirical Phase II research begun**
 
-This document proposes a **candidate mechanism family** architecture. The headings do not authorise ten full reviews. Dispositions are provisional and should be reconsidered after founder review and any limited pilot.
+This document records ten assessed headings and the founder-adopted six-family completion architecture. The headings do not authorise ten full reviews. Families may merge or split after pilot work while functional completion coverage remains controlling.
 
 ## Assessment matrix
 
@@ -19,9 +19,9 @@ This document proposes a **candidate mechanism family** architecture. The headin
 | **I. Intergroup cooperation and boundary management** | Groups form cross-cutting ties, exchanges, coalitions, or superordinate projects while defining membership and external relations. | Identity/coalition; status; trust; conformity; cultural learning | Collective emergence through institutional ecology | Externalised harm, assimilation, unequal coalition power, exclusion | Overlaps B on partner choice, G on bridging, J on institutions; later pathologies relevance | Social psychology, political psychology, anthropology, international relations | **Core subfamily within a networks-and-boundaries family**; defer broad intergroup conflict theory. |
 | **J. Institutional supports and pathologies of cooperation** | Formal rules, informal norms, roles, monitoring, incentives, memory, accountability, and ecology stabilise or distort contribution. | All Phase I families; reproduction and capture framework | Institution and institutional ecology | Collusion, cartelisation, professional closure, capture, cooperative lock-in | Integrates prior families and prepares comparative institutional phases | Institutional analysis, organisational sociology, political science, law, history | **Core integrative family**, limited to mechanisms and pathologies rather than design prototypes. |
 
-## Provisional six-family architecture
+## Adopted six-family completion architecture
 
-The current **provisional architecture** consolidates the ten headings into six review families:
+The founder decision consolidates the ten headings into six review families:
 
 1. **Reciprocity, commitment, and trust calibration** — initiation, assurance, repeated interaction, retaliation, forgiveness, and withdrawal.
 2. **Reputation, signalling, and partner choice** — information, credibility, selection, exclusion, and mobility.
@@ -30,16 +30,18 @@ The current **provisional architecture** consolidates the ten headings into six 
 5. **Networks, intergroup cooperation, and boundary management** — topology, bridging, segregation, coalitions, and externalised effects.
 6. **Institutional supports and pathologies of cooperation** — formal and informal stabilisation, memory, accountability, collusion, capture, and lock-in.
 
-Network structure, power asymmetry, development, culture, institutional ecology, and comparative living systems should also operate as cross-cutting modifiers rather than multiplying domains.
+Network structure is both part of the fifth core family and a cross-cutting modifier. Power asymmetry, development, culture, institutional ecology, and comparative living systems also operate across families rather than multiplying domains.
+
+Completion concerns functional coverage, not a permanently fixed taxonomy. Later review may merge or split families if initiation, partner information, contribution, breach and repair, networks and boundaries, and institutional support or pathology remain covered.
 
 ## Pilot candidates
 
-If ordinary review authorises a limited pilot, two contrasting families are proposed:
+After founder review, two contrasting pilot candidates are retained behind the separate protocol gate:
 
 1. **Reciprocity, commitment, and trust calibration**, testing whether the architecture can separate initiation, repeated contribution, assurance, forgiveness, and exit.
 2. **Sanction, compensation, restoration, conflict, and repair**, testing whether the architecture can distinguish deterrence, compliance, redress, reconciliation, power, and legitimate repair.
 
-The pair contrasts maintenance through expected relationship with responses to breach. Selection is methodological, not a claim that either family is more important or empirically settled.
+Pilot A studies cooperation before breach. Pilot B studies cooperation after breach. Selection is methodological, not a claim that either family is more important or empirically settled. Neither pilot begins through this document.
 
 ## Revision triggers
 

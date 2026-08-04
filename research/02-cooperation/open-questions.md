@@ -57,18 +57,28 @@ These questions remain unresolved. Questions requiring evidence are **future res
 ## Architecture and completion
 
 - Are the proposed six mechanism families sufficiently bounded?
-- Should networks remain a family or become a modifier across all families?
-- Can commons governance be combined with contribution dilemmas without losing institutional specificity?
 - Can sanction and conflict repair share a family without privileging punishment?
-- Which two pilot families best test construct, power, level, and normative boundaries?
-- Which mechanism families are sufficient for Phase II completion?
+- Does treating networks as both a family and a modifier produce clear or duplicative claims in practice?
+- Can commons remain within contribution while preserving laboratory, public-goods, common-pool, field, and polycentric distinctions?
+- Does the adopted six-family target achieve functional completion after pilot experience?
 - What evidence gaps belong to Phase II rather than Phase III, Phase IV, or later institutional comparison?
 
-## Founder questions before a pilot
+## Founder decisions now settled
 
-- Does the working definition include too much strategic alignment or exclude important emergent cooperation?
-- Should coerced contribution remain inside the descriptive map with a distinct status, or outside cooperation proper?
-- Is the balanced six-family architecture an acceptable completion target?
-- Are the proposed two pilots sufficiently contrasting?
-- How much comparative-living-systems work, if any, should a pilot budget allow?
-- What founder review gate should precede empirical searches?
+- Coordinated contribution is the broad descriptive field; compelled forms remain visible without all being called cooperation.
+- Intention, responsiveness, benefits, burdens, strategic compatibility, and external effects are analytical dimensions rather than entry conditions.
+- The balanced six-family architecture is the completion target.
+- Networks remain both a core family and a modifier.
+- Commons remain inside the contribution family with distinct evidence strata.
+- Pilot A covers cooperation before breach; Pilot B covers cooperation after breach.
+- Comparative material has a separately indexed management budget of roughly ten percent or less unless explicitly revised.
+- No empirical search begins before the pilot protocol is reviewed and merged.
+
+## Remaining protocol questions
+
+- Are the exact Pilot A questions narrow enough to launch reproducibly?
+- Does the extraction template classify mixed voluntary and compelled contribution without forced simplification?
+- Is the calibration sample sufficient to expose construct and normative slippage?
+- Are stopping rules operational enough to prevent pilot scope creep?
+- Has institutional reciprocity been framed as a testable project hypothesis rather than a conclusion?
+- Has ordinary review approved launch of Pilot A while keeping Pilot B unlaunched?

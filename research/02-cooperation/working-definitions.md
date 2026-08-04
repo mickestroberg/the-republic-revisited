@@ -4,6 +4,17 @@
 
 These are **conceptual distinctions** for scoping. No single discipline's usage controls automatically, and later reviews must record the definition used by each source.
 
+## Coordinated contribution
+
+- **Working definition:** The broad descriptive field in which two or more actors' contributions are aligned, conditioned, or organised in relation to one another or to a shared institutional process.
+- **Purpose in this project:** Includes the voluntary, mixed, required, structurally compelled, coerced, and compliance-based forms found in political institutions without calling all of them cooperation.
+- **Neighbouring concepts:** Cooperation, coordination, compliance, collective action, institutional obligation.
+- **Exclusions:** Normative approval, voluntary participation by definition, mere simultaneous behaviour, or a claim that every aligned action is a contribution.
+- **Unresolved questions:** Which classifications can coexist, how transitions over time should be recorded, and where cooperation proper begins within the broader field.
+- **Relevant analytical levels:** Interaction through institutional ecology, with individual willingness and constraint recorded separately.
+
+Later records must classify coordinated contribution as voluntary, conditionally voluntary, institutionally required, structurally compelled, coerced, or compliance without cooperation. Real arrangements may combine or move among these forms.
+
 ## Cooperation
 
 - **Working definition:** Coordinated contribution by two or more actors toward shared, overlapping, or strategically compatible outcomes.
@@ -12,6 +23,19 @@ These are **conceptual distinctions** for scoping. No single discipline's usage 
 - **Exclusions:** Mere simultaneous action, passive similarity, guaranteed mutual benefit, legitimacy, or moral approval.
 - **Unresolved questions:** Must contribution be intentional, must actors benefit, and can structurally compelled contribution qualify?
 - **Relevant analytical levels:** Individual through institutional ecology, with the relation normally observed first at interaction or higher levels.
+
+Shared intention, equal benefit, and mutual benefit are analytical dimensions rather than entry conditions. Later syntheses must classify intentionality, responsiveness, benefits, burdens, strategic compatibility, and external effects.
+
+## Institutional reciprocity
+
+- **Working definition:** Project hypothesis concerning the reciprocal obligations created when institutions require coordinated contribution from relatively autonomous individuals.
+- **Purpose in this project:** Tests whether institutional demands are accompanied by justification, transparency, contestability, influence, informational symmetry, fair burden distribution, accountability, and corrigibility.
+- **Neighbouring concepts:** Political obligation, reciprocity, legitimacy, procedural fairness, accountability, social contract, non-domination.
+- **Exclusions:** An established empirical conclusion, symmetrical exchange, transactional legitimacy, proof that every institutional obligation must yield an individual return, or a settled design principle.
+- **Unresolved questions:** Whether established concepts already cover the problem, which obligations are genuinely reciprocal, and how the concept differs across taxation, regulation, service, information, and participation.
+- **Relevant analytical levels:** Individual, interaction, institution, and institutional ecology.
+
+Institutional reciprocity is currently a **project hypothesis**. Its presence in the scoping vocabulary does not assign it an evidence grade or establish that it explains institutional legitimacy.
 
 ## Coordination
 

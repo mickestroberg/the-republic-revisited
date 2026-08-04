@@ -38,6 +38,7 @@ The project therefore evaluates the mechanism and the resulting arrangement sepa
 
 ## Scoping deliverables
 
+- [`founder-decisions.md`](founder-decisions.md) — recorded scope, architecture, pilot, comparative-budget, and protocol-gate decisions.
 - [`phase-2-scope.md`](phase-2-scope.md) — central object and boundary questions.
 - [`working-definitions.md`](working-definitions.md) — cooperation and neighbouring concepts.
 - [`units-and-levels-of-analysis.md`](units-and-levels-of-analysis.md) — actors and the project's five levels.
@@ -50,6 +51,7 @@ The project therefore evaluates the mechanism and the resulting arrangement sepa
 - [`completion-options.md`](completion-options.md) — alternative architectures and completion gates.
 - [`public-output-mapping.md`](public-output-mapping.md) — non-canonical book and podcast destinations.
 - [`open-questions.md`](open-questions.md) — questions not answered by scoping.
+- [`pilot-protocol/`](pilot-protocol/) — draft gate that must be reviewed and merged before any empirical pilot search.
 
 ## Exclusions
 
@@ -67,5 +69,6 @@ This checkpoint does not:
 - Phase 0 completed.
 - Phase I completed with documented limitations.
 - Canonical project reframing completed.
-- Phase II scoping in draft.
+- Phase II scoping completed pending merge.
+- Pilot protocol in draft.
 - Phase II empirical research not begun.
