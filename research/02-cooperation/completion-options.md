@@ -20,7 +20,7 @@ Under any option, Phase II should not be declared complete until:
 
 ## Option A — Mechanism-core approach
 
-### Architecture
+### Option A architecture
 
 Four or five broad families:
 
@@ -32,7 +32,7 @@ Four or five broad families:
 
 Networks, boundaries, culture, development, power, and ecology would be modifiers.
 
-### Assessment
+### Option A assessment
 
 - **Research burden:** Moderate, but each family risks becoming internally too broad.
 - **Evidence diversity:** Covers major experimental and institutional traditions but may underrepresent network and intergroup structure.
@@ -44,7 +44,7 @@ Networks, boundaries, culture, development, power, and ecology would be modifier
 
 ## Option B — Balanced architecture
 
-### Architecture
+### Option B architecture
 
 Six families:
 
@@ -57,7 +57,7 @@ Six families:
 
 Power, development, culture, ecology, and comparative living systems remain cross-cutting.
 
-### Assessment
+### Option B assessment
 
 - **Research burden:** Substantial but bounded; supports controlled pilots and staged tranches.
 - **Evidence diversity:** Represents experimental, developmental, cross-cultural, field, organisational, institutional, network, and commons traditions.
@@ -69,11 +69,11 @@ Power, development, culture, ecology, and comparative living systems remain cros
 
 ## Option C — Expanded architecture
 
-### Architecture
+### Option C architecture
 
 Eight to ten domains, keeping commons, networks, conflict, intergroup cooperation, organisational cooperation, and comparative living systems substantially separate.
 
-### Assessment
+### Option C assessment
 
 - **Research burden:** High to open-ended.
 - **Evidence diversity:** Maximum potential coverage, including more specialised literatures.

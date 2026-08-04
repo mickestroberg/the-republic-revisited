@@ -38,6 +38,14 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 
 Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions.
 
+## Phase II scoping
+
+- [`../research/02-cooperation/`](../research/02-cooperation/) — draft cooperation scope, definitions, levels, normative boundaries, mechanism architecture, and completion options.
+- [`../research/02-cooperation/research-protocol-adaptation.md`](../research/02-cooperation/research-protocol-adaptation.md) — cooperation-specific fields for a future pilot; no source or claim records yet.
+- [`../reviews/phase-2-scoping-review.md`](../reviews/phase-2-scoping-review.md) — assessment of founder-discussion readiness and the proposed bounded pilot.
+
+Phase II empirical research has not begun.
+
 ## Interpretive checkpoint and decision history
 
 The completed [`Phase I interpretive checkpoint`](../reflection/phase-1/) records how the completed evidence base was read before canonical reframing. Its [`founder decisions`](../reflection/phase-1/founder-decisions.md), project-reframing proposal, and comparative-living-systems proposal remain non-canonical decision history. Canonical implementation is governed by [`decision 0006`](decisions/0006-project-reframing-after-phase-1.md) and assessed in the [`canonical reframing review`](../reviews/canonical-project-reframing-review.md).

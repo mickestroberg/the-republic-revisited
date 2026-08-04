@@ -36,4 +36,4 @@ Documents should use one of the following labels near the top:
 
 No document should be treated as final.
 
-The Phase I pilot foundation and [`Candidate Tranche 1`](01-human-nature/candidate-tranche-1-synthesis.md) are completed. A draft [`mid-point synthesis`](01-human-nature/midpoint/) compares six mechanism families and plans the remaining work; Phase I is not complete.
+Phase I is completed with the limitations recorded in its [`final synthesis`](01-human-nature/final-synthesis/) and review. The canonical project reframing is completed. The [`Phase II cooperation scoping checkpoint`](02-cooperation/) is in draft; Phase II empirical research has not begun.

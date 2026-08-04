@@ -144,6 +144,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
+- [`research/02-cooperation/`](research/02-cooperation/) — draft Phase II cooperation scope, definitions, candidate architecture, and research boundaries; no empirical Phase II research begun.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
@@ -161,13 +162,14 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reflection/phase-1/founder-decisions.md`](reflection/phase-1/founder-decisions.md) — recorded project-direction decisions implemented by the canonical reframing.
 - [`docs/decisions/0006-project-reframing-after-phase-1.md`](docs/decisions/0006-project-reframing-after-phase-1.md) — canonical decision record for scope, comparison, reproduction, capture, and Phase II boundaries.
 - [`reviews/canonical-project-reframing-review.md`](reviews/canonical-project-reframing-review.md) — assessment of the canonical implementation and its remaining dependencies.
+- [`reviews/phase-2-scoping-review.md`](reviews/phase-2-scoping-review.md) — assessment of the draft Phase II cooperation scope and founder-discussion readiness.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; the canonical project reframing is in draft; Phase II has not begun.**
+**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; the canonical project reframing is completed; Phase II scoping is in draft and Phase II empirical research has not begun.**
 
-Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The final review preserves source, cultural, quantitative, institutional, and calibration limitations. No Phase II research or detailed institutional design has begun.
+Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The draft [`Phase II cooperation checkpoint`](research/02-cooperation/) defines scope and research architecture only. No Phase II empirical research or detailed institutional design has begun.
 
 The completed [`Phase I interpretive checkpoint`](reflection/phase-1/) records the non-canonical interpretation and founder decisions that precede this canonical reframing. It does not alter Phase I evidence records, authorise design, or begin Phase II.
 

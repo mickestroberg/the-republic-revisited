@@ -8,9 +8,9 @@ Phase I mapped bounded human capacities, constraints, mechanisms, moderators, an
 
 Cooperation therefore requires a separate phase. The research object is relational and multi-level: what one actor is willing or able to do depends on other actors, expected futures, information, power, rules, networks, and institutional ecology.
 
-> **Cooperation is a mode of coordinated contribution among actors, not a guarantee of legitimacy, justice, or public benefit.**
+**Cooperation is a mode of coordinated contribution among actors, not a guarantee of legitimacy, justice, or public benefit.**
 
-> **Phase II studies the mechanisms and conditions of cooperation. Normative evaluation remains separate and must consider purpose, distribution, consent, domination, externalities, and affected third parties.**
+**Phase II studies the mechanisms and conditions of cooperation. Normative evaluation remains separate and must consider purpose, distribution, consent, domination, externalities, and affected third parties.**
 
 ## What the phase will study
 
