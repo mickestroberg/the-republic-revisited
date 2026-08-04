@@ -38,6 +38,7 @@ The interpretations may later be retained, qualified, rewritten, or rejected. Re
 - [`project-reframing.md`](project-reframing.md) — proposed political scope and comparative evidence boundary.
 - [`comparative-living-systems.md`](comparative-living-systems.md) — analogy-controlled questions across four living-systems families.
 - [`reproduction-inheritance-and-institutional-evolution.md`](reproduction-inheritance-and-institutional-evolution.md) — working distinctions for continuity, reproduction, power, and evolvability.
+- [`stationary-bandit-and-functional-order.md`](stationary-bandit-and-functional-order.md) — Olson's model as a bounded illustration of function, exploitation, legitimacy, and justice.
 - [`emerging-human-model.md`](emerging-human-model.md) — the plural, bounded model that appears across Phase I.
 - [`surprises-and-revisions.md`](surprises-and-revisions.md) — intuitions strengthened, narrowed, split, made conditional, deferred, or rejected.
 - [`normative-tensions.md`](normative-tensions.md) — conflicts that evidence informs but does not settle.

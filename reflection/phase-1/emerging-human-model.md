@@ -27,6 +27,27 @@ The paired wording below does not imply a single continuum or a necessary balanc
 | Emotion and judgement | **Evidence-backed bounded findings:** emotion affects judgement through differentiated pathways; immediate feelings and analytic appraisals can diverge ([map entries 23–25](../../research/01-human-nature/final-synthesis/human-nature-map.md#emotion-risk-exploration-and-transmission)). | Emotion prioritises, motivates, and communicates; it is neither the enemy nor guarantor of reason. | **Open hypothesis:** which institutional contexts preserve moral concern while reducing cascades and strategic escalation? |
 | Local adaptation and systemic risk | **Phase I synthesis:** local expressions can reverse at institution or ecology level, and direct transfer requires bridge evidence ([cross-level framework](../../research/01-human-nature/final-synthesis/cross-level-transfer.md)). | A locally useful shortcut, norm, authority, or experiment can create correlated dependence and failure elsewhere. | **Normative commitment:** affected third parties and systemic risk count even when a local arrangement performs well. |
 
+## Capture beyond leaders
+
+**Project interpretation:** Capture is broader than a leader taking control of an organisation. A subsystem may increasingly direct resources toward its own continuation, reproduction, or expansion rather than toward the larger function that originally justified it.
+
+This is also an **open comparative hypothesis**. It does not claim that cancer, political parties, bureaucracies, professions, or stationary bandits share one empirical mechanism. It identifies an abstract question that must be decomposed and tested separately in each domain.
+
+| Form of capture | Provisional institutional question |
+|---|---|
+| Capture by leaders | Do officeholders redirect authority, information, succession, or resources toward personal tenure and control? |
+| Capture by professional elites | Do specialised groups monopolise entry, language, agenda access, or evaluation while insulating their expertise from affected publics? |
+| Capture by internal routines | Do procedures continue because they are administratively reproducible even after losing connection to purpose or changed conditions? |
+| Capture by funders or external interests | Do resource dependencies allow outsiders to redirect priorities, evidence, access, or enforcement? |
+| Capture by status systems | Do visibility, prestige, rank, and reputation become self-reinforcing substitutes for present competence or public justification? |
+| Capture by survival incentives | Does the organisation define success through its continued budget, jurisdiction, membership, or legal existence? |
+| Capture by inherited narratives | Do founding stories, emergencies, identities, or legitimacy claims prevent revision and silence alternative histories? |
+| Capture by safeguards | Do audit, review, representation, compliance, secrecy, or emergency mechanisms become self-protective powers that defeat the risk they were created to control? |
+
+The forms can interact without being interchangeable. A routine may favour a professional elite; a funding dependency may amplify one inherited narrative; a safeguard may generate a new status hierarchy. Later research must identify the actor, resource flow, reproduced power, displaced function, affected parties, and correction path rather than applying “capture” as a catch-all diagnosis.
+
+**Normative commitment:** Institutional continuity deserves protection only relative to a justified function and the rights of affected people. Survival or reproduction alone does not establish a claim to resources, authority, or immunity from replacement.
+
 ## What this model excludes
 
 The model does not establish that any mechanism is universal, biologically mandated, morally desirable, or institutionally scalable. It does not reduce persons to predictable inputs. Developmental and cultural equivalence, institutional evidence, and ecological effects remain material limits ([completion assessment](../../research/01-human-nature/final-synthesis/completion-assessment.md)).
