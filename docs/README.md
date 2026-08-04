@@ -3,9 +3,11 @@
 The Phase 0 documentation establishes the project's research boundaries and controls. Start with the concise [`research principles`](research-principles.md), then use the documents below for their full arguments and operational rules.
 
 - [`vision.md`](vision.md) — project purpose and long-term direction.
+- [`project-scope.md`](project-scope.md) — political object, evidence domains, exclusions, and transfer controls.
 - [`conceptual-framework.md`](conceptual-framework.md) — object of study, autonomy, polycentric coordination, analytical levels, and performance dimensions.
 - [`normative-minimum.md`](normative-minimum.md) — provisional floor for acceptable institutional arrangements.
 - [`methodology.md`](methodology.md) — research sequence, analytical levels, mechanism mapping, and comparative methods.
+- [`comparative-living-systems.md`](comparative-living-systems.md) — canonical supporting lens and cross-domain comparison requirements.
 - [`evidence-framework.md`](evidence-framework.md) — concise entry point to evidence standards.
 - [`evidence-protocol.md`](evidence-protocol.md) — claim taxonomy, evidence grading, source standards, and research-record template.
 - [`research-questions.md`](research-questions.md) — questions carried into Phase I and later work.
