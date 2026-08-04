@@ -172,6 +172,8 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`research/01-human-nature/final-synthesis/`](research/01-human-nature/final-synthesis/) — completed Phase I map, synthesis, transfer controls, conditional requirements, and handoff.
 - [`reviews/phase-1-final-review.md`](reviews/phase-1-final-review.md) — final completion decision and its limits.
 - [`reflection/phase-1/`](reflection/phase-1/) — non-canonical interpretive checkpoint for founder discussion before Phase II.
+- [`reflection/phase-1/project-reframing.md`](reflection/phase-1/project-reframing.md) — proposed political scope and comparative-living-systems boundary; not canonical project scope.
+- [`reflection/phase-1/proposed-opening.md`](reflection/phase-1/proposed-opening.md) — proposed architecture for a future README and book opening; not an adopted replacement.
 - [`reviews/phase-1-interpretive-checkpoint-review.md`](reviews/phase-1-interpretive-checkpoint-review.md) — assessment of the checkpoint's traceability and discussion readiness.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
