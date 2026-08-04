@@ -63,6 +63,7 @@ The project will have achieved an important part of its purpose if future contri
 
 ## Companion documents
 
+- [`central-research-question.md`](central-research-question.md) defines the question that guides every research phase.
 - [`manifesto.md`](manifesto.md) states the project's concise public commitments.
 - [`corrigibility.md`](corrigibility.md) defines revision as a design principle.
 - [`governance.md`](governance.md) describes present authority and future succession.

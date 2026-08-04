@@ -2,6 +2,8 @@
 
 The research structure follows the project's analytical sequence from human characteristics to institutional prototypes.
 
+Every programme must state how it contributes to the canonical [`central research question`](../project/central-research-question.md), which no single phase can answer alone.
+
 ## Programmes
 
 1. [`01-human-nature`](01-human-nature/) — institutionally relevant human capacities, constraints, motivations, and variation.

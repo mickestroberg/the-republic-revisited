@@ -8,9 +8,11 @@ A child objects that something is unfair before learning a theory of democracy. 
 
 Political traditions formalised different answers. Plato connected political order to a model of the human soul. Hobbes described a commonwealth as an artificial person. Representative government later became one historically situated response to problems of scale, communication, knowledge, coordination, and political participation—not democracy's natural endpoint.
 
-Those thinkers were not foolish; they worked within the informational and technological limits of their time. The Republic Revisited asks the classical political question again in light of contemporary knowledge:
+Those thinkers were not foolish; they worked within the informational and technological limits of their time. The Republic Revisited asks the classical political question again in light of contemporary knowledge. Its canonical working question is:
 
-> **How should institutions for legitimate collective judgement, decision, and action be reconsidered in light of contemporary knowledge about human beings and other living, cognitive, and adaptive systems?**
+> **How can relatively autonomous actors create, sustain, repair, and continuously improve legitimate collective order?**
+
+The [`central research question`](project/central-research-question.md) explains its terms, alternatives, assumptions, and relationship to every research phase. It remains corrigible.
 
 Human political institutions remain the primary object. Comparative living systems provide a supporting lens for identifying recurring problems, mechanisms, disanalogies, and testable hypotheses. They do not supply political authority or moral values. **No analogy is evidence. Analogies generate hypotheses; evidence evaluates them. Biological effectiveness does not establish moral acceptability.**
 
@@ -144,7 +146,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`docs/normative-minimum.md`](docs/normative-minimum.md) — provisional minimum conditions for candidate institutions.
 - [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
 - [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
-- [`project/constitutional-identity.md`](project/constitutional-identity.md) — the repository's constitutional identity, with linked governance, corrigibility, release, and participation documents.
+- [`project/`](project/) — the central research question and the repository's constitutional identity, governance, corrigibility, release, and participation documents.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
 - [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping completed pending merge, with founder decisions and a draft pilot protocol; no empirical Phase II research begun.

@@ -1,5 +1,7 @@
 # Research Roadmap
 
+Every phase contributes a bounded part of the project's canonical working question: **How can relatively autonomous actors create, sustain, repair, and continuously improve legitimate collective order?** The [`central research question`](../project/central-research-question.md) defines this formulation and explains why no existing institutional architecture is assumed at the outset.
+
 ## Milestone 1 — Project foundation
 
 **Status:** Established in version 0.1.
