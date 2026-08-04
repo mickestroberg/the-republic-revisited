@@ -1,6 +1,6 @@
 # 01 — Human Nature
 
-**Status: Pilot and Candidate Tranche 1 completed; mid-point synthesis in draft; Phase I incomplete**
+**Status: Pilot, Candidate Tranche 1, and mid-point synthesis completed; final balanced tranche in progress; Phase I incomplete**
 
 ## Purpose
 
@@ -74,6 +74,17 @@ The [`cross-candidate synthesis`](candidate-tranche-1-synthesis.md) compares rec
 
 ## Mid-point synthesis
 
-The draft [`midpoint/`](midpoint/) directory compares all six completed mechanism families, maps recurring dimensions and interactions, classifies remaining candidate gaps, and evaluates completion strategies. Its [`review`](../../reviews/phase-1-midpoint-review.md) recommends a balanced final tranche, subject to ordinary pull-request review.
+The completed [`midpoint/`](midpoint/) directory compares all six completed mechanism families, maps recurring dimensions and interactions, classifies remaining candidate gaps, and evaluates completion strategies. Its [`review`](../../reviews/phase-1-midpoint-review.md) recommended a balanced final tranche.
 
 The midpoint is an interpretive and planning layer. It does not grade broad theories of human nature, overwrite canonical claims, begin a new literature tranche, or declare Phase I complete.
+
+## Final balanced tranche
+
+The final tranche is in progress on four explanatory families selected at midpoint:
+
+- [`bounded cognition, attention, memory, and motivated reasoning`](bounded-cognition-attention-memory-and-motivated-reasoning/) — [search log](bounded-cognition-attention-memory-and-motivated-reasoning/search-log.md);
+- [`social cognition, perspective-taking, and shared intentionality`](social-cognition-perspective-taking-and-shared-intentionality/) — [search log](social-cognition-perspective-taking-and-shared-intentionality/search-log.md);
+- [`emotion, moral emotion, and risk appraisal`](emotion-moral-emotion-and-risk-appraisal/) — [search log](emotion-moral-emotion-and-risk-appraisal/search-log.md);
+- [`learning, imitation, and cultural transmission`](learning-imitation-and-cultural-transmission/) — [search log](learning-imitation-and-cultural-transmission/search-log.md).
+
+The provisional [`final-tranche synthesis`](final-tranche-synthesis.md) compares these families with the earlier six using explicit interaction-status labels. A separate final Phase I synthesis and review is still required before any completion decision.

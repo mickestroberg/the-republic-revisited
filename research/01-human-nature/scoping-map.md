@@ -38,6 +38,6 @@ For every domain:
 - Which neighbouring construct could explain the same evidence?
 - Does the research establish a widespread pattern, or only a result in a specific paradigm?
 
-The first pilots tested this map on fairness and norm monitoring, and on conformity and dissent. Candidate tranche 1 completed bounded records for play and exploration, status, social identity, and trust. The [`mid-point synthesis`](midpoint/) now compares all six families and recommends, subject to review, a balanced final tranche on bounded cognition, social cognition, affect and risk appraisal, and cultural learning. Phase I remains incomplete.
+The first pilots tested this map on fairness and norm monitoring, and on conformity and dissent. Candidate tranche 1 completed bounded records for play and exploration, status, social identity, and trust. The completed [`mid-point synthesis`](midpoint/) recommended a balanced final tranche. That tranche is now in progress on bounded cognition, social cognition, affect and risk appraisal, and cultural learning; its provisional [`synthesis`](final-tranche-synthesis.md) does not complete Phase I.
 
 See the [`candidate tranche 1 synthesis`](candidate-tranche-1-synthesis.md) for cross-candidate transfer problems and provisional interactions.

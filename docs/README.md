@@ -23,7 +23,8 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`../research/01-human-nature/synthesis-template.md`](../research/01-human-nature/synthesis-template.md) — exact claim synthesis linked to source records.
 - [`../research/01-human-nature/evidence-grade-calibration.md`](../research/01-human-nature/evidence-grade-calibration.md) — limited dual-pass calibration and Grade A restriction.
 - [`../research/01-human-nature/candidate-tranche-1-synthesis.md`](../research/01-human-nature/candidate-tranche-1-synthesis.md) — provisional comparison of the first four post-pilot candidates.
-- [`../research/01-human-nature/midpoint/`](../research/01-human-nature/midpoint/) — draft synthesis of six completed mechanism families, recurring dimensions, gaps, and completion options.
+- [`../research/01-human-nature/midpoint/`](../research/01-human-nature/midpoint/) — completed synthesis of six mechanism families, recurring dimensions, gaps, and completion options.
+- [`../research/01-human-nature/final-tranche-synthesis.md`](../research/01-human-nature/final-tranche-synthesis.md) — provisional cross-family synthesis for the balanced final tranche.
 
 ## Public outputs
 
