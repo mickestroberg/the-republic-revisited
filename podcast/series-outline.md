@@ -249,3 +249,9 @@ The final tranche adds bounded research material but does not authorise episode 
 - **Oversimplification risks:** Collapsing imitation, emulation, teaching, conformity, and prestige or presenting a simulation as observed human behaviour.
 
 The 12-episode structure remains provisionally appropriate. The final Phase I synthesis should reconsider whether Episode 3 is overloaded and whether learning and emotion require clearer narrative distribution. Historical openings and institutional cases remain independently evidence pending.
+
+## Final Phase I foundation
+
+The draft [`final Phase I public-output foundation`](../research/01-human-nature/final-synthesis/book-and-podcast-foundation.md#podcast) recommends retaining the 12-episode structure provisionally. Phase I gives Episodes 3, 4, 7–11 stable research spines for framing questions and avoiding overstatement, but does not make any complete episode script research-supported.
+
+Episode 3 should orient listeners to the map rather than carry every mechanism. Cooperation remains dependent on Phase II, collective intelligence on Phase III, institutional correction on comparative case research, and every historical opening on dedicated verification. A decision to divide the series into multiple seasons is deferred until those later phases clarify narrative load.
