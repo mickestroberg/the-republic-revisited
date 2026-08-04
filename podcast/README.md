@@ -49,3 +49,7 @@ Each episode manuscript must include source research records and source notes. P
 - and the revision history.
 
 The provisional season architecture is in [`series-outline.md`](series-outline.md). The non-canonical [`Phase I book and podcast foundation`](../research/01-human-nature/final-synthesis/book-and-podcast-foundation.md) identifies stable research spines, later dependencies, and terms needing plain-language translation. Drafts must use the [`episode template`](episode-template.md) and follow the [`editorial principles`](editorial-principles.md). Episode status is indexed in [`episodes/README.md`](episodes/README.md).
+
+The draft [`Phase I interpretive checkpoint`](../reflection/phase-1/implications-for-book-and-podcast.md) tests episode framing, essentialising labels, later-phase dependencies, and the provisional 12-episode arc. It is non-canonical and does not revise the series outline or authorise episode drafting.
+
+The checkpoint's [`proposed opening`](../reflection/phase-1/proposed-opening.md) may later affect the series' opening questions, but its child, campfire, Plato, Hobbes, representation, Olson, and living-systems sequence is a review proposal rather than an episode outline or script.

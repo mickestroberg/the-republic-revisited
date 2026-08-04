@@ -171,13 +171,19 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-1-final-tranche-review.md`](reviews/phase-1-final-tranche-review.md) — assessment of the final tranche and readiness for a separate final Phase I synthesis.
 - [`research/01-human-nature/final-synthesis/`](research/01-human-nature/final-synthesis/) — completed Phase I map, synthesis, transfer controls, conditional requirements, and handoff.
 - [`reviews/phase-1-final-review.md`](reviews/phase-1-final-review.md) — final completion decision and its limits.
+- [`reflection/phase-1/`](reflection/phase-1/) — non-canonical interpretive checkpoint for founder discussion before Phase II.
+- [`reflection/phase-1/project-reframing.md`](reflection/phase-1/project-reframing.md) — proposed political scope and comparative-living-systems boundary; not canonical project scope.
+- [`reflection/phase-1/proposed-opening.md`](reflection/phase-1/proposed-opening.md) — proposed architecture for a future README and book opening; not an adopted replacement.
+- [`reviews/phase-1-interpretive-checkpoint-review.md`](reviews/phase-1-interpretive-checkpoint-review.md) — assessment of the checkpoint's traceability and discussion readiness.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; Phase II has not begun.**
+**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; the interpretive checkpoint is in draft; Phase II has not begun.**
 
 Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The final review preserves source, cultural, quantitative, institutional, and calibration limitations. No Phase II research or detailed institutional design has begun.
+
+The draft [`Phase I interpretive checkpoint`](reflection/phase-1/) is a non-canonical reading layer for founder discussion. It may be revised or rejected and does not change evidence records, authorise design, or begin Phase II.
 
 The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 
