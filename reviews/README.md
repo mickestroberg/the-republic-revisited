@@ -13,5 +13,6 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`phase-2-scoping-review.md`](phase-2-scoping-review.md) — assessment of the Phase II cooperation scope, research architecture, and founder-discussion readiness.
 - [`phase-2-pilot-protocol-review.md`](phase-2-pilot-protocol-review.md) — assessment of the pre-launch Pilot A protocol gate; Pilot B remains unlaunched.
 - [`project-constitution-review.md`](project-constitution-review.md) — assessment of the repository's constitutional identity, corrigibility, governance, releases, and participation model.
+- [`central-research-question-review.md`](central-research-question-review.md) — assessment of the canonical working question and its capacity to guide later phases without assuming an institutional answer.
 
 Phase I is complete with the limits stated in the final review. The interpretive checkpoint and canonical reframing are complete. Phase II scoping is completed pending merge, the pilot protocol is in draft, and Phase II empirical research has not begun. No review in this directory begins empirical research or authorises detailed institutional design.
