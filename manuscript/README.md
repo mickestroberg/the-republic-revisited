@@ -6,6 +6,8 @@ The manuscript is one public-facing output of the broader research programme. Th
 
 See [`outline.md`](outline.md) for the preliminary structure. The non-canonical [`Phase I book and podcast foundation`](../research/01-human-nature/final-synthesis/book-and-podcast-foundation.md) identifies chapter clusters and bounded arguments supported by the completed research record without authorising chapter drafting.
 
-The draft [`Phase I interpretive checkpoint`](../reflection/phase-1/implications-for-book-and-podcast.md) considers which public labels and chapter questions should be retained, reframed, or abandoned. It is non-canonical and does not revise the outline or authorise chapter drafting.
+The completed [`Phase I interpretive checkpoint`](../reflection/phase-1/) records the non-canonical discussion that preceded the canonical framing. The adopted direction is recorded in [`decision 0006`](../docs/decisions/0006-project-reframing-after-phase-1.md); research records remain authoritative for empirical claims.
 
-The checkpoint's [`proposed opening`](../reflection/phase-1/proposed-opening.md) offers separate architectures for a future root README and book preface, beginning with a child and a campfire thought experiment. It is not an adopted preface and lists the developmental, anthropological, historical, and political-economic research required before publication.
+The [`outline`](outline.md) now adopts an outline-level opening architecture beginning with a child's fairness objection and a campfire thought experiment about legitimacy. It is not a drafted preface. Publication still requires dedicated developmental, anthropological, and historical verification concerning children's fairness judgements, small-scale societies, representation, Plato, Hobbes, Olson, Michels, scientific revision, and any biological examples.
+
+Future chapters should be organised around questions and mechanisms rather than essentialised types such as “the fairness instinct,” “the status animal,” “the tribal animal,” “irrational voters,” or “collective stupidity.”

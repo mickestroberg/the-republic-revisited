@@ -4,18 +4,27 @@
 
 ## Prologue — Why revisit the Republic?
 
-- The oldest question and the new knowledge.
-- Institutions built from models of the human being.
-- Plato, Hobbes, democratic equality, and the inherited architecture.
+- A child objects that something is unfair.
+- A campfire thought experiment asks how a group can make an accepted collective decision; it is not a historical reconstruction or claim of one ancestral democracy.
+- Fairness sensitivity and the recurring legitimacy problem.
+- Plato and political order built from a model of the human being.
+- Hobbes and the artificial sovereign.
+- Representative government as a historically situated response to scale, communication, knowledge, coordination, and participation.
+- Scientific willingness to revise incomplete models.
+- Olson's stationary bandit and the difference among disorder, functional order, stable exploitation, legitimacy, and justice.
+- Comparative living systems as sources of questions and mechanisms, not political authority.
+- Institutional reproduction, capture, and the question of a republic capable of learning.
+
+This sequence is canonical at outline level, not a completed preface. Historical and empirical claims require the research dependencies listed in the [`manuscript README`](README.md).
 
 ## Part I — The human material
 
-1. The cooperative animal
-2. The fairness instinct
-3. The status animal
-4. The tribal animal
-5. The reasoning animal that does not reason alone
-6. Culture as a second inheritance system
+1. Cooperation, dependence, and conflict
+2. Fairness: comparison, norms, and contestation
+3. Prestige, dominance, and the allocation of attention
+4. Identity, belonging, and coalition boundaries
+5. Bounded judgement in a social world
+6. Learning, imitation, and cultural inheritance
 
 ## Part II — When one plus one becomes three
 
@@ -44,7 +53,7 @@
 ## Part V — The Republic revisited
 
 22. A design constitution
-23. Competing institutional species
+23. Competing institutional families
 24. Prototypes and stress tests
 25. Coexistence, competition, and institutional evolution
 
@@ -165,4 +174,4 @@ The [`final-tranche synthesis`](../research/01-human-nature/final-tranche-synthe
 
 The draft [`final Phase I public-output foundation`](../research/01-human-nature/final-synthesis/book-and-podcast-foundation.md#book) now groups material around project questions: noticing and judging, understanding and depending on others, coordinating without suppressing information, adapting and inheriting practices, and correcting error. These clusters may guide outline-level development, but chapters remain unwritten and later-phase claims remain pending.
 
-The Part I working titles should be revised before chapter drafting. “The fairness instinct,” “the status animal,” and “the tribal animal” obscure the distinctions established by the 27-entry map. Project questions should organise the book instead of academic disciplines or essentialised traits.
+The Part I titles now avoid the earlier labels “the fairness instinct,” “the status animal,” and “the tribal animal,” which obscure distinctions established by the 27-entry map. Project questions should continue to organise the book instead of academic disciplines or essentialised traits.

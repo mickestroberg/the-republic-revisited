@@ -1,41 +1,52 @@
 # Provisional Series Outline
 
-**Status:** Concept architecture; evidence review incomplete
+**Status:** Canonical project framing; episode evidence review incomplete
 
 The first season is provisionally organised as twelve episodes. The number, order, titles, and boundaries remain revisable as research develops. No entry below is a commitment to production, and **evidence pending** means that the narrative must not yet be scripted as settled fact.
+
+## Canonical opening architecture
+
+The accepted project opening should shape, but not overcrowd, the first movement of the season:
+
+- Episode 1 may begin with a child's fairness objection and a campfire thought experiment about accepted collective decisions before introducing Plato's question.
+- Episode 2 may move from Hobbes's artificial person to representation as a historically situated response and Olson's distinction between stable order and legitimate order.
+- Episode 3 may introduce scientific revision and comparative living systems as a source of hypotheses, with explicit controls against biologism.
+- Episode 4 may then examine what the Phase I fairness evidence actually supports and what the opening scene cannot prove.
+
+All scenes, historical examples, and biological comparisons require separate verification. The twelve-episode structure remains provisional.
 
 ## 1. Why Revisit the Republic?
 
 - **Central question:** Why reopen one of political philosophy's oldest design questions now?
-- **Narrative opening or scene:** A documented description of the Athenian setting in which Plato's political questions emerged, followed by the same question asked under twenty-first-century knowledge.
-- **Core concepts:** Model of the human being, inherited institution, research before design, description versus prescription.
-- **Likely examples:** Plato's *Republic*; constitutional mechanisms built around assumptions about ambition and power; contemporary behavioural research as a new knowledge base.
+- **Narrative opening or scene:** A child objects that something is unfair, followed by an explicitly heuristic campfire scene in which a group must make a decision that affects them all. Neither scene establishes a theory of justice or a historical account of original democracy.
+- **Core concepts:** Fairness sensitivity, accepted collective decisions, legitimacy, model of the human being, research before design, description versus prescription.
+- **Likely examples:** The child-and-campfire thought experiment; Plato's *Republic*; contemporary behavioural research as a revisable knowledge base.
 - **Connection to the book:** Prologue, “Why revisit the Republic?”
 - **Relevant research phases:** Phase 0 and the whole programme.
-- **Major risks of oversimplification:** Treating “the Greeks” as one view, claiming modern science replaces philosophy, or implying that inherited institutions are simply obsolete.
+- **Major risks of oversimplification:** Romanticising prehistory, deriving democracy from evolved fairness, treating “the Greeks” as one view, claiming modern science replaces philosophy, or implying that inherited institutions are simply obsolete.
 - **Current status:** **Concept only.** Historical source work and narrative selection remain pending.
 
 ## 2. The Artificial Person
 
-- **Central question:** Why have political thinkers repeatedly designed society through images of persons, bodies, and organisms?
+- **Central question:** How do artificial order, representation, and stable rule differ from legitimate collective order?
 - **Narrative opening or scene:** The frontispiece of Hobbes's *Leviathan*: a sovereign body composed of many smaller people.
-- **Core concepts:** Political analogy, artificial person, sovereignty, institution, coordination technology, limits of biological metaphor.
-- **Likely examples:** Plato's city–soul analogy; Hobbes's Leviathan; later organismic and mechanical metaphors.
+- **Core concepts:** Political analogy, artificial person, sovereignty, representation, functional order, stable exploitation, legitimacy, limits of biological metaphor.
+- **Likely examples:** Plato's city–soul analogy; Hobbes's *Leviathan*; representative government under historical constraints; Olson's stationary-bandit model as a bounded warning rather than a state theory.
 - **Connection to the book:** Prologue and Chapter 17, “Institutions as political technologies.”
 - **Relevant research phases:** Phase 0 and later history of institutional thought.
-- **Major risks of oversimplification:** Collapsing Plato and Hobbes into one argument, treating an image as a causal theory, or using metaphor as evidence.
+- **Major risks of oversimplification:** Collapsing Plato and Hobbes into one argument, treating representation as either natural or discredited, reducing states to stationary bandits, or using metaphor as evidence.
 - **Current status:** **Evidence pending.** Primary-text and historical-context verification are required.
 
 ## 3. The Humans We Actually Are
 
 - **Central question:** What changes when institutional thought begins with observed human capacities and variation rather than an idealised citizen?
 - **Narrative opening or scene:** A thought experiment contrasting a perfectly attentive, dispassionate citizen with an ordinary day of limited attention, dependence, emotion, learning, and cooperation.
-- **Core concepts:** Evolution, development, social cognition, bounded rationality, cooperation, cultural variation, institutional plasticity.
+- **Core concepts:** Evolution, development, social cognition, bounded rationality, cooperation, cultural variation, comparative living systems, institutional plasticity, and transfer controls.
 - **Likely examples:** Everyday coordination; cognitive limits; learning from others; variation across development and social settings.
 - **Connection to the book:** Part I, “The human material.”
 - **Relevant research phases:** Phase I and Phase II.
-- **Major risks of oversimplification:** Inventing a single “human nature,” confusing widespread with universal, or turning constraints into moral conclusions.
-- **Current status:** **Evidence pending.** The Phase I scoping map precedes synthesis.
+- **Major risks of oversimplification:** Inventing a single “human nature,” confusing widespread with universal, turning constraints into moral conclusions, treating societies as organisms, or presenting evolution as progress.
+- **Current status:** **Evidence pending.** Phase I provides a bounded human-nature map, but the episode also depends on later cooperation and institutional research.
 
 ## 4. Why Children Care About Fairness
 
@@ -46,7 +57,7 @@ The first season is provisionally organised as twelve episodes. The number, orde
 - **Connection to the book:** Chapter 2, “The fairness instinct” (working title subject to revision).
 - **Relevant research phases:** Phase I fairness pilot and Phase II.
 - **Major risks of oversimplification:** Claiming infants or young children possess an innate theory of justice, merging expectation with action, or ignoring task and cultural variation.
-- **Current status:** **Evidence pending.** A bounded scoping pilot is underway; no public synthesis is ready.
+- **Current status:** **Evidence pending.** The completed Phase I records provide a research spine, but the child-and-campfire bridge and public synthesis require separate verification.
 
 ## 5. The Cooperative Animal
 
@@ -129,7 +140,7 @@ The first season is provisionally organised as twelve episodes. The number, orde
 
 - **Central question:** What has the research programme established, and what would it still need to know before institutional design becomes responsible?
 - **Narrative opening or scene:** Return to the opening question, now annotated with the distinctions and uncertainties accumulated across the season.
-- **Core concepts:** Bio-informed and bio-inspired design, inferential chain, research principles, competing design hypotheses, revisability.
+- **Core concepts:** Bio-informed and bio-inspired design, comparative living systems, reproduction, capture, candidate institutional evolvability, inferential chain, competing hypotheses, and revisability.
 - **Likely examples:** Contrasting pathways from evidence to conditional implication; examples rejected because analogy or evidence was insufficient.
 - **Connection to the book:** Part V and the epilogue, “No final constitution.”
 - **Relevant research phases:** All phases, with design families still future work.
