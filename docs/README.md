@@ -3,9 +3,12 @@
 The Phase 0 documentation establishes the project's research boundaries and controls. Start with the concise [`research principles`](research-principles.md), then use the documents below for their full arguments and operational rules.
 
 - [`vision.md`](vision.md) — project purpose and long-term direction.
+- [`project-scope.md`](project-scope.md) — political object, evidence domains, exclusions, and transfer controls.
 - [`conceptual-framework.md`](conceptual-framework.md) — object of study, autonomy, polycentric coordination, analytical levels, and performance dimensions.
 - [`normative-minimum.md`](normative-minimum.md) — provisional floor for acceptable institutional arrangements.
 - [`methodology.md`](methodology.md) — research sequence, analytical levels, mechanism mapping, and comparative methods.
+- [`comparative-living-systems.md`](comparative-living-systems.md) — canonical supporting lens and cross-domain comparison requirements.
+- [`institutional-reproduction-and-capture.md`](institutional-reproduction-and-capture.md) — project distinctions for continuity, inheritance, capture, and candidate evolvability.
 - [`evidence-framework.md`](evidence-framework.md) — concise entry point to evidence standards.
 - [`evidence-protocol.md`](evidence-protocol.md) — claim taxonomy, evidence grading, source standards, and research-record template.
 - [`research-questions.md`](research-questions.md) — questions carried into Phase I and later work.
@@ -14,6 +17,7 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`roadmap.md`](roadmap.md) — research phases and deliverables.
 - [`bibliography.md`](bibliography.md) — working source map.
 - [`decisions/`](decisions/) — versioned conceptual decisions and their conditions for revision.
+- [`decisions/0006-project-reframing-after-phase-1.md`](decisions/0006-project-reframing-after-phase-1.md) — canonical scope, comparison lens, reproduction, capture, and Phase II boundary.
 
 ## Phase I methodology
 
@@ -34,8 +38,8 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 
 Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions.
 
-## Interpretive checkpoint
+## Interpretive checkpoint and decision history
 
-The draft [`Phase I interpretive checkpoint`](../reflection/phase-1/) asks how the completed evidence base should be understood before Phase II. Its [`project-reframing proposal`](../reflection/phase-1/project-reframing.md) and [`comparative-living-systems lens`](../reflection/phase-1/comparative-living-systems.md) remain explicitly non-canonical and do not replace the final synthesis, settled project scope, or roadmap. Discussion readiness is assessed in the [`checkpoint review`](../reviews/phase-1-interpretive-checkpoint-review.md).
+The completed [`Phase I interpretive checkpoint`](../reflection/phase-1/) records how the completed evidence base was read before canonical reframing. Its [`founder decisions`](../reflection/phase-1/founder-decisions.md), project-reframing proposal, and comparative-living-systems proposal remain non-canonical decision history. Canonical implementation is governed by [`decision 0006`](decisions/0006-project-reframing-after-phase-1.md) and assessed in the [`canonical reframing review`](../reviews/canonical-project-reframing-review.md).
 
 The [`Phase 0 review`](../reviews/phase-0-review.md) records readiness to begin Phase I. The pilot foundation is assessed in the [`Phase I pilot review`](../reviews/phase-1-pilot-review.md), the first controlled expansion in the [`candidate tranche 1 review`](../reviews/phase-1-candidate-tranche-1-review.md), the six-family synthesis in the [`Phase I midpoint review`](../reviews/phase-1-midpoint-review.md), the balanced final tranche in the [`final-tranche review`](../reviews/phase-1-final-tranche-review.md), Phase I completion in the [`final review`](../reviews/phase-1-final-review.md), and the non-canonical pause in the [`interpretive checkpoint review`](../reviews/phase-1-interpretive-checkpoint-review.md). See the [`review index`](../reviews/).

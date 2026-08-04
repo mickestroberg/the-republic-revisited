@@ -1,35 +1,33 @@
 # The Republic Revisited
 
-> **Understand humanity before redesigning its institutions.**
+> **Plato asked what the ideal republic should be. The Republic Revisited asks how a republic can remain capable of learning.**
 
 ## Why this project exists
 
-Every age has designed political institutions in the image of its own understanding of human beings.
+A child objects that something is unfair before learning a theory of democracy. Imagine, as a thought experiment rather than a reconstructed event, a group around a campfire facing a decision that affects them all. The problem is older than any constitution: how can people make a collective decision that those who disagree may nevertheless accept as legitimate?
 
-Plato described the just city through an analogy with the human soul. Hobbes presented the commonwealth as an artificial person: a Leviathan composed of many individuals and governed by a sovereign will. Later thinkers developed constitutional government, representation, rights, checks and balances, democratic equality, and public reason using the intellectual resources available to them.
+Political traditions formalised different answers. Plato connected political order to a model of the human soul. Hobbes described a commonwealth as an artificial person. Representative government later became one historically situated response to problems of scale, communication, knowledge, coordination, and political participation—not democracy's natural endpoint.
 
-These thinkers did not all describe their work as bio-inspired institutional design. Yet, consciously or not, they began from assumptions about human motivation, cognition, conflict, cooperation, authority, and justice. Their institutional proposals reflected the human models of their time.
+Those thinkers were not foolish; they worked within the informational and technological limits of their time. The Republic Revisited asks the classical political question again in light of contemporary knowledge:
 
-Today, we know far more about our species than any previous generation. Evolutionary biology, developmental psychology, cognitive science, neuroscience, behavioural economics, anthropology, cultural evolution, network science, complexity theory, and the study of collective intelligence have transformed our understanding of how humans think, cooperate, compete, imitate, deliberate, coordinate, polarise, and form institutions.
+> **How should institutions for legitimate collective judgement, decision, and action be reconsidered in light of contemporary knowledge about human beings and other living, cognitive, and adaptive systems?**
 
-Yet the basic architecture of modern political systems was largely established before most of this knowledge existed.
+Human political institutions remain the primary object. Comparative living systems provide a supporting lens for identifying recurring problems, mechanisms, disanalogies, and testable hypotheses. They do not supply political authority or moral values. **No analogy is evidence. Analogies generate hypotheses; evidence evaluates them. Biological effectiveness does not establish moral acceptability.**
 
-This project therefore asks:
-
-> **If political institutions were designed today, beginning with the best contemporary understanding of human beings, what would they look like?**
-
-## The central hypothesis
+## The central approach
 
 Institutions are durable systems of formal or informal rules, roles, practices, and expectations that structure recurring human interaction and collective action. Analysing them as **coordination technologies** is a functional perspective, not a complete definition or a claim of political neutrality.
 
-Good engineering begins by understanding the properties of the material involved. Political institutions operate through human beings. Institutional design should therefore begin with the best available knowledge about the biological, cognitive, emotional, social, and cultural characteristics of our species.
+Political institutions operate through human beings. Institutional design should therefore begin with the best available knowledge about human biological, cognitive, emotional, social, and cultural capacities and constraints, while keeping empirical description separate from normative choice.
 
 This does **not** mean that biology determines politics, that natural behaviour is morally desirable, or that social arrangements can be derived directly from evolution. Human nature contains capacities for care, fairness, cooperation, learning, and collective intelligence, but also for dominance, nepotism, conformity, vengeance, tribalism, and collective cruelty.
 
-The purpose of bio-inspired institutional design is therefore twofold:
+**Bio-inspired institutional design** studies recurring problems and mechanisms in biological, cognitive, social, and adaptive systems in order to generate institutional hypotheses. It does not copy nature, treat analogy as evidence, or derive political values from biological success. Its purpose is therefore twofold:
 
 1. to strengthen the human capacities that make legitimate cooperation and collective learning possible; and
 2. to constrain the recurrent dynamics that produce domination, capture, groupthink, destructive collective passions, and institutional decay.
+
+The project does not propose a final institutional model. Its canonical [`project scope`](docs/project-scope.md) defines the political object, evidence domains, exclusions, and controls on cross-domain transfer.
 
 ## The object of study
 
@@ -113,23 +111,11 @@ The research base supports two parallel public-facing manuscripts:
 
 The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
 
-## Phase I: Human nature as a foundation for institutional design
+## Phase I: Human nature as institutional material
 
-The first research phase asks which recurring human characteristics institutions must use, tolerate, or constrain.
+Phase I asked which recurring human mechanisms institutions must use, tolerate, channel, or constrain. It is complete with documented limitations.
 
-Its main domains are:
-
-- cooperation and reciprocity;
-- fairness and norm psychology;
-- social cognition and shared intentionality;
-- bounded rationality and cognitive error;
-- status, dominance, coalition building, and power;
-- group identity and collective emotion;
-- collective intelligence and collective failure;
-- cultural evolution and institutional persistence;
-- and cultural and contextual variation.
-
-The goal is not to produce a complete theory of human nature. It is to identify the findings that materially affect the design of collective decision-making institutions.
+Its ten mechanism families cover fairness and norm monitoring; conformity and dissent; play and exploration; status and dominance; identity and coalition formation; trust; bounded cognition; social cognition; emotion and risk appraisal; and cultural learning. The result is not a complete theory of human nature. It is an evidence-linked map of findings that materially constrain later institutional research.
 
 ## Guiding commitments
 
@@ -171,19 +157,19 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-1-final-tranche-review.md`](reviews/phase-1-final-tranche-review.md) — assessment of the final tranche and readiness for a separate final Phase I synthesis.
 - [`research/01-human-nature/final-synthesis/`](research/01-human-nature/final-synthesis/) — completed Phase I map, synthesis, transfer controls, conditional requirements, and handoff.
 - [`reviews/phase-1-final-review.md`](reviews/phase-1-final-review.md) — final completion decision and its limits.
-- [`reflection/phase-1/`](reflection/phase-1/) — non-canonical interpretive checkpoint for founder discussion before Phase II.
-- [`reflection/phase-1/project-reframing.md`](reflection/phase-1/project-reframing.md) — proposed political scope and comparative-living-systems boundary; not canonical project scope.
-- [`reflection/phase-1/proposed-opening.md`](reflection/phase-1/proposed-opening.md) — proposed architecture for a future README and book opening; not an adopted replacement.
-- [`reviews/phase-1-interpretive-checkpoint-review.md`](reviews/phase-1-interpretive-checkpoint-review.md) — assessment of the checkpoint's traceability and discussion readiness.
+- [`reflection/phase-1/`](reflection/phase-1/) — completed non-canonical interpretive checkpoint and founder-decision history.
+- [`reflection/phase-1/founder-decisions.md`](reflection/phase-1/founder-decisions.md) — recorded project-direction decisions implemented by the canonical reframing.
+- [`docs/decisions/0006-project-reframing-after-phase-1.md`](docs/decisions/0006-project-reframing-after-phase-1.md) — canonical decision record for scope, comparison, reproduction, capture, and Phase II boundaries.
+- [`reviews/canonical-project-reframing-review.md`](reviews/canonical-project-reframing-review.md) — assessment of the canonical implementation and its remaining dependencies.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; the interpretive checkpoint is in draft; Phase II has not begun.**
+**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; the canonical project reframing is in draft; Phase II has not begun.**
 
 Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The final review preserves source, cultural, quantitative, institutional, and calibration limitations. No Phase II research or detailed institutional design has begun.
 
-The draft [`Phase I interpretive checkpoint`](reflection/phase-1/) is a non-canonical reading layer for founder discussion. It may be revised or rejected and does not change evidence records, authorise design, or begin Phase II.
+The completed [`Phase I interpretive checkpoint`](reflection/phase-1/) records the non-canonical interpretation and founder decisions that precede this canonical reframing. It does not alter Phase I evidence records, authorise design, or begin Phase II.
 
 The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 

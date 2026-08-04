@@ -27,7 +27,7 @@ Grades apply only to the exact wording below. No Grade A is assigned.
 - **Revision note (2026-08-03):** “Play has no developmental effect” was rejected; the canonical record preserved the unresolved B/C disagreement.
 - **Revision note (2026-08-03, final verification):** Final verification separated the historical review claim from the current-state evidence question. The former retains bounded Grade B; the latter is withheld pending an updated search. The original disagreement remains recorded rather than being forced into consensus.
 
-## PLAY-03 — Exploration–exploitation tension in a formal model
+## PLAY-03: Exploration-exploitation tension in a formal model
 
 - **Exact claim:** In March's formal organisational-learning model, parameter settings that favour rapid exploitation can improve near-term performance while reducing the variation that supports longer-run adaptation.
 - **Grade:** C — theoretically informative but model-bound.

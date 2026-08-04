@@ -2,7 +2,7 @@
 
 ## Research objective
 
-The project seeks to identify how contemporary knowledge about human beings should influence the design of institutions for collective judgement, legitimate decision-making, and coordinated action. The Phase 0 definitions and boundaries are in [`conceptual-framework.md`](conceptual-framework.md).
+The project seeks to identify how contemporary knowledge about human beings and carefully controlled comparisons with other living, cognitive, and adaptive systems should influence the design of institutions for collective judgement, legitimate decision-making, and coordinated action. The political object and evidence boundary are defined in [`project-scope.md`](project-scope.md); the Phase 0 definitions remain in [`conceptual-framework.md`](conceptual-framework.md).
 
 The method is deliberately staged. Institutional proposals are developed only after the relevant human and collective mechanisms have been mapped.
 
@@ -97,6 +97,28 @@ The project is interested not only in whether an effect exists, but in the condi
 
 Do not transfer a mechanism from one context, population, scale, intensity, or analytical level to another without an explicit empirical and theoretical warrant. Similar labels can conceal different causal processes, and the same formal mechanism can interact differently with its institutional ecology.
 
+### Cross-domain comparison and transfer protocol
+
+Cross-domain comparisons are hypothesis-generating operations unless an evidence-supported transfer is established. For every comparison involving a non-human system, cognitive system, technological system, or distinct level of organisation, record:
+
+1. the exact source phenomenon;
+2. the source level of organisation;
+3. the target human institutional problem;
+4. the proposed connecting mechanism;
+5. direct and indirect evidence for the bridge;
+6. major disanalogies;
+7. differences in agency and moral status;
+8. differences in power and incentives;
+9. scale and feedback changes;
+10. affected parties and externalities;
+11. the explicit normative premise;
+12. failure, containment, and misuse risks;
+13. and the current status: analogy, hypothesis, or evidence-supported transfer.
+
+Compare mechanisms, not surface resemblance. Cells are not citizens. Biological cooperation is not political legitimacy. Biological reproduction is not a political objective. Survival does not establish justice, and system efficiency does not override autonomy, rights, non-domination, consent, or affected-party standing.
+
+An evidence-supported transfer requires evidence appropriate to the target level; a well-established source phenomenon is not enough. The [`comparative living systems`](comparative-living-systems.md) document defines the supporting lens and its provisional comparison families.
+
 ### 4. Comparative institutional anatomy
 
 Different institutional families are compared using a common set of questions:
@@ -180,6 +202,8 @@ The methodology is designed to avoid:
 - deriving moral conclusions directly from nature;
 - treating a single study as a universal law;
 - confusing analogy with evidence;
+- treating biological effectiveness, persistence, or reproduction as moral authority;
+- comparing systems by surface resemblance rather than mechanisms and disanalogies;
 - designing only for cooperative participants;
 - assuming that diversity automatically produces useful information;
 - assuming that deliberation automatically produces wisdom;

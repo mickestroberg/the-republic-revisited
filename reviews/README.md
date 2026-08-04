@@ -8,6 +8,7 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`phase-1-midpoint-review.md`](phase-1-midpoint-review.md) — comparison of six completed mechanism families and Phase I completion recommendation.
 - [`phase-1-final-tranche-review.md`](phase-1-final-tranche-review.md) — assessment of the balanced final tranche and readiness for a separate final Phase I synthesis.
 - [`phase-1-final-review.md`](phase-1-final-review.md) — independent assessment approving Phase I completion with documented limitations.
-- [`phase-1-interpretive-checkpoint-review.md`](phase-1-interpretive-checkpoint-review.md) — reassessment of the revised non-canonical project framing, opening, comparative lens, and founder-discussion readiness.
+- [`phase-1-interpretive-checkpoint-review.md`](phase-1-interpretive-checkpoint-review.md) — approval of the completed non-canonical checkpoint and recorded founder decisions.
+- [`canonical-project-reframing-review.md`](canonical-project-reframing-review.md) — assessment of the canonical scope, comparison lens, reproduction, capture, and public-output reframing.
 
-Phase I is complete with the limits stated in the final review. The interpretive checkpoint is in draft and Phase II has not begun. No review in this directory begins Phase II or authorises detailed institutional design.
+Phase I is complete with the limits stated in the final review. The interpretive checkpoint is complete, the canonical reframing is in draft, and Phase II has not begun. No review in this directory begins Phase II or authorises detailed institutional design.

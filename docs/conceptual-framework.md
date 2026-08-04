@@ -184,11 +184,23 @@ Authority relations, incentives, interpretive frames, and enforcement or correct
 
 Unresolved boundaries include when a transient convention becomes durable enough to count, whether technological platforms are institutions or infrastructures carrying institutions, and how to individuate overlapping rule systems.
 
+## Reproduction, capture, adaptation, and corrigibility
+
+Institutions persist through more than rules. They can reproduce functions, organisational bodies, normative purposes, personnel, and distributions of power through different processes. These project-specific distinctions are defined in [`institutional-reproduction-and-capture.md`](institutional-reproduction-and-capture.md).
+
+Reproduction is not identical to persistence. Persistence is not proof of function. Function is not proof of legitimacy, and legitimacy is not proof of justice. The framework therefore asks what continues, through which inheritance process, under whose control, and for whose benefit.
+
+**Capture** is a family of processes through which an institutional subsystem redirects resources, information, authority, agenda control, or reproduction toward its own continuation or expansion rather than the larger function that justified it. The definition identifies a recurring problem, not one causal mechanism. Capture by leaders, professions, funders, routines, narratives, status systems, or safeguards must be investigated separately.
+
+Adaptation describes change fitted to specified conditions; it does not imply improvement. **Corrigibility** concerns the capacity to expose error, contest authority, revise decisions, and terminate failed arrangements. **Institutional evolvability**—the capacity to generate, test, compare, revise, combine, and retire institutional variants while protecting rights, consent, critical functions, and systemic safety—remains a candidate future design property rather than a settled principle.
+
+Olson's stationary-bandit model provides a bounded conceptual warning against functionalism: an order may reduce predation, stabilise expectations, and produce public goods while remaining extractive. Functional order must therefore be distinguished from legitimacy and justice. The model is neither a universal state theory nor a claim that all government is predation.
+
 ## Bio-inspired institutional design
 
-**Working definition:** The disciplined use of biological and behavioural knowledge to identify human capacities, constraints, recurrent dynamics, functional requirements, and cautiously specified analogies that may inform testable institutional design hypotheses.
+**Working definition:** Bio-inspired institutional design studies recurring problems and mechanisms in biological, cognitive, social, and adaptive systems in order to generate institutional hypotheses. It does not copy nature, treat analogy as evidence, or derive political values from biological success.
 
-The approach is **bio-informed** in its evidential commitments and only selectively **bio-inspired** in its generation of candidate mechanisms. It includes cultural evolution, development, learning, cognition, emotion, social interaction, and human-made environments; it is not restricted to genes, evolved universals, or organismic metaphors.
+The approach is **bio-informed** in its evidential commitments and only selectively **bio-inspired** in its generation of candidate mechanisms. Comparative living systems is a supporting lens, not a claim that society is an organism. The approach includes cultural evolution, development, learning, cognition, emotion, social interaction, and human-made environments; it is not restricted to genes, evolved universals, or organismic metaphors.
 
 ### Legitimate roles of biological and behavioural knowledge
 
@@ -215,6 +227,8 @@ Such knowledge cannot by itself:
 Nor can biology establish the moral priority of individual autonomy, subsidiarity, decentralisation, or polycentricity. Biological modularity, distributed control, and containment may be used as empirical comparisons, heuristic analogies, or proposed design inspirations only when their status is stated. They are not evidence that a political principle is morally required.
 
 Biological analogies such as immune response, homeostasis, selection, redundancy, or programmed termination are heuristic inputs. Before acquiring evidential weight, an analogy must identify correspondences, disanalogies, a causal or functional mechanism, scope conditions, risks, and a test that could fail.
+
+No analogy is evidence. Analogies generate hypotheses; evidence evaluates them. Biological effectiveness does not establish moral acceptability. The canonical comparison and transfer controls appear in [`methodology.md`](methodology.md#cross-domain-comparison-and-transfer-protocol).
 
 ## Channel human nature rather than suppress it
 
