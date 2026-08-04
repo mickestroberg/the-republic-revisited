@@ -35,6 +35,8 @@ The interpretations may later be retained, qualified, rewritten, or rejected. Re
 
 ## Contents
 
+- [`project-reframing.md`](project-reframing.md) — proposed political scope and comparative evidence boundary.
+- [`comparative-living-systems.md`](comparative-living-systems.md) — analogy-controlled questions across four living-systems families.
 - [`emerging-human-model.md`](emerging-human-model.md) — the plural, bounded model that appears across Phase I.
 - [`surprises-and-revisions.md`](surprises-and-revisions.md) — intuitions strengthened, narrowed, split, made conditional, deferred, or rejected.
 - [`normative-tensions.md`](normative-tensions.md) — conflicts that evidence informs but does not settle.
