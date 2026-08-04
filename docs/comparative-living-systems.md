@@ -6,9 +6,7 @@ Comparative living systems is a canonical supporting lens, not a completed resea
 
 The political and normative object remains human institutions. Human evidence remains necessary for human institutional claims.
 
-> **No analogy is evidence. Analogies generate hypotheses; evidence evaluates them.**
-
-> **Biological effectiveness does not establish moral acceptability.**
+> **No analogy is evidence. Analogies generate hypotheses; evidence evaluates them. Biological effectiveness does not establish moral acceptability.**
 
 ## Provisional comparison families
 

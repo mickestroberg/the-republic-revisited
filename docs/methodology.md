@@ -97,7 +97,7 @@ The project is interested not only in whether an effect exists, but in the condi
 
 Do not transfer a mechanism from one context, population, scale, intensity, or analytical level to another without an explicit empirical and theoretical warrant. Similar labels can conceal different causal processes, and the same formal mechanism can interact differently with its institutional ecology.
 
-### 4. Cross-domain comparison and transfer protocol
+### Cross-domain comparison and transfer protocol
 
 Cross-domain comparisons are hypothesis-generating operations unless an evidence-supported transfer is established. For every comparison involving a non-human system, cognitive system, technological system, or distinct level of organisation, record:
 
@@ -119,7 +119,7 @@ Compare mechanisms, not surface resemblance. Cells are not citizens. Biological 
 
 An evidence-supported transfer requires evidence appropriate to the target level; a well-established source phenomenon is not enough. The [`comparative living systems`](comparative-living-systems.md) document defines the supporting lens and its provisional comparison families.
 
-### 5. Comparative institutional anatomy
+### 4. Comparative institutional anatomy
 
 Different institutional families are compared using a common set of questions:
 
@@ -138,7 +138,7 @@ Different institutional families are compared using a common set of questions:
 
 Initial comparison cases include science, courts and juries, commons governance, deliberative mini-publics, open-source communities, Wikipedia, high-reliability organisations, and polycentric governance systems.
 
-### 6. Failure-mode analysis
+### 5. Failure-mode analysis
 
 The project will develop an atlas of collective and institutional pathologies, including:
 
@@ -157,7 +157,7 @@ The project will develop an atlas of collective and institutional pathologies, i
 
 Each pathology should be analysed mechanistically rather than used only as a historical example.
 
-### 7. Translation into design
+### 6. Translation into design
 
 Research findings are translated through a standard sequence:
 
@@ -173,7 +173,7 @@ Research findings are translated through a standard sequence:
 | Trade-off | What might the mechanism weaken or endanger? |
 | Test | How could the proposal be evaluated? |
 
-### 8. Iterative prototyping
+### 7. Iterative prototyping
 
 Design proposals move through:
 

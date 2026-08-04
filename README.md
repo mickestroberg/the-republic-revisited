@@ -157,10 +157,10 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-1-final-tranche-review.md`](reviews/phase-1-final-tranche-review.md) — assessment of the final tranche and readiness for a separate final Phase I synthesis.
 - [`research/01-human-nature/final-synthesis/`](research/01-human-nature/final-synthesis/) — completed Phase I map, synthesis, transfer controls, conditional requirements, and handoff.
 - [`reviews/phase-1-final-review.md`](reviews/phase-1-final-review.md) — final completion decision and its limits.
-- [`reflection/phase-1/`](reflection/phase-1/) — non-canonical interpretive checkpoint for founder discussion before Phase II.
-- [`reflection/phase-1/project-reframing.md`](reflection/phase-1/project-reframing.md) — proposed political scope and comparative-living-systems boundary; not canonical project scope.
-- [`reflection/phase-1/proposed-opening.md`](reflection/phase-1/proposed-opening.md) — proposed architecture for a future README and book opening; not an adopted replacement.
-- [`reviews/phase-1-interpretive-checkpoint-review.md`](reviews/phase-1-interpretive-checkpoint-review.md) — assessment of the checkpoint's traceability and discussion readiness.
+- [`reflection/phase-1/`](reflection/phase-1/) — completed non-canonical interpretive checkpoint and founder-decision history.
+- [`reflection/phase-1/founder-decisions.md`](reflection/phase-1/founder-decisions.md) — recorded project-direction decisions implemented by the canonical reframing.
+- [`docs/decisions/0006-project-reframing-after-phase-1.md`](docs/decisions/0006-project-reframing-after-phase-1.md) — canonical decision record for scope, comparison, reproduction, capture, and Phase II boundaries.
+- [`reviews/canonical-project-reframing-review.md`](reviews/canonical-project-reframing-review.md) — assessment of the canonical implementation and its remaining dependencies.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
