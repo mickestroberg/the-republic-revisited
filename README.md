@@ -168,6 +168,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-1-candidate-tranche-1-review.md`](reviews/phase-1-candidate-tranche-1-review.md) — assessment and next-step recommendation for candidate tranche 1.
 - [`research/01-human-nature/midpoint/`](research/01-human-nature/midpoint/) — completed comparison of six Phase I mechanism families and completion options.
 - [`research/01-human-nature/final-tranche-synthesis.md`](research/01-human-nature/final-tranche-synthesis.md) — provisional synthesis of the four final-tranche families and their interactions with earlier records.
+- [`reviews/phase-1-final-tranche-review.md`](reviews/phase-1-final-tranche-review.md) — assessment of the final tranche and readiness for a separate final Phase I synthesis.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status

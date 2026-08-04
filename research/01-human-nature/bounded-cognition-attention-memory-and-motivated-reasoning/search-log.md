@@ -1,7 +1,9 @@
 # Bounded Cognition: Search Log
 
-**Search date:** 2026-08-04  
-**Coverage dates:** Platform coverage not reported; no date filter  
+**Search date:** 2026-08-04
+
+**Coverage dates:** Platform coverage not reported; no date filter
+
 **Review type:** Exploratory discovery with PubMed and DOI verification
 
 | Version | Platform | Exact query | Filters | Result and use |

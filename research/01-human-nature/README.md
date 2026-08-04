@@ -87,4 +87,4 @@ The final tranche is in progress on four explanatory families selected at midpoi
 - [`emotion, moral emotion, and risk appraisal`](emotion-moral-emotion-and-risk-appraisal/) — [search log](emotion-moral-emotion-and-risk-appraisal/search-log.md);
 - [`learning, imitation, and cultural transmission`](learning-imitation-and-cultural-transmission/) — [search log](learning-imitation-and-cultural-transmission/search-log.md).
 
-The provisional [`final-tranche synthesis`](final-tranche-synthesis.md) compares these families with the earlier six using explicit interaction-status labels. A separate final Phase I synthesis and review is still required before any completion decision.
+The provisional [`final-tranche synthesis`](final-tranche-synthesis.md) compares these families with the earlier six using explicit interaction-status labels. The [`final-tranche review`](../../reviews/phase-1-final-tranche-review.md) recommends merging the controlled tranche and proceeding to a separate final Phase I synthesis. That later synthesis and review are still required before any completion decision.
