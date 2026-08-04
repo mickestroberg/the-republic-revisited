@@ -4,7 +4,7 @@ Status: Non-canonical interpretive checkpoint
 
 ## Purpose and preparation
 
-This guide supports a structured founder discussion after Phase I. It does not presume agreement with the checkpoint and does not authorise Phase II.
+This guide supported the completed founder discussion after Phase I. Settled project-direction decisions are recorded in [`founder-decisions.md`](founder-decisions.md). The guide now preserves implementation questions and does not authorise Phase II.
 
 Before discussion, read:
 
@@ -40,33 +40,37 @@ For each answer, mark whether it is an **evidence-backed bounded finding**, **Ph
 - Which tension is most likely to be resolved prematurely?
 - Which affected parties are absent from the current framing?
 
-## Design language
+## Founder decisions recorded
 
-- Is “bio-inspired institutional design” still the correct umbrella term?
-- Which terms clarify the project?
-- Which terms create misleading biological, cognitive, ecological, or engineering metaphors?
-- Does the proposed credo adequately prevent imitation and naturalistic inference?
-- When should established disciplinary language replace a project-specific term?
+The completed decisions are recorded with rationale, implications, limits, required canonical action, and revision conditions in [`founder-decisions.md`](founder-decisions.md). They settle:
 
-## Project framing and opening
+- the title and political-institutional focus;
+- bio-inspired institutional design as the qualified umbrella;
+- comparative living systems as a supporting lens;
+- institutional evolvability as a candidate property;
+- the child-and-campfire opening architecture;
+- fair but provisional treatment of representative government;
+- Olson's bounded early-warning role;
+- the five reproduction distinctions;
+- capture as a cross-cutting problem family;
+- the small comparative evidence track for future Phase II scoping; and
+- the need for dedicated research before final publication.
 
-- Is the child-and-campfire opening intellectually honest and narratively strong?
-- Does it distinguish a recurring legitimacy problem and possible evolved sensitivities from later democratic institutions?
-- Does representative government receive fair historical treatment as a situated response rather than a natural endpoint or a dismissed failure?
-- Is the stationary bandit an illuminating early example of function without legitimacy, or a distracting frame that overemphasises predation?
-- Should comparative living systems be visible in the root README, introduced later, or remain a specialist research lens?
-- Does attention to reproduction improve the project's account of capture and institutional continuity?
-- Are functional, organisational, normative, personnel, and power reproduction useful distinctions?
-- Is “institutional evolvability” a useful future property or a misleading engineering and evolutionary metaphor?
-- Does the project remain sufficiently bounded by the title *The Republic Revisited*?
-- Which claims require historical, anthropological, developmental, political-economic, or biological research before publication?
-- Does the science-revision parallel avoid false equivalence and triumphalism?
-- Which parts of the proposed opening belong in the README, the book, both, or neither?
+These decisions replace the corresponding unanswered framing questions in the earlier guide.
+
+## Open implementation questions
+
+- What exact length and wording should the root README opening use?
+- Which claims in the book or podcast opening require research first, and in what order?
+- How should the future Phase II comparative evidence track be indexed, budgeted, and stopped?
+- What evidence would make institutional evolvability useful enough to retain or weak enough to reject?
+- When should reproduction or capture categories be narrowed after empirical review?
+- How should the 12-episode structure respond to the adopted opening without forcing all material into Episode 1?
 
 ## Book and podcast
 
-- What is now the strongest opening question?
-- Which earlier chapter or episode ideas should be abandoned?
+- How should the adopted child-and-campfire architecture be compressed differently for README, book, and podcast?
+- Which earlier chapter or episode ideas conflict with the adopted framing and should be abandoned?
 - Which findings are important but narratively difficult?
 - Which historical cases require dedicated research?
 - Should “human nature” remain prominent public language, or should “human capacities under conditions” carry more of the argument?
@@ -106,7 +110,7 @@ For each answer, mark whether it is an **evidence-backed bounded finding**, **Ph
 
 ### Project-framing conclusions
 
-<!-- Record conclusions on scope, living systems, reproduction, capture, title, and opening without treating this template as canonical adoption. -->
+See [`founder-decisions.md`](founder-decisions.md). Canonical implementation belongs to the separate documentation pull request.
 
 ## Closing check
 

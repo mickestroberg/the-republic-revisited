@@ -4,7 +4,7 @@ Status: Non-canonical interpretive checkpoint
 
 ## Purpose
 
-Phase I is complete with documented limitations. The project now pauses because completing an evidence workflow and understanding its intellectual result are different acts. This checkpoint asks what the completed research changes in the project's picture of human beings, its language, and its public narrative before any Phase II scope is authorised.
+Phase I is complete with documented limitations. Founder discussion of this checkpoint is complete and its decisions are recorded. The checkpoint remains non-canonical until merged; accepted canonical changes will be implemented in a separate reviewed pull request. Phase II has not begun.
 
 > These documents interpret the completed Phase I evidence base. They do not replace canonical research records, add evidence grades, or authorise institutional design.
 
@@ -35,6 +35,7 @@ The interpretations may later be retained, qualified, rewritten, or rejected. Re
 
 ## Contents
 
+- [`founder-decisions.md`](founder-decisions.md) — completed founder decisions, canonical actions, limits, and revision conditions.
 - [`project-reframing.md`](project-reframing.md) — proposed political scope and comparative evidence boundary.
 - [`comparative-living-systems.md`](comparative-living-systems.md) — analogy-controlled questions across four living-systems families.
 - [`reproduction-inheritance-and-institutional-evolution.md`](reproduction-inheritance-and-institutional-evolution.md) — working distinctions for continuity, reproduction, power, and evolvability.
@@ -50,4 +51,4 @@ The interpretations may later be retained, qualified, rewritten, or rejected. Re
 
 ## Boundary
 
-This checkpoint is reflection, not a research phase, manifesto, Phase II plan, or institutional proposal. It contains no literature search, source extraction, evidence grading, book chapter, podcast episode, or detailed design.
+This checkpoint is a completed discussion record, not a research phase, manifesto, Phase II plan, or institutional proposal. It contains no literature search, source extraction, evidence grading, book chapter, podcast episode, or detailed design. Its merger preserves decision history; canonical adoption occurs separately.
