@@ -169,13 +169,15 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`research/01-human-nature/midpoint/`](research/01-human-nature/midpoint/) — completed comparison of six Phase I mechanism families and completion options.
 - [`research/01-human-nature/final-tranche-synthesis.md`](research/01-human-nature/final-tranche-synthesis.md) — provisional synthesis of the four final-tranche families and their interactions with earlier records.
 - [`reviews/phase-1-final-tranche-review.md`](reviews/phase-1-final-tranche-review.md) — assessment of the final tranche and readiness for a separate final Phase I synthesis.
+- [`research/01-human-nature/final-synthesis/`](research/01-human-nature/final-synthesis/) — completed Phase I map, synthesis, transfer controls, conditional requirements, and handoff.
+- [`reviews/phase-1-final-review.md`](reviews/phase-1-final-review.md) — final completion decision and its limits.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**Phase 0, the Phase I pilot, Candidate Tranche 1, and the Phase I mid-point synthesis are completed. The balanced final tranche is in progress, and Phase I is not complete.**
+**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; Phase II has not begun.**
 
-The balanced final tranche covers bounded cognition, social cognition, affect and risk appraisal, and cultural learning. Its records and provisional synthesis do not complete Phase I, begin Phase II, or authorise institutional design; a separate final Phase I synthesis and review remain required.
+Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The final review preserves source, cultural, quantitative, institutional, and calibration limitations. No Phase II research or detailed institutional design has begun.
 
 The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 

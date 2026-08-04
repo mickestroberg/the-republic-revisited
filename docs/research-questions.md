@@ -95,3 +95,9 @@
 - What evidence would justify abandoning a proposed institution?
 
 For every proposed behavioural or institutional mechanism, research should ask about function, level of operation, scale, intensity, scope conditions, beneficial expression, pathological expression, interaction with other mechanisms, trade-offs, and correction mechanisms. Evidence from one context or level should not be transferred to another without justification.
+
+## Phase I closure and handoff
+
+Phase I maps these human-nature questions through 27 bounded entries across ten mechanism families. The [`final synthesis`](../research/01-human-nature/final-synthesis/) treats unresolved questions as revision triggers or allocates them to later phases rather than claiming universal answers.
+
+The empirical enabling conditions of autonomy, cultural and developmental equivalence, institutional memory, and ecological propagation remain open. Reciprocity, sanctions, broad reputation, aggression, free-riding, and repair pass to the [`Phase II handoff`](../research/01-human-nature/final-synthesis/phase-2-handoff.md). Phase II has not begun.

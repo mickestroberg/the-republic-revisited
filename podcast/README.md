@@ -48,4 +48,4 @@ Each episode manuscript must include source research records and source notes. P
 - material limitations or challenges;
 - and the revision history.
 
-The provisional season architecture is in [`series-outline.md`](series-outline.md). Drafts must use the [`episode template`](episode-template.md) and follow the [`editorial principles`](editorial-principles.md). Episode status is indexed in [`episodes/README.md`](episodes/README.md).
+The provisional season architecture is in [`series-outline.md`](series-outline.md). The non-canonical [`Phase I book and podcast foundation`](../research/01-human-nature/final-synthesis/book-and-podcast-foundation.md) identifies stable research spines, later dependencies, and terms needing plain-language translation. Drafts must use the [`episode template`](episode-template.md) and follow the [`editorial principles`](editorial-principles.md). Episode status is indexed in [`episodes/README.md`](episodes/README.md).

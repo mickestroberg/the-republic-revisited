@@ -160,3 +160,9 @@ These mappings identify outline destinations only. The linked records remain can
 - **Oversimplification risks:** Treating cultural evolution as genetic evolution by analogy, collapsing imitation and emulation, or turning one Fijian field study into a universal transmission map.
 
 The [`final-tranche synthesis`](../research/01-human-nature/final-tranche-synthesis.md) classifies proposed interactions. None of its plausible or partial links should be upgraded to a chapter claim without the canonical evidence it identifies as missing.
+
+## Final Phase I foundation
+
+The draft [`final Phase I public-output foundation`](../research/01-human-nature/final-synthesis/book-and-podcast-foundation.md#book) now groups material around project questions: noticing and judging, understanding and depending on others, coordinating without suppressing information, adapting and inheriting practices, and correcting error. These clusters may guide outline-level development, but chapters remain unwritten and later-phase claims remain pending.
+
+The Part I working titles should be revised before chapter drafting. “The fairness instinct,” “the status animal,” and “the tribal animal” obscure the distinctions established by the 27-entry map. Project questions should organise the book instead of academic disciplines or essentialised traits.
