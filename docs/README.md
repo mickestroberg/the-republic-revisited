@@ -17,6 +17,7 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`roadmap.md`](roadmap.md) — research phases and deliverables.
 - [`bibliography.md`](bibliography.md) — working source map.
 - [`decisions/`](decisions/) — versioned conceptual decisions and their conditions for revision.
+- [`decisions/0006-project-reframing-after-phase-1.md`](decisions/0006-project-reframing-after-phase-1.md) — canonical scope, comparison lens, reproduction, capture, and Phase II boundary.
 
 ## Phase I methodology
 

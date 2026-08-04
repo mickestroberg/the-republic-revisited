@@ -2,7 +2,7 @@
 
 ## Foundational question
 
-> What institutions would we design if we began with the best contemporary understanding of human beings rather than with inherited political forms?
+> How should institutions for legitimate collective judgement, decision, and action be reconsidered in light of contemporary knowledge about human beings and other living, cognitive, and adaptive systems?
 
 ## Human nature
 
@@ -72,6 +72,10 @@
 - How can expertise be used without allowing experts to become an unaccountable ruling class?
 - How can institutions make power temporary, inspectable, divisible, and revocable?
 - What mechanisms allow an institution to terminate obsolete functions or itself?
+- How do institutions reproduce functions, organisations, norms, personnel, and power differently?
+- When does institutional continuity become capture rather than justified persistence?
+- How should institutions distinguish their survival from their purpose?
+- How can institutions retire themselves when their function is no longer needed?
 
 ## Corrigibility
 
@@ -81,6 +85,19 @@
 - How should institutions preserve institutional memory without becoming rigid?
 - How can revision be made possible without making the system unstable?
 - Can corrigibility serve as an overarching principle of institutional intelligence?
+- What would make an institution corrigible but also evolvable without treating evolution as progress?
+- How can variation occur without exposing affected people to uncontrolled risk?
+- How can institutional systems preserve useful diversity while containing destructive failure?
+
+## Comparative living systems and transfer
+
+- Which recurring coordination problems appear across living and adaptive systems?
+- Which cross-domain mechanisms can generate legitimate, testable institutional hypotheses?
+- What evidence and disanalogies are required before an analogy becomes a supported transfer?
+- How do agency, moral status, power, scale, incentives, and feedback alter a proposed transfer?
+- When does functional order remain exploitative or illegitimate?
+- Which comparisons clarify reproduction, inheritance, correction, resilience, or failure propagation without displacing the political object?
+- When should comparative material remain a separate future research need rather than enter Phase II?
 
 ## Design and evaluation
 

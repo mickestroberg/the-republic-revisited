@@ -14,7 +14,11 @@ Bio-inspired institutional design begins with a simple proposition:
 
 > Institutions built for human beings should reflect the best available knowledge about how human beings actually function.
 
-The term **bio-inspired** is used carefully. It does not mean that political systems should copy organisms literally, that natural processes are morally authoritative, or that societies are reducible to biology.
+The term **bio-inspired** is used carefully:
+
+> **Bio-inspired institutional design studies recurring problems and mechanisms in biological, cognitive, social, and adaptive systems in order to generate institutional hypotheses. It does not copy nature, treat analogy as evidence, or derive political values from biological success.**
+
+It does not mean that political systems should copy organisms literally, that natural processes are morally authoritative, or that societies are reducible to biology. Comparative living systems is a supporting lens, not a replacement subject.
 
 It means that biological and behavioural knowledge can reveal:
 
@@ -25,6 +29,8 @@ It means that biological and behavioural knowledge can reveal:
 - and useful design analogies.
 
 Biological systems provide concepts such as variation, selection, feedback, redundancy, modularity, distributed control, memory, plasticity, homeostasis, immune response, and programmed termination. These concepts may inspire institutional mechanisms, but every translation from biology to politics must be justified rather than assumed.
+
+The project learns not only from currently observed biological forms, but from recurring problems of variation, inheritance, coordination, correction, and failure. It does not assume that any observed system is final, optimal, or normatively desirable.
 
 Each use must state whether a biological concept is an **empirical comparison**, a **heuristic analogy**, or a **proposed design inspiration**. None of these statuses independently supplies normative authority. In particular, individual autonomy, subsidiarity, decentralisation, and polycentricity are not biologically mandated.
 
@@ -135,6 +141,16 @@ Protected experimentation requires boundary conditions. A proposal should specif
 - and how local failure is prevented from propagating into systemic failure.
 
 A sandbox contains risk; it does not make harmful conduct acceptable or shift experimental costs onto people without justification.
+
+## Reproduction, capture, and candidate evolvability
+
+Institutional learning depends partly on what an order reproduces and what it can change. The project distinguishes reproduction of a justified function from reproduction of an organisation, its norms, personnel, or power. These processes may align, but organisational survival and power continuity are not evidence that a public function remains necessary or well performed.
+
+Capture is a family of processes in which a subsystem redirects resources, information, authority, agenda control, or reproduction toward its own continuation or expansion rather than the larger function that justified it. Capture can emerge through people, routines, funders, narratives, status systems, or safeguards; these routes require separate evidence and should not be treated as one mechanism.
+
+**Institutional evolvability** remains a candidate future design property: the capacity to generate, test, compare, revise, combine, and retire institutional variants while protecting rights, consent, critical functions, and systemic safety. It is not yet a settled principle. Evolution does not imply progress, optimisation, inevitability, or moral improvement, and experimentation cannot make affected people unprotected design material.
+
+The detailed distinctions and limits appear in [`institutional-reproduction-and-capture.md`](institutional-reproduction-and-capture.md).
 
 ## Guardrails are part of intelligence
 

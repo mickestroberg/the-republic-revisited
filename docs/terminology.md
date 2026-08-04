@@ -166,11 +166,11 @@ These definitions coordinate usage across the project; they do not settle discip
 
 ## Bio-inspired institutional design
 
-- **Working definition:** The disciplined use of biological and behavioural knowledge to identify human capacities, constraints, recurrent dynamics, functional requirements, and cautiously specified analogies that may inform testable institutional design hypotheses.
-- **Purpose in this project:** Names the pathway from contemporary knowledge about humans and adaptive systems to realistic, revisable institutional questions.
-- **Related concepts:** Bio-informed design, behavioural public policy, institutional analysis, complex adaptive systems, biomimicry, evolutionary theory.
-- **Exclusions:** Biological determinism, genetic reductionism, social Darwinism, moral conclusions from natural facts, or literal copying of organisms and ecosystems.
-- **Unresolved questions:** Whether “bio-inspired” overemphasises analogy, how cultural and technological causation should be weighted, and what validation standard a cross-domain transfer must meet.
+- **Working definition:** The study of recurring problems and mechanisms in biological, cognitive, social, and adaptive systems in order to generate institutional hypotheses.
+- **Purpose in this project:** Names the qualified umbrella approach connecting contemporary knowledge and controlled comparison to revisable questions about human institutions.
+- **Related concepts:** Comparative living systems, bio-informed design, institutional analysis, complex adaptive systems, biomimicry, evolutionary theory.
+- **Exclusions:** Copying nature, treating analogy as evidence, biological determinism, social Darwinism, moral conclusions from biological success, or treating society as an organism.
+- **Unresolved questions:** Which comparisons justify empirical transfer, how to balance biological and social evidence domains, and whether the term remains clear to public audiences.
 
 ## Emergence
 
@@ -182,11 +182,11 @@ These definitions coordinate usage across the project; they do not settle discip
 
 ## Capture
 
-- **Working definition:** A process or condition in which actors gain durable, disproportionate control over an institution's agenda, procedures, resources, interpretation, or outputs and redirect them away from its publicly justified purposes or accountable constituency.
-- **Purpose in this project:** Provides a family-level concept for studying how power displaces institutional purpose.
-- **Related concepts:** Regulatory capture, elite capture, agenda control, state capture, oligarchy, mission drift, corruption.
-- **Exclusions:** Every influence, expertise, policy disagreement, or change of purpose; capture requires a stated baseline, mechanism of control, and accountability failure.
-- **Unresolved questions:** Who defines the relevant purpose, how capture differs from legitimate political change, and how to measure control in diffuse or polycentric systems.
+- **Working definition:** A family of processes through which an institutional subsystem redirects resources, information, authority, agenda control, or reproduction toward its own continuation or expansion rather than the larger function that justified it.
+- **Purpose in this project:** Identifies a cross-cutting problem family linking institutional purpose, power reproduction, self-preservation, and ecology without assuming one causal mechanism.
+- **Related concepts:** Regulatory capture, elite capture, agenda control, oligarchy, mission drift, power reproduction, organisational inertia.
+- **Exclusions:** Every influence, expertise, policy disagreement, ordinary path dependence, legitimate continuity, necessary specialisation, or one mechanism shared by all cases.
+- **Unresolved questions:** Who defines the justified larger function, how redirection and self-continuation can be measured, and how capture operates across institutional ecologies.
 
 ## Institutional pathology
 
@@ -331,3 +331,131 @@ These definitions coordinate usage across the project; they do not settle discip
 - **Related concepts:** Joint attention, collective intention, we-intention, cooperation, common knowledge, group agency.
 - **Exclusions:** Agreement on every motive, a single group mind, moral legitimacy, or the claim that all coordination depends on explicit shared goals.
 - **Unresolved questions:** Developmental and cultural variation, the minimum cognitive requirements, and how shared intentions relate to formal authority and large anonymous systems.
+
+## Comparative living systems
+
+- **Working definition:** A supporting research lens that compares recurring problems and candidate mechanisms across living, cognitive, ecological, social, organisational, technological, and historical institutional systems.
+- **Purpose in this project:** Generates bounded institutional questions while requiring explicit evidence status, disanalogies, normative constraints, power effects, and affected-party analysis.
+- **Related concepts:** Comparative method, complex adaptive systems, evolutionary transitions, institutional ecology, bio-inspired institutional design.
+- **Exclusions:** A general biology project, an umbrella discipline for the project, a claim that societies are organisms, or evidence supplied by analogy alone.
+- **Unresolved questions:** Which comparison families prove productive, when a separate evidence track is justified, and what standards move a hypothesis toward supported transfer.
+
+## Institutional reproduction
+
+- **Working definition:** Project-specific umbrella for processes that reproduce an institutional function, organisation, normative purpose, personnel, or distribution of power.
+- **Purpose in this project:** Separates what continues and how it is inherited instead of treating persistence, growth, adaptation, and self-preservation as synonyms.
+- **Related concepts:** Institutional continuity, inheritance, path dependence, succession, cultural transmission, organisational reproduction.
+- **Exclusions:** Mere survival through time, automatic success, biological reproduction as a political objective, or one shared mechanism across all forms.
+- **Unresolved questions:** How to individuate successors, measure continuity across transformation, and decide which reproduced elements define institutional identity.
+
+## Functional reproduction
+
+- **Working definition:** Project-specific term for reproduction of a socially valuable function or capability, potentially through a changed organisation or procedure.
+- **Purpose in this project:** Tests whether continuity preserves what justified an institution rather than merely preserving its body or power.
+- **Related concepts:** Functional equivalence, public purpose, institutional succession, capability preservation.
+- **Exclusions:** Proof that the function remains legitimate, organisational survival, or unchanged implementation.
+- **Unresolved questions:** Who specifies the function, when a successor is equivalent, and how multiple functions and affected parties should be weighed.
+
+## Organisational reproduction
+
+- **Working definition:** Project-specific term for reproduction of an organisation as an entity, including its boundaries, offices, routines, assets, name, or legal identity.
+- **Purpose in this project:** Makes organisational continuity analytically separable from continued public function.
+- **Related concepts:** Organisational survival, succession, bureaucracy, institutional continuity, self-preservation.
+- **Exclusions:** Automatic functional value, normative continuity, or evidence of capture without a redirection mechanism.
+- **Unresolved questions:** How much structural change preserves organisational identity and when continuity becomes an obstacle to justified replacement.
+
+## Normative reproduction
+
+- **Working definition:** Project-specific term for transmission of institutional purposes, values, and legitimacy claims.
+- **Purpose in this project:** Tracks how an institution preserves or revises the reasons it gives for authority and action.
+- **Related concepts:** Political socialisation, constitutional culture, public reason, legitimation, institutional memory.
+- **Exclusions:** Proof that inherited purposes remain justified, uniform belief, or personnel reproduction alone.
+- **Unresolved questions:** How normative inheritance can remain contestable and how to distinguish continuity from inherited domination.
+
+## Personnel reproduction
+
+- **Working definition:** Project-specific term for recruitment, selection, training, and socialisation of institutional members.
+- **Purpose in this project:** Examines continuity of competence, culture, access, and closure through membership replacement.
+- **Related concepts:** Recruitment, professionalisation, succession, elite circulation, socialisation.
+- **Exclusions:** Biological heredity, organisational continuity as a whole, or proof of elite capture.
+- **Unresolved questions:** Which recruitment pathways preserve expertise without reproducing exclusion, conformity, or concentrated status.
+
+## Power reproduction
+
+- **Working definition:** Project-specific term for preservation or transfer of authority, status, agenda control, and command over resources or information.
+- **Purpose in this project:** Makes continuity in control visible even when organisations, personnel, or formal rules change.
+- **Related concepts:** Elite reproduction, succession, agenda control, status entrenchment, capture, domination.
+- **Exclusions:** Every orderly succession, all expertise, or proof that preserved authority is illegitimate.
+- **Unresolved questions:** How power reproduction can be measured across formal and informal channels and when continuity is justified by public function.
+
+## Institutional evolution
+
+- **Working definition:** Change in institutional variants, inheritance, retention, combination, expansion, or retirement over time under specified selection environments and power relations.
+- **Purpose in this project:** Frames historical institutional change without assuming foresight, progress, optimisation, or moral improvement.
+- **Related concepts:** Institutional change, variation, selection, path dependence, adaptation, cultural evolution.
+- **Exclusions:** Biological evolution with renamed units, inevitable progress, survival of the morally best, or legitimacy through persistence.
+- **Unresolved questions:** What counts as a variant or inheritance mechanism and how agency, design, coercion, and ecological selection interact.
+
+## Institutional evolvability
+
+- **Working definition:** Candidate future design property: the capacity of an institutional order to generate, test, compare, revise, combine, and retire institutional variants while protecting rights, consent, critical functions, and systemic safety.
+- **Purpose in this project:** Names a possible property for later evaluation of institutional learning and bounded change.
+- **Related concepts:** Corrigibility, protected experimentation, institutional evolution, adaptability, modularity, reversibility.
+- **Exclusions:** A settled design principle, progress, unrestricted experimentation, optimisation, inevitability, social Darwinism, or moral authority through survival.
+- **Unresolved questions:** Which variants and selection environments are legitimate, how affected parties exercise control, and what evidence would justify adopting the property.
+
+## Stationary bandit
+
+- **Working definition:** Olson's model in which a ruler with a continuing territorial interest may limit predation and provide some public goods because increased production enlarges future extraction.
+- **Purpose in this project:** Provides a bounded illustration separating disorder, stable exploitation, functional coordination, legitimacy, and justice.
+- **Related concepts:** Roving bandit, state formation, extraction, public goods, encompassing interest, functional order.
+- **Exclusions:** A universal origin theory of the state, the claim that all governments are predators, or proof that stability is legitimate.
+- **Unresolved questions:** Where the model fits historical evidence, how it interacts with competing state-formation accounts, and when functional gains support or obscure domination.
+
+## Functional order
+
+- **Working definition:** An arrangement that performs specified coordination, security, production, or continuity functions with some stability.
+- **Purpose in this project:** Separates performance claims from legitimacy and justice claims.
+- **Related concepts:** Coordinative capacity, order, public goods, institutional performance, stable exploitation.
+- **Exclusions:** Normative legitimacy, justice, consent, or success across all four performance dimensions.
+- **Unresolved questions:** Which function and benchmark are relevant, who bears its costs, and when functional improvement changes legitimacy assessments.
+
+## Stable exploitation
+
+- **Working definition:** A durable arrangement that reduces some forms of disorder while maintaining systematic extraction, domination, or unequal burdens.
+- **Purpose in this project:** Prevents stability and productive coordination from being mistaken for legitimacy or justice.
+- **Related concepts:** Stationary bandit, domination, extraction, functional order, capture.
+- **Exclusions:** Every unequal outcome, every tax, a complete state theory, or proof that stability has no public value.
+- **Unresolved questions:** Which baseline and normative standard establish exploitation and how mixed public goods and domination should be assessed.
+
+## Cross-domain transfer
+
+- **Working definition:** A justified move from a phenomenon or mechanism in one domain or level to a bounded claim, hypothesis, or requirement in another.
+- **Purpose in this project:** Makes the evidential bridge between comparative material and human institutional relevance explicit and reviewable.
+- **Related concepts:** Analogy, mechanism mapping, external validity, cross-level transfer, comparative method.
+- **Exclusions:** Surface resemblance, metaphor, untested inspiration, or automatic transfer from an established source finding.
+- **Unresolved questions:** What target-level evidence is sufficient and how indirect evidence should be weighted.
+
+## Analogy
+
+- **Working definition:** A comparison proposing that two domains share one or more relevant relations or problems despite other differences.
+- **Purpose in this project:** Generates questions and hypotheses that must be evaluated independently.
+- **Related concepts:** Correspondence, metaphor, model, heuristic comparison, cross-domain transfer.
+- **Exclusions:** Evidence, causal proof, identity of mechanisms, or normative authority.
+- **Unresolved questions:** Which structural correspondences are informative and when analogical framing biases investigation.
+
+## Disanalogy
+
+- **Working definition:** A relevant difference that limits, changes, or defeats an analogy or proposed transfer.
+- **Purpose in this project:** Forces comparison records to examine agency, moral status, incentives, scale, power, feedback, and affected parties.
+- **Related concepts:** Scope condition, external validity, boundary condition, failed correspondence.
+- **Exclusions:** Any irrelevant difference or a reason to reject all comparison in advance.
+- **Unresolved questions:** Which differences are material to a proposed mechanism and who bears the burden of showing that they do not defeat transfer.
+
+## Affected-party standing
+
+- **Working definition:** The claim that people materially affected by an institutional decision, experiment, or externality have interests that must be identified and given justified consideration, voice, protection, or remedy.
+- **Purpose in this project:** Prevents system performance and experimental benefits from eclipsing burdens imposed on non-designers or lower-power groups.
+- **Related concepts:** Consent, stakeholder standing, third-party rights, accountability, non-domination, externality.
+- **Exclusions:** An automatic veto for every remote effect, identical authority for all parties, or replacement of a substantive theory of rights.
+- **Unresolved questions:** How standing varies with severity, probability, reversibility, representation, and inability to consent.

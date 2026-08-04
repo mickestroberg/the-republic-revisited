@@ -76,7 +76,17 @@ Initial pilot deliverables:
 
 The [`Phase I pilot review`](../reviews/phase-1-pilot-review.md) established the workflow; the [`tranche review`](../reviews/phase-1-candidate-tranche-1-review.md) assessed the first expansion; the completed [`mid-point synthesis`](../research/01-human-nature/midpoint/) selected a balanced final tranche; and the [`final synthesis`](../research/01-human-nature/final-synthesis/) integrates all ten families into 27 bounded map entries. The [`final review`](../reviews/phase-1-final-review.md) approves completion with explicit limits on source coverage, measurement equivalence, institutional evidence, external calibration, and cross-level inference.
 
+## Comparative living systems — cross-cutting lens
+
+**Status:** Canonical methodological lens; not a separate completed research phase.
+
+The lens may support later phases where controlled comparison clarifies a specified human institutional problem. It compares mechanisms and disanalogies across major evolutionary transitions, symbiosis and mutual dependence, distributed biological coordination, and conflict, reproduction, and system defence.
+
+It does not make society an organism or biological evidence authoritative for political values. Every use must follow the [`cross-domain transfer protocol`](methodology.md#cross-domain-comparison-and-transfer-protocol).
+
 ## Phase II — Cooperation
+
+**Current status:** Not begun.
 
 Purpose:
 
@@ -97,6 +107,8 @@ Domains:
 Primary deliverable:
 
 - a functional map of cooperation mechanisms and their institutional implications.
+
+Comparative living systems may contribute through a small, separately indexed evidence track where it clarifies bounded questions such as partner choice, mutualism, division of labour, policing, conflict between levels, free-riding, reproduction control, distributed coordination, or major evolutionary transitions. Human cooperation evidence remains canonical for human institutional claims. A larger comparison programme requires a future review decision and must not displace Phase II's primary subject.
 
 ## Phase III — Collective intelligence and collective failure
 
