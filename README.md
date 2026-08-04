@@ -102,14 +102,16 @@ This is the experimental layer:
 
 The distinction between **what is known** and **what is proposed** is foundational to the project.
 
-## Public manuscripts
+## Public releases
 
-The research base supports two parallel public-facing manuscripts:
+The repository is the project's primary and living artefact. Its constitutional identity, governance, corrigibility, release model, and participation practices are defined in [`project/`](project/constitutional-identity.md). Public outputs are provisional releases generated from this shared body of work, not its final purpose.
+
+The research base currently supports two parallel public-facing manuscripts:
 
 - the [`book manuscript`](manuscript/), for sustained argument, qualification, source use, and conceptual precision;
 - the [`podcast manuscript`](podcast/), for narrative movement, historical scenes, accessible explanation, thought experiments, recurring questions, and spoken delivery.
 
-The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
+The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. The book provides periodic synthesis. The podcast may combine durable explanatory episodes with dated research-journal episodes. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
 
 ## Phase I: Human nature as institutional material
 
@@ -142,6 +144,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`docs/normative-minimum.md`](docs/normative-minimum.md) — provisional minimum conditions for candidate institutions.
 - [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
 - [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
+- [`project/constitutional-identity.md`](project/constitutional-identity.md) — the repository's constitutional identity, with linked governance, corrigibility, release, and participation documents.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
 - [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping completed pending merge, with founder decisions and a draft pilot protocol; no empirical Phase II research begun.
@@ -180,7 +183,7 @@ The project has established its purpose, scope, conceptual and methodological fr
 
 Contributions from political theory, political science, biology, psychology, anthropology, sociology, philosophy, economics, law, computer science, complexity studies, and related fields are welcome.
 
-All repository content is written in English. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for research and editorial standards.
+All repository content is written in English. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for research and editorial standards and [`project/participation.md`](project/participation.md) for the constitutional purpose of participation.
 
 ## Working title
 

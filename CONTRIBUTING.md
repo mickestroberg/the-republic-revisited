@@ -2,6 +2,8 @@
 
 The Republic Revisited is an open research and design project. Contributions are welcome from researchers, practitioners, students, and other careful readers.
 
+The constitutional account of why and how the project welcomes correction, clarification, challenge, extension, and simplification is in [`project/participation.md`](project/participation.md). Repository mechanics and the standards below operationalise that commitment.
+
 ## Language
 
 All repository content must be written in English, including:
@@ -135,6 +137,8 @@ A pull request should explain:
 - why the change matters;
 - which claims or sections remain uncertain;
 - and whether the contribution concerns evidence, interpretation, design, or editorial structure.
+
+Changes to the project's constitutional identity, governance, corrigibility, release practices, or participation rules require explicit review proportionate to their consequences. See [`project/constitutional-identity.md`](project/constitutional-identity.md).
 
 ## Conduct
 

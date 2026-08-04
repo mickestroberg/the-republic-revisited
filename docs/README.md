@@ -2,6 +2,8 @@
 
 The Phase 0 documentation establishes the project's research boundaries and controls. Start with the concise [`research principles`](research-principles.md), then use the documents below for their full arguments and operational rules.
 
+The repository's own institutional commitments are defined separately in the canonical [`project constitution`](../project/constitutional-identity.md), including corrigibility, governance, releases, and participation.
+
 - [`vision.md`](vision.md) — project purpose and long-term direction.
 - [`project-scope.md`](project-scope.md) — political object, evidence domains, exclusions, and transfer controls.
 - [`conceptual-framework.md`](conceptual-framework.md) — object of study, autonomy, polycentric coordination, analytical levels, and performance dimensions.
@@ -36,7 +38,7 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`../manuscript/`](../manuscript/) — book manuscript and exploratory outline.
 - [`../podcast/`](../podcast/) — podcast manuscript framework, series outline, editorial principles, and episode template.
 
-Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions.
+Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions. They are provisional releases from the living repository under the [`release framework`](../project/releases-and-milestones.md).
 
 ## Phase II scoping
 
