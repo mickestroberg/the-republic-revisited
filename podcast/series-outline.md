@@ -207,3 +207,45 @@ All affected episodes remain **evidence pending** or **concept only**. Status ch
 ## Phase I midpoint integration
 
 The [`mid-point integration assessment`](../research/01-human-nature/midpoint/book-and-podcast-integration.md#podcast) finds that the current 12-episode arc remains a useful provisional scaffold. Episodes 4 and 7 now have bounded research spines, while Episodes 3, 5, 6, 8, 10, and 11 still depend on final-tranche, later-phase, historical, or institutional research. No episode is ready for a full script, and no status is promoted to **research-supported**.
+
+## Phase I final-tranche integration notes
+
+The final tranche adds bounded research material but does not authorise episode drafting or promote an episode to **research-supported**.
+
+### Bounded cognition, attention, memory, and motivated reasoning
+
+- **Canonical record:** [`../research/01-human-nature/bounded-cognition-attention-memory-and-motivated-reasoning/`](../research/01-human-nature/bounded-cognition-attention-memory-and-motivated-reasoning/)
+- **Likely episodes:** 3, 6, 7, 10, and 12.
+- **Central narrative questions:** How much can a person hold in mind? How can later information reshape a report? When is confidence informative?
+- **Examples requiring separate verification:** An eyewitness correction, institutional archive failure, expert forecast, or overloaded public form.
+- **Evidence not ready for narration:** Voters or experts as generally overconfident; identity-protective cognition as the explanation for political disagreement; or a proven institutional debiasing method.
+- **Oversimplification risks:** A catalogue of irrationality, a universal “four-item” limit, or a memory demonstration narrated as ordinary political behaviour.
+
+### Social cognition, perspective-taking, and shared intentionality
+
+- **Canonical record:** [`../research/01-human-nature/social-cognition-perspective-taking-and-shared-intentionality/`](../research/01-human-nature/social-cognition-perspective-taking-and-shared-intentionality/)
+- **Likely episodes:** 3, 5–7, 9, and 10.
+- **Central narrative questions:** How do two people know that they are attending to the same problem? Can someone believe they understand another while remaining inaccurate?
+- **Examples requiring separate verification:** A joint-attention developmental task, failed common-knowledge coordination, protected disclosure, or role reversal.
+- **Evidence not ready for narration:** Shared intentionality as settled explanation; more empathy as a moral solution; or durable power as a demonstrated cause of institutional mind-reading failure.
+- **Oversimplification risks:** Inventing children’s inner states, equating empathy with kindness, or turning one power manipulation into a story about rulers.
+
+### Emotion, moral emotion, and risk appraisal
+
+- **Canonical record:** [`../research/01-human-nature/emotion-moral-emotion-and-risk-appraisal/`](../research/01-human-nature/emotion-moral-emotion-and-risk-appraisal/)
+- **Likely episodes:** 3–5, 7, 8, 10, and 12.
+- **Central narrative questions:** What does fear make visible? Why can anger mobilise accountability or escalation? What happens when felt risk and stated probability diverge?
+- **Examples requiring separate verification:** A crisis warning, moral-outrage cascade, public apology, or risk-communication failure.
+- **Evidence not ready for narration:** A collective emotional-contagion law; a universal moral-emotion pathway; or the textbook claim that incidental disgust reliably makes judgement harsher.
+- **Oversimplification risks:** Treating emotion as irrational noise, intensity as truth, or named emotions as invariant across settings.
+
+### Learning, imitation, and cultural transmission
+
+- **Canonical record:** [`../research/01-human-nature/learning-imitation-and-cultural-transmission/`](../research/01-human-nature/learning-imitation-and-cultural-transmission/)
+- **Likely episodes:** 3, 5–7, 10–12.
+- **Central narrative questions:** Why copy another person rather than discover independently? How does a practice survive, improve, or become locked in?
+- **Examples requiring separate verification:** A Fijian learning network can be described only from its field record; administrative precedent, scientific apprenticeship, and policy diffusion need new sources.
+- **Evidence not ready for narration:** A universal copying strategy; a settled human–animal cumulative-culture divide; or institutional persistence as proof of usefulness.
+- **Oversimplification risks:** Collapsing imitation, emulation, teaching, conformity, and prestige or presenting a simulation as observed human behaviour.
+
+The 12-episode structure remains provisionally appropriate. The final Phase I synthesis should reconsider whether Episode 3 is overloaded and whether learning and emotion require clearer narrative distribution. Historical openings and institutional cases remain independently evidence pending.
