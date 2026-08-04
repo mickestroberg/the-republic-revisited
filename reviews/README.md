@@ -1,0 +1,10 @@
+# Review Index
+
+Project reviews are dated assessment records, not substitutes for canonical source and claim records.
+
+- [`phase-0-review.md`](phase-0-review.md) — conceptual-framework coherence and Phase I readiness.
+- [`phase-1-pilot-review.md`](phase-1-pilot-review.md) — pilot workflow and methodological refinement assessment.
+- [`phase-1-candidate-tranche-1-review.md`](phase-1-candidate-tranche-1-review.md) — first controlled candidate expansion assessment.
+- [`phase-1-midpoint-review.md`](phase-1-midpoint-review.md) — comparison of six completed mechanism families and Phase I completion recommendation.
+
+Phase I remains incomplete. No review in this directory authorises Phase II or detailed institutional design.

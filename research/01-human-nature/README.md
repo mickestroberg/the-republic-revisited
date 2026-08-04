@@ -1,6 +1,6 @@
 # 01 — Human Nature
 
-**Status: Pilot foundation merged; candidate tranche 1 in progress**
+**Status: Pilot and Candidate Tranche 1 completed; mid-point synthesis in draft; Phase I incomplete**
 
 ## Purpose
 
@@ -41,7 +41,7 @@ Evidence about a characteristic at one level or in one context must not be trans
 
 ## Phase I pilot
 
-The current work establishes the research architecture and tests it on two contrasting mechanism families:
+The completed pilot established the research architecture and tested it on two contrasting mechanism families:
 
 1. [`fairness sensitivity and norm monitoring`](fairness-and-norm-monitoring/);
 2. [`conformity and dissent`](conformity-and-dissent/).
@@ -61,13 +61,19 @@ Architecture:
 
 The [`pilot review`](../../reviews/phase-1-pilot-review.md) recommended merging this architecture as the Phase I pilot foundation. That merge is complete; the full 20–30-characteristic inventory remains incomplete.
 
-## Candidate tranche 1
+## Candidate Tranche 1
 
-The first controlled expansion applies the same architecture to four candidates:
+The completed first controlled expansion applied the same architecture to four candidates:
 
 - [`play, exploration, and experimentation`](play-exploration-and-experimentation/) — [search log](play-exploration-and-experimentation/search-log.md);
 - [`status, prestige, and dominance`](status-prestige-and-dominance/) — [search log](status-prestige-and-dominance/search-log.md);
 - [`social identity and coalition formation`](social-identity-and-coalition-formation/) — [search log](social-identity-and-coalition-formation/search-log.md);
 - [`trust and institutional trustworthiness`](trust-and-institutional-trustworthiness/) — [search log](trust-and-institutional-trustworthiness/search-log.md).
 
-The [`cross-candidate synthesis`](candidate-tranche-1-synthesis.md) compares recurring modifiers and transfer problems without collapsing the candidates. The [`tranche review`](../../reviews/phase-1-candidate-tranche-1-review.md) is the next review gate. The tranche is in progress, is not finalised, and does not complete Phase I.
+The [`cross-candidate synthesis`](candidate-tranche-1-synthesis.md) compares recurring modifiers and transfer problems without collapsing the candidates. The [`tranche review`](../../reviews/phase-1-candidate-tranche-1-review.md) recommended merging the controlled tranche. Candidate Tranche 1 is completed but does not complete Phase I.
+
+## Mid-point synthesis
+
+The draft [`midpoint/`](midpoint/) directory compares all six completed mechanism families, maps recurring dimensions and interactions, classifies remaining candidate gaps, and evaluates completion strategies. Its [`review`](../../reviews/phase-1-midpoint-review.md) recommends a balanced final tranche, subject to ordinary pull-request review.
+
+The midpoint is an interpretive and planning layer. It does not grade broad theories of human nature, overwrite canonical claims, begin a new literature tranche, or declare Phase I complete.

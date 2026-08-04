@@ -43,7 +43,7 @@ Completed outputs:
 
 ## Phase I — Human nature as institutional material
 
-**Current status:** The scoping architecture, two bounded pilots, and pre-expansion methodological refinements are merged as the stable pilot foundation. Candidate tranche 1 is in progress on a dedicated branch; the full inventory is not complete.
+**Current status:** Phase I's pilot foundation and Candidate Tranche 1 are completed. A mid-point synthesis covering six mechanism families is in draft. Phase I is not complete.
 
 Purpose:
 
@@ -74,7 +74,7 @@ Initial pilot deliverables:
 - pilot records on conformity and dissent;
 - and mappings from canonical research records to the book and podcast manuscripts.
 
-The [`Phase I pilot review`](../reviews/phase-1-pilot-review.md) recommended merging the pilot foundation. Candidate tranche 1 applies it to play and exploration, status, social identity, and trust, with a separate [`tranche review`](../reviews/phase-1-candidate-tranche-1-review.md) before any further expansion.
+The [`Phase I pilot review`](../reviews/phase-1-pilot-review.md) recommended merging the pilot foundation, and the [`tranche review`](../reviews/phase-1-candidate-tranche-1-review.md) recommended merging the first controlled expansion. The draft [`mid-point synthesis`](../research/01-human-nature/midpoint/) assesses recurring dimensions, candidate gaps, and completion options before any final tranche.
 
 ## Phase II — Cooperation
 
