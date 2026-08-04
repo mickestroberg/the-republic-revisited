@@ -11,6 +11,7 @@ This outline currently describes the **timeless explanatory** form. Separate **r
 The accepted project opening should shape, but not overcrowd, the first movement of the season:
 
 - Episode 1 may begin with a child's fairness objection and a campfire thought experiment about accepted collective decisions before introducing Plato's question.
+- The opening should introduce the canonical question of how relatively autonomous actors create, sustain, repair, and continuously improve legitimate collective order without presenting it as already answered.
 - Episode 2 may move from Hobbes's artificial person to representation as a historically situated response and Olson's distinction between stable order and legitimate order.
 - Episode 3 may introduce scientific revision and comparative living systems as a source of hypotheses, with explicit controls against biologism.
 - Episode 4 may then examine what the Phase I fairness evidence actually supports and what the opening scene cannot prove.

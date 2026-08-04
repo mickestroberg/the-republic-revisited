@@ -6,6 +6,8 @@
 
 The podcast is a public-facing interpretation of *The Republic Revisited* research programme. It exists to make the project's historical questions, empirical discoveries, conceptual tensions, and open problems intelligible through spoken narrative. It is a revisable release from the living repository, not a final record of the project.
 
+Every explanatory or research-journal episode should identify its relationship to the canonical [`central research question`](../project/central-research-question.md) without implying that an episode or season answers it.
+
 > **The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats.**
 
 The podcast is neither an abridged audiobook nor promotional material for the book. The book supports sustained argument, extensive qualification, source comparison, and conceptual precision. The podcast supports narrative movement, historical scenes, accessible explanations, thought experiments, recurring questions, intellectual suspense, concrete examples, and a conversational spoken style.
