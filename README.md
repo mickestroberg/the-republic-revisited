@@ -8,9 +8,11 @@ A child objects that something is unfair before learning a theory of democracy. 
 
 Political traditions formalised different answers. Plato connected political order to a model of the human soul. Hobbes described a commonwealth as an artificial person. Representative government later became one historically situated response to problems of scale, communication, knowledge, coordination, and political participation—not democracy's natural endpoint.
 
-Those thinkers were not foolish; they worked within the informational and technological limits of their time. The Republic Revisited asks the classical political question again in light of contemporary knowledge:
+Those thinkers were not foolish; they worked within the informational and technological limits of their time. The Republic Revisited asks the classical political question again in light of contemporary knowledge. Its canonical working question is:
 
-> **How should institutions for legitimate collective judgement, decision, and action be reconsidered in light of contemporary knowledge about human beings and other living, cognitive, and adaptive systems?**
+> **How can relatively autonomous actors create, sustain, repair, and continuously improve legitimate collective order?**
+
+The [`central research question`](project/central-research-question.md) explains its terms, alternatives, assumptions, and relationship to every research phase. It remains corrigible.
 
 Human political institutions remain the primary object. Comparative living systems provide a supporting lens for identifying recurring problems, mechanisms, disanalogies, and testable hypotheses. They do not supply political authority or moral values. **No analogy is evidence. Analogies generate hypotheses; evidence evaluates them. Biological effectiveness does not establish moral acceptability.**
 
@@ -102,14 +104,16 @@ This is the experimental layer:
 
 The distinction between **what is known** and **what is proposed** is foundational to the project.
 
-## Public manuscripts
+## Public releases
 
-The research base supports two parallel public-facing manuscripts:
+The repository is the project's primary and living artefact. Its constitutional identity, governance, corrigibility, release model, and participation practices are defined in [`project/`](project/constitutional-identity.md). Public outputs are provisional releases generated from this shared body of work, not its final purpose.
+
+The research base currently supports two parallel public-facing manuscripts:
 
 - the [`book manuscript`](manuscript/), for sustained argument, qualification, source use, and conceptual precision;
 - the [`podcast manuscript`](podcast/), for narrative movement, historical scenes, accessible explanation, thought experiments, recurring questions, and spoken delivery.
 
-The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
+The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats. The book provides periodic synthesis. The podcast may combine durable explanatory episodes with dated research-journal episodes. Neither manuscript is a substitute for the canonical research records, evidence protocol, or decision history.
 
 ## Phase I: Human nature as institutional material
 
@@ -142,8 +146,10 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`docs/normative-minimum.md`](docs/normative-minimum.md) — provisional minimum conditions for candidate institutions.
 - [`docs/evidence-protocol.md`](docs/evidence-protocol.md) — operational claim types, evidence grades, and research-record template.
 - [`docs/decisions/`](docs/decisions/) — revisable conceptual decision records.
+- [`project/`](project/) — the central research question and the repository's constitutional identity, governance, corrigibility, release, and participation documents.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
+- [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping and the pilot protocol gate are established; no empirical Phase II research has been completed.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
@@ -161,13 +167,15 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reflection/phase-1/founder-decisions.md`](reflection/phase-1/founder-decisions.md) — recorded project-direction decisions implemented by the canonical reframing.
 - [`docs/decisions/0006-project-reframing-after-phase-1.md`](docs/decisions/0006-project-reframing-after-phase-1.md) — canonical decision record for scope, comparison, reproduction, capture, and Phase II boundaries.
 - [`reviews/canonical-project-reframing-review.md`](reviews/canonical-project-reframing-review.md) — assessment of the canonical implementation and its remaining dependencies.
+- [`reviews/phase-2-scoping-review.md`](reviews/phase-2-scoping-review.md) — assessment of the draft Phase II cooperation scope and founder-discussion readiness.
+- [`reviews/phase-2-pilot-protocol-review.md`](reviews/phase-2-pilot-protocol-review.md) — assessment of the pre-launch protocol gate and Pilot A founder-discussion readiness.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**Phase 0 and Phase I are completed. Phase I completion is approved with documented limitations; the canonical project reframing is in draft; Phase II has not begun.**
+**The foundational research programme is completed. The project constitution and central research question are established. Phase II scoping and its pilot protocol gate are established. No empirical Phase II research has begun or been completed.**
 
-Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The final review preserves source, cultural, quantitative, institutional, and calibration limitations. No Phase II research or detailed institutional design has begun.
+Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The [`Phase II cooperation checkpoint`](research/02-cooperation/) records the adopted scope, founder decisions, and established [`pilot protocol gate`](research/02-cooperation/pilot-protocol/). A separate executable empirical protocol for Pilot A must be defined and reviewed before the first literature search. No Phase II empirical research or detailed institutional design has begun.
 
 The completed [`Phase I interpretive checkpoint`](reflection/phase-1/) records the non-canonical interpretation and founder decisions that precede this canonical reframing. It does not alter Phase I evidence records, authorise design, or begin Phase II.
 
@@ -177,7 +185,7 @@ The project has established its purpose, scope, conceptual and methodological fr
 
 Contributions from political theory, political science, biology, psychology, anthropology, sociology, philosophy, economics, law, computer science, complexity studies, and related fields are welcome.
 
-All repository content is written in English. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for research and editorial standards.
+All repository content is written in English. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for research and editorial standards and [`project/participation.md`](project/participation.md) for the constitutional purpose of participation.
 
 ## Working title
 

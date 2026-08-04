@@ -2,10 +2,13 @@
 
 **Status: Exploratory**
 
+This outline describes a possible periodic synthesis of the repository. A completed edition would remain a dated release rather than the final form of the project, and later editions should change when the canonical research or reasoning changes. See the [`release framework`](../project/releases-and-milestones.md).
+
 ## Prologue — Why revisit the Republic?
 
 - A child objects that something is unfair.
 - A campfire thought experiment asks how a group can make an accepted collective decision; it is not a historical reconstruction or claim of one ancestral democracy.
+- The canonical question: how relatively autonomous actors can create, sustain, repair, and continuously improve legitimate collective order.
 - Fairness sensitivity and the recurring legitimacy problem.
 - Plato and political order built from a model of the human being.
 - Hobbes and the artificial sovereign.

@@ -34,11 +34,15 @@
 
 ## Cooperation
 
+- Cooperation between whom, through which mechanisms, toward which ends, under whose rules, at whose cost, and subject to which forms of correction?
 - What mechanisms make cooperation stable among non-kin and strangers?
 - How do reputation, reciprocity, partner choice, sanctions, and shared identity interact?
 - Under what conditions do sanctions support cooperation, and when do they create domination or resentment?
 - How do institutions scale cooperation without destroying local knowledge and responsibility?
 - How does cooperation survive opportunism, free riding, elite capture, and unequal power?
+- When does internal cooperation become collusion, domination, capture, exclusion, or coordinated external harm?
+- How should contribution, coordination, compliance, conformity, trust, and cooperation be distinguished empirically?
+- How can cooperative relations acknowledge breach, compensate harm, restore standing, renegotiate commitment, or end?
 
 ## Fairness and legitimacy
 

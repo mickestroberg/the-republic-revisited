@@ -10,5 +10,9 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`phase-1-final-review.md`](phase-1-final-review.md) — independent assessment approving Phase I completion with documented limitations.
 - [`phase-1-interpretive-checkpoint-review.md`](phase-1-interpretive-checkpoint-review.md) — approval of the completed non-canonical checkpoint and recorded founder decisions.
 - [`canonical-project-reframing-review.md`](canonical-project-reframing-review.md) — assessment of the canonical scope, comparison lens, reproduction, capture, and public-output reframing.
+- [`phase-2-scoping-review.md`](phase-2-scoping-review.md) — assessment of the Phase II cooperation scope, research architecture, and founder-discussion readiness.
+- [`phase-2-pilot-protocol-review.md`](phase-2-pilot-protocol-review.md) — assessment of the pre-launch Pilot A protocol gate; Pilot B remains unlaunched.
+- [`project-constitution-review.md`](project-constitution-review.md) — assessment of the repository's constitutional identity, corrigibility, governance, releases, and participation model.
+- [`central-research-question-review.md`](central-research-question-review.md) — assessment of the canonical working question and its capacity to guide later phases without assuming an institutional answer.
 
-Phase I is complete with the limits stated in the final review. The interpretive checkpoint is complete, the canonical reframing is in draft, and Phase II has not begun. No review in this directory begins Phase II or authorises detailed institutional design.
+The foundational research programme is complete. The project constitution, central research question, Phase II scoping, and pilot protocol gate are established. No empirical Phase II research has begun or been completed. No review in this directory begins empirical research or authorises detailed institutional design.

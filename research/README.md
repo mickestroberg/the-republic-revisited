@@ -2,6 +2,8 @@
 
 The research structure follows the project's analytical sequence from human characteristics to institutional prototypes.
 
+Every programme must state how it contributes to the canonical [`central research question`](../project/central-research-question.md), which no single phase can answer alone.
+
 ## Programmes
 
 1. [`01-human-nature`](01-human-nature/) — institutionally relevant human capacities, constraints, motivations, and variation.
@@ -36,4 +38,4 @@ Documents should use one of the following labels near the top:
 
 No document should be treated as final.
 
-The Phase I pilot foundation and [`Candidate Tranche 1`](01-human-nature/candidate-tranche-1-synthesis.md) are completed. A draft [`mid-point synthesis`](01-human-nature/midpoint/) compares six mechanism families and plans the remaining work; Phase I is not complete.
+The foundational research programme is completed. Phase I's limitations remain recorded in its [`final synthesis`](01-human-nature/final-synthesis/) and review; the project constitution and central research question are established. Phase II [`founder decisions`](02-cooperation/founder-decisions.md), scoping, and [`pilot protocol gate`](02-cooperation/pilot-protocol/) are established. No empirical Phase II research has begun or been completed.

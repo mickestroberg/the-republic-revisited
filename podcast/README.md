@@ -4,11 +4,20 @@
 
 ## Purpose
 
-The podcast is a public-facing interpretation of *The Republic Revisited* research programme. It exists to make the project's historical questions, empirical discoveries, conceptual tensions, and open problems intelligible through spoken narrative.
+The podcast is a public-facing interpretation of *The Republic Revisited* research programme. It exists to make the project's historical questions, empirical discoveries, conceptual tensions, and open problems intelligible through spoken narrative. It is a revisable release from the living repository, not a final record of the project.
+
+Every explanatory or research-journal episode should identify its relationship to the canonical [`central research question`](../project/central-research-question.md) without implying that an episode or season answers it.
 
 > **The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats.**
 
 The podcast is neither an abridged audiobook nor promotional material for the book. The book supports sustained argument, extensive qualification, source comparison, and conceptual precision. The podcast supports narrative movement, historical scenes, accessible explanations, thought experiments, recurring questions, intellectual suspense, concrete examples, and a conversational spoken style.
+
+The podcast may use two complementary forms:
+
+1. **Timeless explanatory episodes** present durable questions, distinctions, and reviewed findings. “Timeless” is an editorial aim, not immunity from correction.
+2. **Research journal episodes** document the project's development, revisions, live disagreements, and unresolved questions at an explicit date and repository state.
+
+Neither form becomes canonical merely by publication. Both follow the [`project release framework`](../project/releases-and-milestones.md).
 
 Both outputs remain accountable to the same [`conceptual framework`](../docs/conceptual-framework.md), [`terminology`](../docs/terminology.md), [`evidence protocol`](../docs/evidence-protocol.md), and [`research principles`](../docs/research-principles.md). Research records are canonical when a manuscript summary and a research record diverge.
 
@@ -53,3 +62,7 @@ The provisional season architecture is in [`series-outline.md`](series-outline.m
 The completed [`Phase I interpretive checkpoint`](../reflection/phase-1/) records the discussion behind the canonical public framing. The adopted direction is recorded in [`decision 0006`](../docs/decisions/0006-project-reframing-after-phase-1.md). It changes the outline-level opening but does not authorise episode drafting.
 
 The series may open through a child's fairness objection and an explicitly heuristic campfire scene before moving through Plato, Hobbes, representation, Olson, and comparative living systems. The sequence should be distributed across episodes rather than compressed into Episode 1. Every historical scene and biological example requires separate verification before narration; the campfire remains a thought experiment, not evidence about one original democracy.
+
+The draft [`Phase II cooperation scoping checkpoint`](../research/02-cooperation/) maps possible future contributions to the existing season without revising its structure or authorising scripts. Its [`public-output mapping`](../research/02-cooperation/public-output-mapping.md) keeps cooperation distinct from harmony, compliance, legitimacy, and public benefit. Phase II empirical research has not begun.
+
+The recorded [`Phase II founder decisions`](../research/02-cooperation/founder-decisions.md) and established [`pilot protocol gate`](../research/02-cooperation/pilot-protocol/) are pre-research controls, not an episode evidence base. Institutional reciprocity remains a project hypothesis and no pilot story may be scripted before canonical records exist.

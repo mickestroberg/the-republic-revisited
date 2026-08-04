@@ -4,11 +4,14 @@
 
 The first season is provisionally organised as twelve episodes. The number, order, titles, and boundaries remain revisable as research develops. No entry below is a commitment to production, and **evidence pending** means that the narrative must not yet be scripted as settled fact.
 
+This outline currently describes the **timeless explanatory** form. Separate **research journal** episodes may later document dated research decisions, revisions, disagreements, and milestones without changing the twelve-episode explanatory arc. Both forms remain provisional releases governed by the [`release framework`](../project/releases-and-milestones.md); neither substitutes for canonical records.
+
 ## Canonical opening architecture
 
 The accepted project opening should shape, but not overcrowd, the first movement of the season:
 
 - Episode 1 may begin with a child's fairness objection and a campfire thought experiment about accepted collective decisions before introducing Plato's question.
+- The opening should introduce the canonical question of how relatively autonomous actors create, sustain, repair, and continuously improve legitimate collective order without presenting it as already answered.
 - Episode 2 may move from Hobbes's artificial person to representation as a historically situated response and Olson's distinction between stable order and legitimate order.
 - Episode 3 may introduce scientific revision and comparative living systems as a source of hypotheses, with explicit controls against biologism.
 - Episode 4 may then examine what the Phase I fairness evidence actually supports and what the opening scene cannot prove.
