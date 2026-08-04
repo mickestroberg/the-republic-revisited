@@ -166,14 +166,16 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-1-pilot-review.md`](reviews/phase-1-pilot-review.md) — assessment of the two scoping pilots and conditions for expansion.
 - [`research/01-human-nature/candidate-tranche-1-synthesis.md`](research/01-human-nature/candidate-tranche-1-synthesis.md) — cross-candidate synthesis for the first controlled expansion.
 - [`reviews/phase-1-candidate-tranche-1-review.md`](reviews/phase-1-candidate-tranche-1-review.md) — assessment and next-step recommendation for candidate tranche 1.
-- [`research/01-human-nature/midpoint/`](research/01-human-nature/midpoint/) — draft comparison of six Phase I mechanism families and completion options.
+- [`research/01-human-nature/midpoint/`](research/01-human-nature/midpoint/) — completed comparison of six Phase I mechanism families and completion options.
+- [`research/01-human-nature/final-tranche-synthesis.md`](research/01-human-nature/final-tranche-synthesis.md) — provisional synthesis of the four final-tranche families and their interactions with earlier records.
+- [`reviews/phase-1-final-tranche-review.md`](reviews/phase-1-final-tranche-review.md) — assessment of the final tranche and readiness for a separate final Phase I synthesis.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**Phase 0 is completed. The Phase I pilot and Candidate Tranche 1 are completed. The Phase I mid-point synthesis is in draft, and Phase I is not complete.**
+**Phase 0, the Phase I pilot, Candidate Tranche 1, and the Phase I mid-point synthesis are completed. The balanced final tranche is in progress, and Phase I is not complete.**
 
-The draft midpoint compares six mechanism families and recommends a balanced final tranche covering bounded cognition, social cognition, affect and risk appraisal, and cultural learning. That recommendation remains subject to review and does not begin the tranche, Phase II, or institutional design.
+The balanced final tranche covers bounded cognition, social cognition, affect and risk appraisal, and cultural learning. Its records and provisional synthesis do not complete Phase I, begin Phase II, or authorise institutional design; a separate final Phase I synthesis and review remain required.
 
 The project has established its purpose, scope, conceptual and methodological framework, provisional normative minimum, terminology, research structure, initial roadmap, and parallel book and podcast frameworks. These commitments remain revisable. It has not endorsed a final institutional model or begun prototype design.
 

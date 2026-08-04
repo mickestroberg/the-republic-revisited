@@ -23,7 +23,8 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 - [`../research/01-human-nature/synthesis-template.md`](../research/01-human-nature/synthesis-template.md) — exact claim synthesis linked to source records.
 - [`../research/01-human-nature/evidence-grade-calibration.md`](../research/01-human-nature/evidence-grade-calibration.md) — limited dual-pass calibration and Grade A restriction.
 - [`../research/01-human-nature/candidate-tranche-1-synthesis.md`](../research/01-human-nature/candidate-tranche-1-synthesis.md) — provisional comparison of the first four post-pilot candidates.
-- [`../research/01-human-nature/midpoint/`](../research/01-human-nature/midpoint/) — draft synthesis of six completed mechanism families, recurring dimensions, gaps, and completion options.
+- [`../research/01-human-nature/midpoint/`](../research/01-human-nature/midpoint/) — completed synthesis of six mechanism families, recurring dimensions, gaps, and completion options.
+- [`../research/01-human-nature/final-tranche-synthesis.md`](../research/01-human-nature/final-tranche-synthesis.md) — provisional cross-family synthesis for the balanced final tranche.
 
 ## Public outputs
 
@@ -32,4 +33,4 @@ The Phase 0 documentation establishes the project's research boundaries and cont
 
 Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions.
 
-The [`Phase 0 review`](../reviews/phase-0-review.md) records readiness to begin Phase I. The pilot foundation is assessed in the [`Phase I pilot review`](../reviews/phase-1-pilot-review.md), the first controlled expansion in the [`candidate tranche 1 review`](../reviews/phase-1-candidate-tranche-1-review.md), and the six-family synthesis in the draft [`Phase I midpoint review`](../reviews/phase-1-midpoint-review.md). See the [`review index`](../reviews/).
+The [`Phase 0 review`](../reviews/phase-0-review.md) records readiness to begin Phase I. The pilot foundation is assessed in the [`Phase I pilot review`](../reviews/phase-1-pilot-review.md), the first controlled expansion in the [`candidate tranche 1 review`](../reviews/phase-1-candidate-tranche-1-review.md), the six-family synthesis in the [`Phase I midpoint review`](../reviews/phase-1-midpoint-review.md), and the balanced final tranche in the [`final-tranche review`](../reviews/phase-1-final-tranche-review.md). See the [`review index`](../reviews/).

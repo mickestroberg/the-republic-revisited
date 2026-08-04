@@ -118,3 +118,45 @@ These mappings identify possible destinations, not chapter claims. The linked re
 The [`mid-point integration assessment`](../research/01-human-nature/midpoint/book-and-podcast-integration.md#book) groups the six completed mechanism families around project questions rather than academic disciplines. Outline-level development can now use bounded distinctions concerning fairness, social influence, exploration, rank, identity, and trust. Sustained arguments about political legitimacy, collective intelligence, elite capture, institutional sandboxes, or ecological failure remain evidence pending.
 
 The working labels “the status animal” and “the tribal animal” should be reconsidered after the recommended final tranche because the canonical records split status, prestige, dominance, identity, in-group favour, and out-group hostility rather than treating each cluster as one trait.
+
+## Phase I final-tranche mapping
+
+These mappings identify outline destinations only. The linked records remain canonical, and a separate final Phase I synthesis must precede sustained chapter drafting.
+
+### Bounded cognition, attention, memory, and motivated reasoning
+
+- **Canonical record:** [`../research/01-human-nature/bounded-cognition-attention-memory-and-motivated-reasoning/`](../research/01-human-nature/bounded-cognition-attention-memory-and-motivated-reasoning/)
+- **Likely chapters:** 5–10, 12, 15, 16, 18, and 19.
+- **Central narrative questions:** What is lost when attention is scarce? When do records preserve memory, and when do they preserve error? Why can confidence diverge from accuracy?
+- **Examples requiring separate verification:** Eyewitness procedures, briefing formats, judicial decisions, expert forecasting, and institutional archives.
+- **Evidence not ready for public argument:** A general rate of overconfidence among voters or experts; a universal institutional debiasing intervention; or direct propagation from laboratory misinformation to public memory.
+- **Oversimplification risks:** Listing “biases” as traits, equating limited capacity with incompetence, or diagnosing motivated reasoning from disagreement.
+
+### Social cognition, perspective-taking, and shared intentionality
+
+- **Canonical record:** [`../research/01-human-nature/social-cognition-perspective-taking-and-shared-intentionality/`](../research/01-human-nature/social-cognition-perspective-taking-and-shared-intentionality/)
+- **Likely chapters:** 1, 5, 6, 9, 11, 16, 18, and 21.
+- **Central narrative questions:** How do people coordinate around minds they cannot directly observe? When does an attempt to take another perspective improve accuracy, and when does it become projection?
+- **Examples requiring separate verification:** Deliberative role reversal, diplomatic common knowledge, protected testimony, and decision-maker distance from affected people.
+- **Evidence not ready for public argument:** Shared intentionality as a complete origin theory; a general institutional effect of power on understanding; or more empathy as a universal remedy.
+- **Oversimplification risks:** Equating empathy with accuracy, morality, or benevolence and treating false-belief tasks as a complete theory of mind.
+
+### Emotion, moral emotion, and risk appraisal
+
+- **Canonical record:** [`../research/01-human-nature/emotion-moral-emotion-and-risk-appraisal/`](../research/01-human-nature/emotion-moral-emotion-and-risk-appraisal/)
+- **Likely chapters:** 2, 4, 8, 13–16, 18, and 19.
+- **Central narrative questions:** How do emotions make some harms urgent? When does moral concern support repair, and when does it reward escalation? Why can felt and calculated risk diverge?
+- **Examples requiring separate verification:** Crisis decisions, public-health risk communication, moral-outrage cascades, apologies, and cooling-off procedures.
+- **Evidence not ready for public argument:** A general institutional emotional-contagion effect; normative correctness inferred from intensity; or a universal guilt–repair and shame–withdrawal sequence.
+- **Oversimplification risks:** Opposing emotion to reason, repeating the contested disgust result, or treating named emotions as culturally invariant programmes.
+
+### Learning, imitation, and cultural transmission
+
+- **Canonical record:** [`../research/01-human-nature/learning-imitation-and-cultural-transmission/`](../research/01-human-nature/learning-imitation-and-cultural-transmission/)
+- **Likely chapters:** 5, 6, 10, 15, 17–20, and 25.
+- **Central narrative questions:** When is copying efficient, and when does it propagate error? What lets knowledge accumulate? Why do institutions persist when effectiveness is uncertain?
+- **Examples requiring separate verification:** Administrative precedent, scientific training, organisational routines, legal inheritance, and failed policy diffusion.
+- **Evidence not ready for public argument:** Cultural persistence as success; a universal prestige or conformity bias; or a settled account of human cumulative culture.
+- **Oversimplification risks:** Treating cultural evolution as genetic evolution by analogy, collapsing imitation and emulation, or turning one Fijian field study into a universal transmission map.
+
+The [`final-tranche synthesis`](../research/01-human-nature/final-tranche-synthesis.md) classifies proposed interactions. None of its plausible or partial links should be upgraded to a chapter claim without the canonical evidence it identifies as missing.

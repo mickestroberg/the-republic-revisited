@@ -6,5 +6,6 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`phase-1-pilot-review.md`](phase-1-pilot-review.md) — pilot workflow and methodological refinement assessment.
 - [`phase-1-candidate-tranche-1-review.md`](phase-1-candidate-tranche-1-review.md) — first controlled candidate expansion assessment.
 - [`phase-1-midpoint-review.md`](phase-1-midpoint-review.md) — comparison of six completed mechanism families and Phase I completion recommendation.
+- [`phase-1-final-tranche-review.md`](phase-1-final-tranche-review.md) — assessment of the balanced final tranche and readiness for a separate final Phase I synthesis.
 
 Phase I remains incomplete. No review in this directory authorises Phase II or detailed institutional design.
