@@ -1,116 +1,98 @@
 # Phase I Interpretive Checkpoint Review
 
-**Review status:** Reassessment of a non-canonical interpretive checkpoint after founder-discussion revisions
+**Review status:** Final assessment after founder decisions
 
 **Date:** 2026-08-04
 
 ## Recommendation
 
-**Ready for founder discussion.**
+**Merge as completed interpretive checkpoint.**
 
-The revised checkpoint is a sound basis for deciding whether and how to propose later changes to the README, project scope language, and book opening. This recommendation does not adopt those changes, validate the comparative hypotheses, resolve normative tensions, or recommend beginning Phase II automatically.
+The checkpoint now preserves the completed Phase I interpretation, founder discussion, decisions, limitations, and canonical actions as a coherent historical record. Merger does not itself make the decisions canonical, modify Phase I evidence, authorise institutional design, or begin Phase II. Canonical implementation belongs in a separate documentation pull request.
 
-## Does the reframing preserve the political-institutional focus?
+## Fidelity of the founder-decisions record
 
-Yes. The [`project reframing`](../reflection/phase-1/project-reframing.md) states that the primary object remains human political institutions and the classical problem of legitimate collective order. Plato remains the historical point of departure, and *The Republic Revisited* remains the project title.
+The [`founder-decisions record`](../reflection/phase-1/founder-decisions.md) faithfully records all eleven decisions. Each decision distinguishes:
 
-Biological, cognitive, ecological, social, organisational, technological, and historical systems are assigned a supporting role: sources of bounded comparisons, failure modes, and hypotheses. Inclusion requires a defined institutional question and a return to human institutional evidence. This prevents the project from becoming a general biology programme.
+- the decision;
+- its rationale;
+- implications;
+- limits;
+- canonical action required; and
+- conditions for later revision.
 
-## Are living systems treated as comparative domains rather than authorities?
+The record retains the project title and political focus; the qualified bio-inspired umbrella; comparative living systems as a supporting lens; institutional evolvability as a candidate property; the child-and-campfire opening; fair historical treatment of representative government; Olson's bounded warning role; the five reproduction distinctions; capture as an abstract problem family; a small comparative evidence track for future Phase II scoping; and research dependencies before publication.
 
-Yes. The [`comparative living-systems framework`](../reflection/phase-1/comparative-living-systems.md) begins from two explicit rules: no analogy is evidence, and biological effectiveness does not establish moral acceptability. Its mandatory record requires observed phenomenon, level, recurring problem, candidate mechanism, target analogue, disanalogies, normative barriers, power, affected parties, and status.
+## Evidence and interpretation remain separate
 
-The four families—major transitions, symbiosis and mutual dependence, distributed biological coordination, and conflict, reproduction, and system defence—are question maps rather than literature syntheses. High-risk examples such as cancer, apoptosis, immune defence, and social insects carry explicit warnings against equating cells, organisms, colonies, and citizens.
+Yes. The decisions are explicitly project-direction decisions rather than empirical findings. They do not add evidence grades, source records, searches, or canonical claims. Where a decision depends on later developmental, anthropological, historical, political-economic, biological, or institutional evidence, that dependency remains visible.
 
-The main remaining risk is scope expansion. The Phase II boundary now makes exclusion the default unless a comparison starts from a defined cooperation problem and meets the institutional-relevance gate.
+The two controlling principles—no analogy is evidence, and biological effectiveness does not establish moral acceptability—remain prominent. Human autonomy, equality, non-domination, consent, rights, and affected-party standing continue to constrain transfer.
 
-## Does the checkpoint avoid evolutionary optimality and finality?
+## Precision for canonical implementation
 
-Yes. The reframing separates survival, reproduction, inheritance, variation, selection, adaptation, growth, and self-preservation. It describes observed arrangements as historically contingent, locally adaptive, path-dependent, exploitative, or provisional where appropriate. Persistence, reproduction, and later appearance are not treated as progress, optimisation, justice, or legitimacy.
+The decisions are sufficiently precise for a separate canonical PR. They identify the documents to revise, the formulations to retain, the concepts that remain provisional, and the boundaries that must not move.
 
-The design-language assessment explicitly rejects social Darwinism, inevitability, progress, optimisation, and moral endorsement of survival as implications of “evolutionary.” It does not recommend “evolutionary institutional design” as the project umbrella.
+In particular:
 
-## Are reproduction and inheritance distinct from growth and capture?
+- *The Republic Revisited* remains the political project;
+- institutions remain the primary object;
+- comparative living systems remains subordinate and method-controlled;
+- institutional evolvability is not promoted to a settled principle;
+- the campfire remains a thought experiment;
+- representation is historically situated but not dismissed;
+- Olson separates functional order from legitimacy rather than defining all states;
+- reproduction categories remain project-specific tools; and
+- capture remains a family of possible processes rather than one universal mechanism.
 
-Yes. The [`reproduction framework`](../reflection/phase-1/reproduction-inheritance-and-institutional-evolution.md) supplies provisional, project-specific distinctions among functional, organisational, normative, personnel, and power reproduction. It separately defines survival, inheritance, variation, selection, adaptation, growth, and self-preservation.
+## Open questions remain visible
 
-The framework does not claim that every institution reproduces in the same manner. It asks what is transmitted, by which process, under whose control, and whether socially valuable capability or incumbent organisation is preserved. “Institutional evolvability” remains an open candidate property rather than a validated mechanism or design principle.
+Founder discussion settles direction, not implementation detail. The record keeps open:
 
-## Is capture broadened without creating a false common mechanism?
+- exact public wording and length of the opening;
+- the source and review sequence for publication dependencies;
+- the Phase II comparative-track budget, indexing, and stopping rule;
+- future criteria for evaluating institutional evolvability; and
+- whether evidence later requires narrower reproduction or capture categories.
 
-Yes. The revised [`emerging human model`](../reflection/phase-1/emerging-human-model.md#capture-beyond-leaders) distinguishes capture by leaders, professional elites, routines, funders, status systems, survival incentives, inherited narratives, and safeguards.
+PLAY-02 and CON-07 remain unresolved in the inherited Phase I record and are not reassessed here.
 
-The common formulation—a subsystem redirecting resources toward its own continuation, reproduction, or expansion—is labelled both project interpretation and open comparative hypothesis. The checkpoint explicitly denies that cancer, parties, bureaucracies, professions, safeguards, and stationary bandits share one empirical mechanism.
+## Political focus and comparative boundary
 
-## Is the stationary-bandit model handled appropriately?
+The checkpoint preserves political institutions and legitimate collective order as the organising problem. Biological, cognitive, ecological, social, organisational, technological, and historical systems remain sources of comparison, not political authorities.
 
-Yes. The [`stationary-bandit framing`](../reflection/phase-1/stationary-bandit-and-functional-order.md) accurately uses Olson as a bounded illustration of how monopolised extraction may reduce competing predation and support order or public goods. It separates disorder, stable exploitation, functional coordination, legitimacy, and justice.
+The comparative framework requires phenomenon, level, problem, mechanism, relevance, disanalogies, normative barriers, power, affected parties, evidence status, and transfer status. This is adequate protection against society-as-organism claims and unconstrained biological borrowing.
 
-The document does not call all states stationary bandits, reduce taxation to theft, or present the model as a complete state-origin theory. Its connection to Michels is framed as a later comparison between distinct questions about incentives, organisation, succession, and power reproduction—not as one capture theory.
+## Opening, representation, and Olson
 
-## Is the child-and-campfire opening intellectually controlled?
+The adopted opening is sufficiently bounded for project-level implementation. The child introduces fairness without implying a complete innate justice theory. The campfire is explicitly a heuristic thought experiment, not a prehistoric reconstruction or one original democracy.
 
-Yes. The [`proposed opening`](../reflection/phase-1/proposed-opening.md) labels the campfire a thought experiment, heuristic scene, and non-historical reconstruction. It states that no pure ancestral democracy or single prehistoric decision rule is being claimed.
+Representative government is treated as one historically situated response to scale, communication, knowledge, coordination, and participation. The scientific-model comparison is methodological and does not equate representation with eugenics, racial biology, or discredited science.
 
-The risks section records variation among hunter-gatherer and small-scale societies, dangers of romanticisation, possible hierarchy and exclusion, the distinction between fairness responses and democratic institutions, and the prohibition on deriving legitimacy from evolution. The child scene links to Phase I's bounded fairness distinctions rather than asserting an innate theory of justice.
+Olson's stationary bandit remains a limited illustration distinguishing disorder, reduced predation, stable exploitation, functional coordination, public goods, legitimacy, and justice. It is neither a universal state theory nor merged with Michels.
 
-These controls are sufficient for founder discussion, not publication. Developmental, anthropological, and historical review remains required before adoption.
+## Reproduction, capture, and evolvability
 
-## Does the treatment of representative government avoid false equivalence?
+The five reproduction distinctions separate capability, organisation, norms, personnel, and power. Their project-specific status is explicit. Survival, growth, adaptation, reproduction, self-preservation, and public value are not collapsed.
 
-Yes. Representative government is presented as a historically situated family of responses to scale, distance, communication, administration, and changing equality claims—not as democracy's natural endpoint and not as a discredited error.
+Capture is defined at the abstract problem level while possible leader, professional, funder, status, routine, narrative, survival, agenda, information, and safeguard mechanisms remain distinct. Cancer, bureaucracy, party oligarchy, regulatory capture, inertia, and inherited narratives are not equated.
 
-The science parallel is carefully limited to revisability under incomplete models. The proposed opening explicitly rejects moral equivalence among representative government, racial biology, eugenics, or other discredited theories. A future published version will require precise intellectual history and must avoid a triumphalist sequence from ignorance to the present.
-
-## Are normative commitments explicit?
-
-Yes. Human autonomy, moral equality, consent, non-domination, rights, affected-party standing, and acceptable risk constrain transfer throughout the new documents. The checkpoint repeatedly states that effectiveness, survival, coordination, public-good provision, and reproduction do not establish legitimacy or justice.
-
-The proposed formulations for safe institutional evolution retain consent and protection but also recognise that individual consent alone may not address third-party and systemic exposure. No normative duty is derived from reproductive success.
-
-## Does the reframing support later proposals without adopting them?
-
-Yes. The root README receives only links to the non-canonical scope and opening proposals. The canonical manifesto, roadmap, conceptual framework, research records, manuscript outline, and podcast outline are not rewritten.
-
-The proposed opening distinguishes a concise future README architecture from the source-intensive work needed for a book. The checkpoint can therefore support a later reviewed proposal while preserving the current canonical scope until founders decide.
-
-## Design-language judgment
-
-The revised hierarchy is coherent:
-
-1. *The Republic Revisited* remains the political project.
-2. Bio-inspired institutional design remains the provisional, strongly qualified umbrella.
-3. Comparative living systems becomes a supporting research lens.
-4. Institutional evolvability remains a candidate future design property.
-
-Living-systems-informed institutional design and evolutionary institutional design are not recommended as replacements. “Institutional evolution” may be used analytically only when variants, inheritance, selection conditions, time, and power are specified.
+Institutional evolvability remains a candidate property whose future use requires variants, inheritance, selection environment, power, affected parties, feedback, time, and safeguards. Evolution is not treated as progress or legitimacy.
 
 ## Phase II boundary
 
-The revised [`Phase II questions`](../reflection/phase-1/phase-2-boundary-questions.md#comparative-living-systems-boundary) ask whether comparative biology is a lens or workstream, which cooperation questions benefit, when biological material must be excluded, how relevant concepts differ, what extra transfer controls apply, what belongs in a later phase, and how institutional focus will be protected.
+The founder decision for a small, separately indexed comparative evidence track is a scoping constraint, not research authorisation. Human cooperation remains Phase II's primary subject. No Phase II search, extraction, claim synthesis, candidate review, or evidence grade has begun.
 
-These are adequate scoping questions. They create no cooperation review, source record, search log, claim, or evidence grade.
+## Historical-record value
 
-## Preserved disagreements and new founder decisions
+The checkpoint should be merged because it records how Phase I evidence was interpreted, which proposals founders accepted, which limits they imposed, and what canonical work follows. Leaving it indefinitely as a draft would weaken the project's decision history without adding methodological protection.
 
-PLAY-02 and CON-07 remain unresolved and are not reassessed. Founder discussion must still decide:
+The root README remains links-only in this PR. The canonical manifesto, scope, roadmap, conceptual framework, manuscript outline, and podcast outline await the separate implementation PR.
 
-- whether bio-inspired institutional design remains the most useful umbrella;
-- how visible comparative living systems should be in the README;
-- whether institutional evolvability clarifies or over-engineers the project;
-- whether the child-and-campfire opening is honest and strong enough;
-- whether Olson illuminates the legitimacy distinction without over-framing the state as predation;
-- whether the five reproduction distinctions are useful;
-- whether the human model underweights structural power, conflict, or embodiment;
-- whether the 12-episode structure remains appropriate; and
-- which living-systems questions, if any, belong in Phase II rather than later work.
+## Validation gate
 
-## Scope and validation assessment
-
-All new documents remain inside the non-canonical reflection checkpoint and display the required status. The revisions add no canonical research claim, evidence grade, Phase II record, search log, institution design, complete preface, chapter, or episode. The root README is indexed, not substantively replaced.
-
-Repository-wide validation passed before publication: 177 Markdown files produced no lint issues; 177 files produced no internal path or anchor issues; all 13 reflection documents carry the required status; no evidence-grade assignment, canonical claim record, Phase II research file, or search record appears in the revision; analogy, campfire, stationary-bandit, reproduction, and scope controls are explicit; the root README changes only by two non-canonical links; and `git diff --check` passed.
+Before merge, repository-wide Markdown lint, internal links and anchors, non-canonical labels, founder-decision traceability, scope exclusions, `git diff --check main...HEAD`, PR mergeability, and a clean working tree must pass.
 
 ## Limits of recommendation
 
-“Ready for founder discussion” means the reframing is sufficiently bounded, traceable, and self-critical to receive a founder decision. It does not make comparative living systems canonical, authorise the proposed opening, add institutional evolvability to the design minimum, or begin Phase II. Any canonical README, scope, roadmap, or preface change requires its own reviewed proposal and supporting research.
+“Merge as completed interpretive checkpoint” approves the record as decision history. It does not approve the later canonical wording before review, start Phase II, validate any biological analogy, resolve normative conflict, or authorise detailed institutional design.
