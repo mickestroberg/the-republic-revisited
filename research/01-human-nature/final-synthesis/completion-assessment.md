@@ -1,12 +1,12 @@
 # Phase I Completion Assessment
 
-**Status:** Synthesis recommendation awaiting independent final review
+**Status:** Recommendation approved by the independent final Phase I review
 
 ## Recommendation
 
 **Phase I complete with documented limitations.**
 
-This recommendation is based on functional sufficiency for later phases, not exhaustion of psychology or convenience. Formal project status must not change until the separate final review independently approves completion.
+This recommendation is based on functional sufficiency for later phases, not exhaustion of psychology or convenience. The separate [`final review`](../../../reviews/phase-1-final-review.md) independently approves completion with the limitations recorded below.
 
 ## Assessment against purpose and deliverables
 

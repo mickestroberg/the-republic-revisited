@@ -1,6 +1,6 @@
 # Phase I Final Synthesis
 
-**Status:** Draft synthesis; Phase I not yet formally closed
+**Status:** Completed synthesis; Phase I completion approved with documented limitations
 
 Phase I is being synthesised now because its pilot, first candidate tranche, midpoint assessment, and balanced final tranche have produced ten bounded mechanism families using one traceable workflow. Adding another broad tranche before testing whether these records provide functional coverage would risk encyclopaedic expansion without a clearer institutional research base.
 
@@ -51,4 +51,4 @@ Phase I may be declared complete only if the final review finds that:
 - later-phase questions are deferred for analytical reasons rather than convenience; and
 - the result is useful but explicitly non-totalising and revisable.
 
-Until [`completion-assessment.md`](completion-assessment.md) and the independent [`final review`](../../../reviews/phase-1-final-review.md) both pass that gate, repository status remains “Phase I not yet formally closed.”
+The [`completion assessment`](completion-assessment.md) recommends completion with documented limitations, and the independent [`final review`](../../../reviews/phase-1-final-review.md) approves that recommendation. Phase I is therefore complete in this branch’s bounded project sense; Phase II has not begun.

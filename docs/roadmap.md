@@ -43,7 +43,7 @@ Completed outputs:
 
 ## Phase I — Human nature as institutional material
 
-**Current status:** Phase I's pilot foundation, Candidate Tranche 1, and mid-point synthesis are completed. The balanced final tranche is in progress. Phase I is not complete.
+**Current status:** Completed with documented limitations. Phase II has not begun.
 
 Purpose:
 
@@ -74,7 +74,7 @@ Initial pilot deliverables:
 - pilot records on conformity and dissent;
 - and mappings from canonical research records to the book and podcast manuscripts.
 
-The [`Phase I pilot review`](../reviews/phase-1-pilot-review.md) recommended merging the pilot foundation, and the [`tranche review`](../reviews/phase-1-candidate-tranche-1-review.md) recommended merging the first controlled expansion. The completed [`mid-point synthesis`](../research/01-human-nature/midpoint/) recommended a balanced final tranche. Work is now in progress on bounded cognition, social cognition, emotion and risk appraisal, and cultural learning. A separate final Phase I synthesis remains required.
+The [`Phase I pilot review`](../reviews/phase-1-pilot-review.md) established the workflow; the [`tranche review`](../reviews/phase-1-candidate-tranche-1-review.md) assessed the first expansion; the completed [`mid-point synthesis`](../research/01-human-nature/midpoint/) selected a balanced final tranche; and the [`final synthesis`](../research/01-human-nature/final-synthesis/) integrates all ten families into 27 bounded map entries. The [`final review`](../reviews/phase-1-final-review.md) approves completion with explicit limits on source coverage, measurement equivalence, institutional evidence, external calibration, and cross-level inference.
 
 ## Phase II — Cooperation
 

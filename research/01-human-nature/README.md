@@ -1,6 +1,6 @@
 # 01 — Human Nature
 
-**Status: Pilot, Candidate Tranche 1, and mid-point synthesis completed; final balanced tranche in progress; Phase I incomplete**
+**Status: Phase I completed with documented limitations; Phase II not begun**
 
 ## Purpose
 
@@ -80,11 +80,17 @@ The midpoint is an interpretive and planning layer. It does not grade broad theo
 
 ## Final balanced tranche
 
-The final tranche is in progress on four explanatory families selected at midpoint:
+The completed final tranche covers four explanatory families selected at midpoint:
 
 - [`bounded cognition, attention, memory, and motivated reasoning`](bounded-cognition-attention-memory-and-motivated-reasoning/) — [search log](bounded-cognition-attention-memory-and-motivated-reasoning/search-log.md);
 - [`social cognition, perspective-taking, and shared intentionality`](social-cognition-perspective-taking-and-shared-intentionality/) — [search log](social-cognition-perspective-taking-and-shared-intentionality/search-log.md);
 - [`emotion, moral emotion, and risk appraisal`](emotion-moral-emotion-and-risk-appraisal/) — [search log](emotion-moral-emotion-and-risk-appraisal/search-log.md);
 - [`learning, imitation, and cultural transmission`](learning-imitation-and-cultural-transmission/) — [search log](learning-imitation-and-cultural-transmission/search-log.md).
 
-The provisional [`final-tranche synthesis`](final-tranche-synthesis.md) compares these families with the earlier six using explicit interaction-status labels. The [`final-tranche review`](../../reviews/phase-1-final-tranche-review.md) recommends merging the controlled tranche and proceeding to a separate final Phase I synthesis. That later synthesis and review are still required before any completion decision.
+The provisional [`final-tranche synthesis`](final-tranche-synthesis.md) compares these families with the earlier six using explicit interaction-status labels. The [`final-tranche review`](../../reviews/phase-1-final-tranche-review.md) recommended merging the controlled tranche and proceeding to a separate final Phase I synthesis.
+
+## Final Phase I synthesis
+
+The completed [`final synthesis`](final-synthesis/) integrates all ten families into a 27-entry functional map, 10 higher-order capacities, 10 constraints, recurring mechanisms, contextual moderators, a five-level transfer framework, 13 conditional design requirements, and later-phase handoffs. The [`final review`](../../reviews/phase-1-final-review.md) approves Phase I completion with documented limitations.
+
+Completion means sufficient, revisable material knowledge for later research. It does not mean exhaustive psychology, universal claims, external validation of grades, completed institutional evidence, or permission to skip Phase II. Phase II has not begun.
