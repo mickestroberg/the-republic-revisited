@@ -4,6 +4,8 @@
 
 The first season is provisionally organised as twelve episodes. The number, order, titles, and boundaries remain revisable as research develops. No entry below is a commitment to production, and **evidence pending** means that the narrative must not yet be scripted as settled fact.
 
+This outline currently describes the **timeless explanatory** form. Separate **research journal** episodes may later document dated research decisions, revisions, disagreements, and milestones without changing the twelve-episode explanatory arc. Both forms remain provisional releases governed by the [`release framework`](../project/releases-and-milestones.md); neither substitutes for canonical records.
+
 ## Canonical opening architecture
 
 The accepted project opening should shape, but not overcrowd, the first movement of the season:

@@ -4,11 +4,18 @@
 
 ## Purpose
 
-The podcast is a public-facing interpretation of *The Republic Revisited* research programme. It exists to make the project's historical questions, empirical discoveries, conceptual tensions, and open problems intelligible through spoken narrative.
+The podcast is a public-facing interpretation of *The Republic Revisited* research programme. It exists to make the project's historical questions, empirical discoveries, conceptual tensions, and open problems intelligible through spoken narrative. It is a revisable release from the living repository, not a final record of the project.
 
 > **The book and podcast are parallel interpretations of the same research programme, not identical texts in different formats.**
 
 The podcast is neither an abridged audiobook nor promotional material for the book. The book supports sustained argument, extensive qualification, source comparison, and conceptual precision. The podcast supports narrative movement, historical scenes, accessible explanations, thought experiments, recurring questions, intellectual suspense, concrete examples, and a conversational spoken style.
+
+The podcast may use two complementary forms:
+
+1. **Timeless explanatory episodes** present durable questions, distinctions, and reviewed findings. “Timeless” is an editorial aim, not immunity from correction.
+2. **Research journal episodes** document the project's development, revisions, live disagreements, and unresolved questions at an explicit date and repository state.
+
+Neither form becomes canonical merely by publication. Both follow the [`project release framework`](../project/releases-and-milestones.md).
 
 Both outputs remain accountable to the same [`conceptual framework`](../docs/conceptual-framework.md), [`terminology`](../docs/terminology.md), [`evidence protocol`](../docs/evidence-protocol.md), and [`research principles`](../docs/research-principles.md). Research records are canonical when a manuscript summary and a research record diverge.
 
