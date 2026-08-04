@@ -88,7 +88,7 @@ It does not make society an organism or biological evidence authoritative for po
 
 ## Phase II — Cooperation
 
-**Current status:** Scoping completed pending merge; pilot protocol in draft; empirical research not begun.
+**Current status:** Scoping and the pilot protocol gate are established; empirical research has not begun.
 
 Purpose:
 
@@ -110,9 +110,9 @@ Primary deliverable:
 
 - a functional map of cooperation mechanisms and their institutional implications.
 
-The draft [`Phase II scoping checkpoint`](../research/02-cooperation/) defines cooperation, normative boundaries, units, candidate families, Phase I prerequisites, protocol adaptations, completion options, and open founder questions. It creates no empirical Phase II record or claim.
+The completed [`Phase II scoping checkpoint`](../research/02-cooperation/) defines cooperation, normative boundaries, units, candidate families, Phase I prerequisites, protocol adaptations, completion options, and open research questions. It creates no empirical Phase II record or claim.
 
-Founder decisions adopt the six-family completion target, coordinated contribution classifications, dual pilot sequence, roughly ten-percent comparative management budget, and institutional reciprocity as a project hypothesis. The draft [`pilot protocol`](../research/02-cooperation/pilot-protocol/) must be reviewed, approved, merged, and assessed through its readiness checklist before any Pilot A search. Pilot B remains unlaunched.
+Founder decisions adopt the six-family completion target, coordinated contribution classifications, dual pilot sequence, roughly ten-percent comparative management budget, and institutional reciprocity as a project hypothesis. The established [`pilot protocol gate`](../research/02-cooperation/pilot-protocol/) bounds future work. A separate executable empirical Pilot A protocol must still be defined, reviewed, and expressly authorised before any search. Pilot B remains unlaunched.
 
 Comparative living systems may contribute through a small, separately indexed evidence track where it clarifies bounded questions such as partner choice, mutualism, division of labour, policing, conflict between levels, free-riding, reproduction control, distributed coordination, or major evolutionary transitions. Human cooperation evidence remains canonical for human institutional claims. A larger comparison programme requires a future review decision and must not displace Phase II's primary subject.
 

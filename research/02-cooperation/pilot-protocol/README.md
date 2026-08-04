@@ -4,7 +4,9 @@
 
 ## Purpose
 
-This directory defines the gate that must be reviewed, approved, and merged before any empirical Phase II pilot search begins. It records pre-launch questions, boundaries, methods, calibration, budgets, stopping rules, completion criteria, risks, and readiness checks.
+This directory defines the established protocol gate for empirical Phase II pilot preparation. It records pre-launch questions, boundaries, methods, calibration, budgets, stopping rules, completion criteria, risks, and readiness checks.
+
+The gate is not the executable empirical protocol for Pilot A. That protocol must be defined, reviewed, and expressly authorised in a later task before the first literature search.
 
 It contains no literature search, search result, source record, evidence grade, claim synthesis, or canonical empirical claim.
 
@@ -54,6 +56,7 @@ Where a future pilot implementation conflicts with this gate, the work must stop
 
 ## Current launch status
 
-- Pilot A: not authorised; protocol review and founder approval pending.
+- Protocol gate: established as part of the completed foundational programme.
+- Pilot A: not begun and not authorised; its executable empirical protocol remains to be defined and reviewed.
 - Pilot B: not authorised; no launch recommendation permitted in this checkpoint.
 - Comparative track: not authorised; budget defined but no entitlement to use it.

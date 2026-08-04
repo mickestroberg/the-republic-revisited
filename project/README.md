@@ -11,3 +11,5 @@ The documents in this directory define how *The Republic Revisited* understands,
 - [`participation.md`](participation.md) — contribution, criticism, and review expectations.
 
 These documents describe the project itself. They do not add empirical research findings or authorise an institutional design.
+
+**Programme status:** The foundational research programme, project constitution, central research question, and Phase II pilot protocol gate are established. No empirical Phase II research has been completed.

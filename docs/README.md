@@ -40,12 +40,12 @@ The repository's own institutional commitments are defined separately in the can
 
 Both outputs must link important claims to canonical research records rather than developing unsupported parallel conclusions. They are provisional releases from the living repository under the [`release framework`](../project/releases-and-milestones.md).
 
-## Phase II scoping
+## Phase II foundation
 
-- [`../research/02-cooperation/`](../research/02-cooperation/) — draft cooperation scope, definitions, levels, normative boundaries, mechanism architecture, and completion options.
+- [`../research/02-cooperation/`](../research/02-cooperation/) — established cooperation scope, definitions, levels, normative boundaries, mechanism architecture, and completion options.
 - [`../research/02-cooperation/research-protocol-adaptation.md`](../research/02-cooperation/research-protocol-adaptation.md) — cooperation-specific fields for a future pilot; no source or claim records yet.
 - [`../research/02-cooperation/founder-decisions.md`](../research/02-cooperation/founder-decisions.md) — recorded scope, completion, pilot, comparative-budget, and protocol-gate decisions.
-- [`../research/02-cooperation/pilot-protocol/`](../research/02-cooperation/pilot-protocol/) — draft pre-launch gate; no search or evidence records.
+- [`../research/02-cooperation/pilot-protocol/`](../research/02-cooperation/pilot-protocol/) — established pre-launch gate; the executable empirical Pilot A protocol remains to be defined before any search.
 - [`../reviews/phase-2-scoping-review.md`](../reviews/phase-2-scoping-review.md) — assessment of founder-discussion readiness and the proposed bounded pilot.
 - [`../reviews/phase-2-pilot-protocol-review.md`](../reviews/phase-2-pilot-protocol-review.md) — assessment of protocol precision and readiness for founder discussion.
 

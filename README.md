@@ -149,7 +149,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`project/`](project/) — the central research question and the repository's constitutional identity, governance, corrigibility, release, and participation documents.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
-- [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping completed pending merge, with founder decisions and a draft pilot protocol; no empirical Phase II research begun.
+- [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping and the pilot protocol gate are established; no empirical Phase II research has been completed.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
@@ -173,9 +173,9 @@ The concise [`research principles`](docs/research-principles.md) are the project
 
 ## Current status
 
-**Phase 0 and Phase I are completed. The canonical project reframing is completed; Phase II scoping is completed pending merge, the pilot protocol is in draft, and Phase II empirical research has not begun.**
+**The foundational research programme is completed. The project constitution and central research question are established. Phase II scoping and its pilot protocol gate are established. No empirical Phase II research has begun or been completed.**
 
-Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The [`Phase II cooperation checkpoint`](research/02-cooperation/) records founder decisions and a draft [`pilot protocol`](research/02-cooperation/pilot-protocol/) that must be reviewed and merged before any search. No Phase II empirical research or detailed institutional design has begun.
+Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The [`Phase II cooperation checkpoint`](research/02-cooperation/) records the adopted scope, founder decisions, and established [`pilot protocol gate`](research/02-cooperation/pilot-protocol/). A separate executable empirical protocol for Pilot A must be defined and reviewed before the first literature search. No Phase II empirical research or detailed institutional design has begun.
 
 The completed [`Phase I interpretive checkpoint`](reflection/phase-1/) records the non-canonical interpretation and founder decisions that precede this canonical reframing. It does not alter Phase I evidence records, authorise design, or begin Phase II.
 

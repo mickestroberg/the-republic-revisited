@@ -38,4 +38,4 @@ Documents should use one of the following labels near the top:
 
 No document should be treated as final.
 
-Phase I is completed with the limitations recorded in its [`final synthesis`](01-human-nature/final-synthesis/) and review. The canonical project reframing is completed. Phase II scoping is completed pending merge; [`founder decisions`](02-cooperation/founder-decisions.md) are recorded and the [`pilot protocol`](02-cooperation/pilot-protocol/) is in draft. Phase II empirical research has not begun.
+The foundational research programme is completed. Phase I's limitations remain recorded in its [`final synthesis`](01-human-nature/final-synthesis/) and review; the project constitution and central research question are established. Phase II [`founder decisions`](02-cooperation/founder-decisions.md), scoping, and [`pilot protocol gate`](02-cooperation/pilot-protocol/) are established. No empirical Phase II research has begun or been completed.

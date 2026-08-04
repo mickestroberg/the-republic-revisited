@@ -15,4 +15,4 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`project-constitution-review.md`](project-constitution-review.md) — assessment of the repository's constitutional identity, corrigibility, governance, releases, and participation model.
 - [`central-research-question-review.md`](central-research-question-review.md) — assessment of the canonical working question and its capacity to guide later phases without assuming an institutional answer.
 
-Phase I is complete with the limits stated in the final review. The interpretive checkpoint and canonical reframing are complete. Phase II scoping is completed pending merge, the pilot protocol is in draft, and Phase II empirical research has not begun. No review in this directory begins empirical research or authorises detailed institutional design.
+The foundational research programme is complete. The project constitution, central research question, Phase II scoping, and pilot protocol gate are established. No empirical Phase II research has begun or been completed. No review in this directory begins empirical research or authorises detailed institutional design.

@@ -1,6 +1,6 @@
 # Phase II — Cooperation
 
-**Status: Phase II scoping — no empirical Phase II research begun**
+**Status: Phase II scoping and protocol gate established — no empirical Phase II research begun**
 
 ## Why Phase II follows Phase I
 
@@ -51,7 +51,7 @@ The project therefore evaluates the mechanism and the resulting arrangement sepa
 - [`completion-options.md`](completion-options.md) — alternative architectures and completion gates.
 - [`public-output-mapping.md`](public-output-mapping.md) — non-canonical book and podcast destinations.
 - [`open-questions.md`](open-questions.md) — questions not answered by scoping.
-- [`pilot-protocol/`](pilot-protocol/) — draft gate that must be reviewed and merged before any empirical pilot search.
+- [`pilot-protocol/`](pilot-protocol/) — established gate that bounds the future executable empirical Pilot A protocol.
 
 ## Exclusions
 
@@ -69,6 +69,10 @@ This checkpoint does not:
 - Phase 0 completed.
 - Phase I completed with documented limitations.
 - Canonical project reframing completed.
-- Phase II scoping completed pending merge.
-- Pilot protocol in draft.
+- Foundational research programme completed.
+- Project constitution established.
+- Central research question established.
+- Phase II scoping completed.
+- Phase II pilot protocol gate established.
 - Phase II empirical research not begun.
+- Phase II empirical research completed: none.
