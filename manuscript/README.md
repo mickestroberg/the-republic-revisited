@@ -11,3 +11,5 @@ The completed [`Phase I interpretive checkpoint`](../reflection/phase-1/) record
 The [`outline`](outline.md) now adopts an outline-level opening architecture beginning with a child's fairness objection and a campfire thought experiment about legitimacy. It is not a drafted preface. Publication still requires dedicated developmental, anthropological, and historical verification concerning children's fairness judgements, small-scale societies, representation, Plato, Hobbes, Olson, Michels, scientific revision, and any biological examples.
 
 Future chapters should be organised around questions and mechanisms rather than essentialised types such as “the fairness instinct,” “the status animal,” “the tribal animal,” “irrational voters,” or “collective stupidity.”
+
+The draft [`Phase II cooperation scoping checkpoint`](../research/02-cooperation/) maps future book questions about contribution, commitment, cheating, punishment, repair, commons, scale, collusion, and capture. Its [`public-output mapping`](../research/02-cooperation/public-output-mapping.md) is planning material only: Phase II empirical research has not begun, and no chapter claim is authorised.
