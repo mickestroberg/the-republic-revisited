@@ -12,7 +12,8 @@ Project reviews are dated assessment records, not substitutes for canonical sour
 - [`canonical-project-reframing-review.md`](canonical-project-reframing-review.md) — assessment of the canonical scope, comparison lens, reproduction, capture, and public-output reframing.
 - [`phase-2-scoping-review.md`](phase-2-scoping-review.md) — assessment of the Phase II cooperation scope, research architecture, and founder-discussion readiness.
 - [`phase-2-pilot-protocol-review.md`](phase-2-pilot-protocol-review.md) — assessment of the pre-launch Pilot A protocol gate; Pilot B remains unlaunched.
+- [`phase-2-pilot-a-protocol-review.md`](phase-2-pilot-a-protocol-review.md) — assessment of the structured open-access Pilot A protocol and founder-review readiness.
 - [`project-constitution-review.md`](project-constitution-review.md) — assessment of the repository's constitutional identity, corrigibility, governance, releases, and participation model.
 - [`central-research-question-review.md`](central-research-question-review.md) — assessment of the canonical working question and its capacity to guide later phases without assuming an institutional answer.
 
-The foundational research programme is complete. The project constitution, central research question, Phase II scoping, and pilot protocol gate are established. No empirical Phase II research has begun or been completed. No review in this directory begins empirical research or authorises detailed institutional design.
+The foundational research programme is complete. The project constitution, central research question, Phase II scoping, and pilot protocol gate are established. The Pilot A open-access protocol is in draft. No empirical Phase II research has begun or been completed. No review in this directory begins empirical research or authorises detailed institutional design.

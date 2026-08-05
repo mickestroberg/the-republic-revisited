@@ -1,6 +1,6 @@
 # Phase II — Cooperation
 
-**Status: Phase II scoping and protocol gate established — no empirical Phase II research begun**
+**Status: Phase II scoping established; Pilot A open-access protocol in draft — no empirical Phase II research begun**
 
 ## Why Phase II follows Phase I
 
@@ -52,6 +52,7 @@ The project therefore evaluates the mechanism and the resulting arrangement sepa
 - [`public-output-mapping.md`](public-output-mapping.md) — non-canonical book and podcast destinations.
 - [`open-questions.md`](open-questions.md) — questions not answered by scoping.
 - [`pilot-protocol/`](pilot-protocol/) — established gate that bounds the future executable empirical Pilot A protocol.
+- [`pilot-a-reciprocity/`](pilot-a-reciprocity/) — draft prospective protocol for the structured open-access Pilot A review; no planned query has been executed.
 
 ## Exclusions
 
@@ -74,5 +75,6 @@ This checkpoint does not:
 - Central research question established.
 - Phase II scoping completed.
 - Phase II pilot protocol gate established.
+- Phase II Pilot A open-access protocol in draft.
 - Phase II empirical research not begun.
 - Phase II empirical research completed: none.
