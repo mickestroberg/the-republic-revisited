@@ -1,0 +1,55 @@
+# Phase II Pilot A: Reciprocity, Commitment, and Trust Calibration
+
+Status: Pilot A protocol — no empirical research begun
+
+Pilot A is the first prospective empirical pilot in Phase II. It follows the completed Phase I account of human capacities and constraints and the Phase II cooperation scoping checkpoint. The pilot studies cooperation before breach: how prior contribution, anticipated interaction, commitment, assurance, and evidence of trustworthiness shape coordinated contribution before an acknowledged violation has occurred.
+
+The pilot is designated a **Structured open-access scoping review**. Its search and screening process will be prospective and documented; exact queries will be preserved; source selection will be auditable; and claim formation will remain evidence-graded and scope-controlled. Coverage cannot be assumed equivalent to a systematic review using multiple subscription indexes.
+
+Open accessibility improves reproducibility and participation, but it may introduce coverage and selection biases. These limitations must remain visible in every later synthesis.
+
+## Why this pilot comes first
+
+Pilot A tests whether the Phase II research architecture can distinguish cooperation from neighbouring phenomena before studying what follows breach. It covers three connected areas:
+
+1. reciprocity and repeated interaction;
+2. commitment and assurance; and
+3. trust calibration.
+
+These areas contrast individual, interactional, organisational, institutional, and ecological settings while sharing tractable questions about expectations, conditionality, verification, exit, power, and distribution. Pilot B, which concerns sanction, compensation, restoration, conflict, and repair after breach, is outside this protocol and remains unauthorised.
+
+## Open-access architecture
+
+The project has no institutional access to PsycINFO, Scopus, Web of Science, EconLit, or comparable subscription indexes. Pilot A therefore uses open discovery metadata, lawful open-full-text routes, explicit retrieval statuses, and transparent limitations. Subscription indexes may be considered only as future extensions if a contributor later obtains legitimate access. They are not required, and this protocol does not imply that they have been searched.
+
+## Included and excluded work
+
+This directory defines the prospective workflow, questions, construct boundaries, planned queries, screening rules, blank extraction schema, calibration plan, stopping rules, risks, and launch checklist. It contains no search results, source records, claim syntheses, evidence grades, or Phase II empirical claims.
+
+Before the first search, this protocol must be reviewed, merged, technically prepared, frozen, and explicitly authorised through the unchecked [readiness checklist](readiness-checklist.md).
+
+## Governing documents
+
+- [Central research question](../../../project/central-research-question.md)
+- [Phase II founder decisions](../founder-decisions.md)
+- [Phase II pilot protocol gate](../pilot-protocol/README.md)
+- [Phase I prerequisites](../phase-1-prerequisites.md)
+- [Evidence protocol](../../../docs/evidence-protocol.md)
+- [Phase II normative boundaries](../normative-boundaries.md)
+
+Pilot A has not begun. This directory currently contains only its prospective empirical protocol.
+
+## Protocol documents
+
+- [Protocol](protocol.md)
+- [Research questions](research-questions.md)
+- [Construct and scope map](construct-and-scope-map.md)
+- [Search plan](search-plan.md)
+- [Planned queries](planned-queries.md)
+- [Screening and retrieval](screening-and-retrieval.md)
+- [Extraction and synthesis](extraction-and-synthesis.md)
+- [Calibration plan](calibration-plan.md)
+- [Comparative boundary](comparative-boundary.md)
+- [Stopping and completion](stopping-and-completion.md)
+- [Risk register](risk-register.md)
+- [Readiness checklist](readiness-checklist.md)
