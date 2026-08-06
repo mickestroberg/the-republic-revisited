@@ -41,6 +41,7 @@ Pilot A has not begun. This directory currently contains only its prospective em
 
 ## Protocol documents
 
+- [First empirical question](first-empirical-question.md) — pre-search refinement of Pilot A's orienting question.
 - [Protocol](protocol.md)
 - [Research questions](research-questions.md)
 - [Construct and scope map](construct-and-scope-map.md)
