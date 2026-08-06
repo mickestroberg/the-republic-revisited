@@ -57,6 +57,6 @@ Where a future pilot implementation conflicts with this gate, the work must stop
 ## Current launch status
 
 - Protocol gate: established as part of the completed foundational programme.
-- Pilot A: not begun and not authorised; its [executable empirical protocol](../pilot-a-reciprocity/) is in draft and no planned query has been executed.
+- Pilot A: [protocol](../pilot-a-reciprocity/) approved; bounded Structured open-access discovery pass in draft; full evidence search not begun or authorised.
 - Pilot B: not authorised; no launch recommendation permitted in this checkpoint.
 - Comparative track: not authorised; budget defined but no entitlement to use it.

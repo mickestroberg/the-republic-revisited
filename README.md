@@ -149,7 +149,7 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`project/`](project/) — the central research question and the repository's constitutional identity, governance, corrigibility, release, and participation documents.
 - [`research/`](research/) — the main research programmes, from human nature to institutional prototypes.
 - [`research/01-human-nature/`](research/01-human-nature/) — Phase I scoping, search, source-extraction, synthesis, and calibration architecture.
-- [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping and the pilot protocol gate are established; the [`Pilot A open-access protocol`](research/02-cooperation/pilot-a-reciprocity/) is in draft and no empirical Phase II research has begun.
+- [`research/02-cooperation/`](research/02-cooperation/) — Phase II scoping and the pilot protocol gate are established; the [`Pilot A protocol`](research/02-cooperation/pilot-a-reciprocity/) is approved and its Structured open-access discovery pass is in draft; the full evidence search and Pilot B have not begun.
 - [`references/`](references/) — bibliographic material and source-management notes.
 - [`notes/`](notes/) — provisional working notes that have not yet entered the research synthesis.
 - [`manuscript/`](manuscript/) — the developing book structure and chapter drafts.
@@ -170,13 +170,14 @@ The concise [`research principles`](docs/research-principles.md) are the project
 - [`reviews/phase-2-scoping-review.md`](reviews/phase-2-scoping-review.md) — assessment of the draft Phase II cooperation scope and founder-discussion readiness.
 - [`reviews/phase-2-pilot-protocol-review.md`](reviews/phase-2-pilot-protocol-review.md) — assessment of the pre-launch protocol gate and Pilot A founder-discussion readiness.
 - [`reviews/phase-2-pilot-a-protocol-review.md`](reviews/phase-2-pilot-a-protocol-review.md) — assessment of the prospective open-access Pilot A protocol.
+- [`reviews/pilot-a-discovery-review.md`](reviews/pilot-a-discovery-review.md) — assessment of the bounded Pilot A discovery pass and full-search revision readiness.
 - [`reviews/`](reviews/) — indexed phase and tranche assessment records.
 
 ## Current status
 
-**The foundational research programme is completed. The project constitution and central research question are established. The Phase II Pilot A open-access protocol is in draft. No empirical Phase II research has begun or been completed.**
+**The foundational research programme is completed. The project constitution and central research question are established. The Pilot A protocol is approved; its Structured open-access discovery pass is in draft; the full Pilot A evidence search and Pilot B have not begun.**
 
-Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The [`Phase II cooperation checkpoint`](research/02-cooperation/) records the adopted scope, founder decisions, and established [`pilot protocol gate`](research/02-cooperation/pilot-protocol/). The prospective [`Pilot A protocol`](research/02-cooperation/pilot-a-reciprocity/) now defines a structured open-access scoping review but does not authorise its first search. No Phase II empirical research or detailed institutional design has begun.
+Phase I’s ten mechanism families are integrated in the [`final synthesis`](research/01-human-nature/final-synthesis/). Its 27-entry map is sufficient material knowledge for later research without being a complete or universal theory of human nature. The [`Phase II cooperation checkpoint`](research/02-cooperation/) records the adopted scope, founder decisions, and established [`pilot protocol gate`](research/02-cooperation/pilot-protocol/). The approved [`Pilot A protocol`](research/02-cooperation/pilot-a-reciprocity/) now contains a draft, bounded discovery pass that maps terminology, disciplines, frameworks, and full-search revisions without creating canonical claims. No full Phase II evidence search or detailed institutional design has begun.
 
 The completed [`Phase I interpretive checkpoint`](reflection/phase-1/) records the non-canonical interpretation and founder decisions that precede this canonical reframing. It does not alter Phase I evidence records, authorise design, or begin Phase II.
 

@@ -29,7 +29,7 @@ Each raw response must:
 - contain the unmodified official API response for the logged request;
 - be accompanied by an entry in [`executed-search-log.md`](executed-search-log.md) recording the exact request, execution time, filters, count, pagination or sample, export method, and reason;
 - receive a SHA-256 checksum in the search log;
-- exclude credentials, private configuration, and inaccessible full text; and
+- exclude credentials, access-identification contact parameters, private configuration, and inaccessible full text; and
 - remain immutable after logging, with any corrected request receiving a new query identifier and file.
 
 Normalized screening data and selected discovery records belong in Markdown files in this directory, not in a rewritten “raw” export. This amendment governs only the bounded discovery pass and does not freeze the later full-search storage design.
