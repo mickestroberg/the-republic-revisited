@@ -1,8 +1,14 @@
 # Phase II Pilot A: Reciprocity, Commitment, and Trust Calibration
 
-Status: Pilot A protocol — no empirical research begun
+Status: Pilot A protocol — approved; no empirical research begun
 
 Pilot A is the first prospective empirical pilot in Phase II. It follows the completed Phase I account of human capacities and constraints and the Phase II cooperation scoping checkpoint. The pilot studies cooperation before breach: how prior contribution, anticipated interaction, commitment, assurance, and evidence of trustworthiness shape coordinated contribution before an acknowledged violation has occurred.
+
+Its approved, corrigible working question is:
+
+> **Under what conditions do relatively autonomous human actors become responsive to one another in ways that enable, sustain, revise, or prevent relationships of interdependence?**
+
+Responsiveness is a candidate organising concept to be tested during discovery, not an established mechanism.
 
 The pilot is designated a **Structured open-access scoping review**. Its search and screening process will be prospective and documented; exact queries will be preserved; source selection will be auditable; and claim formation will remain evidence-graded and scope-controlled. Coverage cannot be assumed equivalent to a systematic review using multiple subscription indexes.
 
@@ -26,7 +32,7 @@ The project has no institutional access to PsycINFO, Scopus, Web of Science, Eco
 
 This directory defines the prospective workflow, questions, construct boundaries, planned queries, screening rules, blank extraction schema, calibration plan, stopping rules, risks, and launch checklist. It contains no search results, source records, claim syntheses, evidence grades, or Phase II empirical claims.
 
-Before the first search, this protocol must be reviewed, merged, technically prepared, frozen, and explicitly authorised through the unchecked [readiness checklist](readiness-checklist.md).
+Before the full evidence search, this protocol must be merged, technically prepared, revised after discovery, frozen, and explicitly authorised through the [readiness checklist](readiness-checklist.md). The limited discovery pass has its own bounded authorisation and cannot launch the full search by implication.
 
 ## Governing documents
 
@@ -37,11 +43,12 @@ Before the first search, this protocol must be reviewed, merged, technically pre
 - [Evidence protocol](../../../docs/evidence-protocol.md)
 - [Phase II normative boundaries](../normative-boundaries.md)
 
-Pilot A has not begun. This directory currently contains only its prospective empirical protocol.
+The Pilot A protocol is approved. No empirical search has begun in this protocol branch. A separate, bounded Structured open-access discovery pass may begin only after merge and tagging; the full Pilot A evidence search remains unauthorised.
 
 ## Protocol documents
 
-- [First empirical question](first-empirical-question.md) — pre-search refinement of Pilot A's orienting question.
+- [Founder decisions](founder-decisions.md) — approved first-question, actor-scope, concept-status, and boundary decisions.
+- [First empirical question](first-empirical-question.md) — approved corrigible question for the discovery pass.
 - [Protocol](protocol.md)
 - [Research questions](research-questions.md)
 - [Construct and scope map](construct-and-scope-map.md)
