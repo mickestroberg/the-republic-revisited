@@ -1,6 +1,6 @@
 # Phase II Pilot A Protocol Review
 
-Status: Protocol review — no empirical Phase II research begun
+Status: Pilot A protocol review — approved; no empirical Phase II research begun
 
 ## Review object
 
@@ -48,13 +48,21 @@ The comparative-living-systems track defaults to zero source effort. Activation 
 
 ### Premature-start controls
 
-The launch checklist is entirely unchecked. Protocol approval, merge, technical preparation, frozen queries, storage and screening decisions, risk review, and explicit authorisation are all required before execution. Stopping and completion rules distinguish query exhaustion, inaccessible coverage, claim withholding, pilot completion, and infeasibility. The protocol therefore prevents its own adoption from silently becoming the first search.
+The launch checklist records completed founder-review and protocol-approval controls while leaving post-merge, technical, storage, screening, and full-search launch items unchecked. Stopping and completion rules distinguish query exhaustion, inaccessible coverage, claim withholding, pilot completion, and infeasibility. The protocol therefore prevents its own adoption or the bounded discovery pass from silently becoming the full search.
 
-## Remaining founder decisions and access limitations
+## Founder decisions and remaining access limitations
 
-Founder review should confirm:
+Founder review has confirmed:
 
-- the breadth of the nine planned query families;
+- the working empirical question and its corrigible status;
+- the primary actor scope of human individuals, dyads, and small groups;
+- interdependence terminology and process language that does not presume voluntary entry;
+- the boundary between ordinary revision in Pilot A and breach or repair in Pilot B;
+- responsiveness as a candidate concept rather than an assumed mechanism; and
+- a bounded Structured open-access discovery pass before any full evidence search.
+
+The discovery pass must still determine:
+
 - the future screening and record-management tools;
 - the method for preserving raw exports and contemporaneous search logs;
 - whether public contact information may be used for polite API access;
@@ -62,7 +70,7 @@ Founder review should confirm:
 - the procedure and response window for lawful author-manuscript requests; and
 - who records explicit Pilot A launch authorisation.
 
-Technical access, export, pagination, and platform syntax remain to be tested without Pilot A vocabulary. OpenAlex may require a free API key, and no key or private configuration may enter the repository. Open discovery cannot eliminate subscription-index, full-text, language, metadata, ranking, or disciplinary coverage biases.
+Technical access, export, pagination, and platform syntax remain to be tested through the bounded discovery pass. OpenAlex may require a free API key; if unavailable, the approved alternatives must be used and the limitation documented. No key or private configuration may enter the repository. Open discovery cannot eliminate subscription-index, full-text, language, metadata, ranking, or disciplinary coverage biases.
 
 ## Validation expectations
 
@@ -70,6 +78,6 @@ Before this protocol is proposed for merge, validation must confirm that all pro
 
 ## Recommendation
 
-**Ready for founder review.**
+**Approve Pilot A protocol.**
 
-This recommendation approves discussion of the prospective protocol. It does not approve merge, check any launch item, execute a query, or authorise Pilot A. After founder review, accepted revisions and the remaining technical preparations must pass through the recorded launch gate.
+The founder decisions resolve the first-question issues and preserve responsiveness as a candidate rather than a conclusion. The protocol may be merged and tagged, after which the separately bounded Structured open-access discovery pass may begin. This recommendation does not authorise the full Pilot A evidence search, evidence grading, canonical claim formation, comparative-living-systems work, Pilot B, or institutional design.
