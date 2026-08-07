@@ -36,6 +36,7 @@ Normalized screening data and selected discovery records belong in Markdown file
 
 ## Discovery documents
 
+- [Founder decisions](founder-decisions.md)
 - [Executed search log](executed-search-log.md)
 - [Discovery records](discovery-records.md)
 - [Terminology map](terminology-map.md)
