@@ -1,6 +1,6 @@
 # Phase II Pilot A: Reciprocity, Commitment, and Trust Calibration
 
-Status: Pilot A protocol — approved; no empirical research begun
+Status: Pilot A protocol approved — discovery pass completed in draft; full-search protocol and query freeze revised in draft; full evidence search not begun
 
 Pilot A is the first prospective empirical pilot in Phase II. It follows the completed Phase I account of human capacities and constraints and the Phase II cooperation scoping checkpoint. The pilot studies cooperation before breach: how prior contribution, anticipated interaction, commitment, assurance, and evidence of trustworthiness shape coordinated contribution before an acknowledged violation has occurred.
 
@@ -30,7 +30,7 @@ The project has no institutional access to PsycINFO, Scopus, Web of Science, Eco
 
 ## Included and excluded work
 
-This directory defines the prospective workflow, questions, construct boundaries, planned queries, screening rules, blank extraction schema, calibration plan, stopping rules, risks, and launch checklist. It contains no search results, source records, claim syntheses, evidence grades, or Phase II empirical claims.
+The protocol documents define the prospective workflow, questions, construct boundaries, planned queries, screening rules, blank extraction schema, calibration plan, stopping rules, risks, and launch checklist. The [`discovery/`](discovery/) subdirectory contains a bounded execution log, provisional discovery records, maps, and a non-canonical synthesis. It contains no canonical source record, claim synthesis, evidence grade, or Phase II empirical claim.
 
 Before the full evidence search, this protocol must be merged, technically prepared, revised after discovery, frozen, and explicitly authorised through the [readiness checklist](readiness-checklist.md). The limited discovery pass has its own bounded authorisation and cannot launch the full search by implication.
 
@@ -43,7 +43,7 @@ Before the full evidence search, this protocol must be merged, technically prepa
 - [Evidence protocol](../../../docs/evidence-protocol.md)
 - [Phase II normative boundaries](../normative-boundaries.md)
 
-The Pilot A protocol is approved. No empirical search has begun in this protocol branch. A separate, bounded Structured open-access discovery pass may begin only after merge and tagging; the full Pilot A evidence search remains unauthorised.
+The Pilot A protocol is approved and tagged. The separate Structured open-access discovery pass is completed in draft. Its [founder decisions](discovery/founder-decisions.md) inform a revised [full-search protocol and draft query freeze](full-search-protocol/). The readiness review requires a bounded four-test logging remediation before founder launch authorisation. The full Pilot A evidence search remains unbegun and unauthorised. Pilot B remains unbegun.
 
 ## Protocol documents
 
@@ -61,3 +61,13 @@ The Pilot A protocol is approved. No empirical search has begun in this protocol
 - [Stopping and completion](stopping-and-completion.md)
 - [Risk register](risk-register.md)
 - [Readiness checklist](readiness-checklist.md)
+
+## Discovery pass
+
+- [Structured open-access discovery pass](discovery/) — bounded search log, 23 provisional records, terminology and discipline maps, framework assessment, responsiveness assessment, proposed scope revision, and readiness review inputs.
+
+## Full-search revision
+
+- [Discovery founder decisions](discovery/founder-decisions.md) — interdependence anchor, responsiveness decomposition, actor strata, mechanism independence, and normative separation.
+- [Full-search protocol revision](full-search-protocol/) — discipline blocks, precision tests, 13 frozen future queries, extraction and calibration revisions, stopping rules, and launch gate.
+- [Full-search readiness review](../../../reviews/pilot-a-full-search-readiness-review.md) — recommends a small additional four-query precision test before founder authorisation.

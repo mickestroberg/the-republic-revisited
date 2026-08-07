@@ -65,7 +65,7 @@ It must also record degree of intentionality, responsiveness to others, strategi
 
 ## Institutional reciprocity
 
-[Institutional reciprocity](../founder-decisions.md#decision-10--institutional-reciprocity) is a project hypothesis about reciprocal obligations when institutions require coordinated contribution from relatively autonomous individuals. Pilot A may examine whether existing evidence informs justification, transparency, contestability, influence, informational symmetry, burden distribution, accountability, or corrigibility.
+[Institutional reciprocity](../founder-decisions.md#decision-10-institutional-reciprocity) is a project hypothesis about reciprocal obligations when institutions require coordinated contribution from relatively autonomous individuals. Pilot A may examine whether existing evidence informs justification, transparency, contestability, influence, informational symmetry, burden distribution, accountability, or corrigibility.
 
 The pilot must not presume that these features form one established mechanism or accepted academic construct. Claim formation may be withheld if the literature does not support a bounded synthesis or if the project's concept exceeds the evidence.
 

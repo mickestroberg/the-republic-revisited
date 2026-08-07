@@ -45,7 +45,7 @@ Completed outputs:
 
 ## Phase I — Human nature as institutional material
 
-**Current status:** Completed with documented limitations. Phase II has not begun.
+**Current status:** Completed with documented limitations. Phase II Pilot A protocol is approved and its discovery pass is in draft; the full evidence search has not begun.
 
 Purpose:
 
@@ -88,7 +88,7 @@ It does not make society an organism or biological evidence authoritative for po
 
 ## Phase II — Cooperation
 
-**Current status:** Scoping and the pilot protocol gate are established. The Pilot A open-access protocol is in draft; empirical research has not begun.
+**Current status:** Scoping and the pilot protocol gate are established. The Pilot A open-access protocol is approved; the discovery pass is completed in draft; the full-search protocol and 13-query set are revised and frozen in draft. A bounded precision-test remediation remains before founder authorisation. The full Pilot A evidence search and Pilot B have not begun.
 
 Purpose:
 
@@ -112,7 +112,7 @@ Primary deliverable:
 
 The completed [`Phase II scoping checkpoint`](../research/02-cooperation/) defines cooperation, normative boundaries, units, candidate families, Phase I prerequisites, protocol adaptations, completion options, and open research questions. It creates no empirical Phase II record or claim.
 
-Founder decisions adopt the six-family completion target, coordinated contribution classifications, dual pilot sequence, roughly ten-percent comparative management budget, and institutional reciprocity as a project hypothesis. The established [`pilot protocol gate`](../research/02-cooperation/pilot-protocol/) bounds future work. The draft [`Pilot A open-access protocol`](../research/02-cooperation/pilot-a-reciprocity/) operationalises that gate as a structured open-access scoping review. It must be reviewed, merged, technically prepared, frozen, and expressly authorised before any search. Pilot B remains unlaunched.
+Founder decisions adopt the six-family completion target, coordinated contribution classifications, dual pilot sequence, roughly ten-percent comparative management budget, and institutional reciprocity as a project hypothesis. The established [`pilot protocol gate`](../research/02-cooperation/pilot-protocol/) bounds future work. The approved [`Pilot A open-access protocol`](../research/02-cooperation/pilot-a-reciprocity/) operationalises that gate as a structured open-access scoping review. Its bounded [`discovery pass`](../research/02-cooperation/pilot-a-reciprocity/discovery/) maps the landscape without answering the substantive question. The revised [`full-search protocol`](../research/02-cooperation/pilot-a-reciprocity/full-search-protocol/) records 25 bounded precision executions and freezes 13 future queries in draft. The readiness review requires a separate four-test logging remediation and explicit founder authorisation before the full search. Pilot B remains unlaunched.
 
 Comparative living systems may contribute through a small, separately indexed evidence track where it clarifies bounded questions such as partner choice, mutualism, division of labour, policing, conflict between levels, free-riding, reproduction control, distributed coordination, or major evolutionary transitions. Human cooperation evidence remains canonical for human institutional claims. A larger comparison programme requires a future review decision and must not displace Phase II's primary subject.
 
