@@ -67,5 +67,13 @@ Testing must make visible:
 
 ## Execution ledger
 
-The ledger will be populated only by the bounded test stage. No entry authorises later full-search execution.
+The bounded stage used all **25** permitted executions. The complete [precision-test log](precision-test-log.md) distinguishes usable sampled windows from two early logging failures. No entry authorises later full-search execution.
 
+| Executions | Blocks | Outcome |
+|---|---|---|
+| PA-PT-01--06 | 1--3 | Requests executed; local serialization failed before the response record was retained |
+| PA-PT-07--12 | 1--3 | Exact reruns executed; direct output exceeded the retained response window |
+| PA-PT-13--24 | 4--9 | Counts and sampled windows retained |
+| PA-PT-25 | 9 | Bounded revision test retained; precision remained weak |
+
+The first twelve executions remain charged to the budget. Their missing response fields are marked `unavailable`; they have not been reconstructed or silently rerun. This deviation prevents the review from treating blocks 1--3 as fully auditable precision tests, even though their syntax executed and discovery records independently show the relevant vocabularies.
