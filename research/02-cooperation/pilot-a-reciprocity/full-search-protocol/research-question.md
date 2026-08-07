@@ -53,4 +53,3 @@ This is a protocol sequence, not an empirical causal model.
 Pilot A covers adult dyads, small human groups, and developmental dyads as separate strata. It examines pre-breach reciprocity and repeated interaction, trust and assurance, commitment, perceived and enacted response, strategic adaptation, and a bounded communicative lens.
 
 It does not explain states, constitutions, markets, political systems, institutional architectures, serious post-breach repair, non-human systems, or detailed institutional design.
-

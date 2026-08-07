@@ -42,4 +42,3 @@ Record actor stratum, provisional construct stratum, relationship type, study se
 ## Review and quality control
 
 The future screening tool, reviewer assignment, conflict procedure, and machine-assistance boundary must be recorded before launch. Automation may prioritise or flag but cannot silently exclude. A calibration sample across all actor strata precedes production screening.
-

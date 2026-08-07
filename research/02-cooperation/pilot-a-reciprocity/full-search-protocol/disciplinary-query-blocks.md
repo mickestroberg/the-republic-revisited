@@ -106,4 +106,3 @@ The full search uses nine bounded blocks rather than one multi-concept query. Ca
 ## Cross-cutting variation strategy
 
 Culture, power, asymmetry, field setting, longitudinal design, and developmental variation are not a tenth undifferentiated block. Each core block receives targeted modifiers during full search or bounded supplementary discovery. Modifier use and any result-volume expansion must be frozen prospectively.
-

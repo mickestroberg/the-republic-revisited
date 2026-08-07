@@ -1,6 +1,6 @@
 # Phase II — Cooperation
 
-**Status: Pilot A protocol approved; structured open-access discovery pass in draft — full Pilot A evidence search not begun; Pilot B not begun**
+**Status: Pilot A protocol approved; discovery pass completed in draft; full-search protocol revised and query set frozen in draft — full Pilot A evidence search not begun; Pilot B not begun**
 
 ## Why Phase II follows Phase I
 
@@ -52,7 +52,7 @@ The project therefore evaluates the mechanism and the resulting arrangement sepa
 - [`public-output-mapping.md`](public-output-mapping.md) — non-canonical book and podcast destinations.
 - [`open-questions.md`](open-questions.md) — questions not answered by scoping.
 - [`pilot-protocol/`](pilot-protocol/) — established gate that bounds the future executable empirical Pilot A protocol.
-- [`pilot-a-reciprocity/`](pilot-a-reciprocity/) — approved Pilot A protocol and draft Structured open-access discovery pass; the full evidence search has not begun.
+- [`pilot-a-reciprocity/`](pilot-a-reciprocity/) — approved Pilot A protocol, completed draft discovery pass, and revised full-search protocol with a draft 13-query freeze; a bounded precision-test remediation remains before launch authorisation.
 
 ## Exclusions
 
@@ -76,7 +76,9 @@ This checkpoint does not:
 - Phase II scoping completed.
 - Phase II pilot protocol gate established.
 - Phase II Pilot A open-access protocol approved.
-- Structured open-access discovery pass in draft.
+- Structured open-access discovery pass completed in draft.
+- Full-search protocol revised and query set frozen in draft.
+- Full-search readiness review requires a bounded four-test remediation before founder authorisation.
 - Full Pilot A evidence search not begun.
 - Pilot B not begun.
 - Phase II empirical research completed: none.

@@ -8,7 +8,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** The structure of interpersonal situations and the ways outcomes and options depend on actors' joint conduct.
 - **Explanatory mechanism:** Objective situation dimensions interact with motives, transformations, expectations, and repeated interaction patterns.
-- **Evidence programme:** Social-psychological experiments, relationship studies, taxonomies of situations, and reviews such as [PA-DR-004](discovery-records.md#pa-dr-004--interdependence-theory-review) and [PA-DR-005](discovery-records.md#pa-dr-005--why-interdependence-theory).
+- **Evidence programme:** Social-psychological experiments, relationship studies, taxonomies of situations, and reviews such as [PA-DR-004](discovery-records.md#pa-dr-004-interdependence-theory-review) and [PA-DR-005](discovery-records.md#pa-dr-005-why-interdependence-theory).
 - **Strengths:** Begins with relation structure; distinguishes given preferences from transformed motives; handles asymmetry and repeated patterns in principle.
 - **Limitations:** Programme-centred reviews may understate power, imposed dependence, culture, or institutional history; terminology can be abstract.
 - **Fit:** Very high for the relational object of the working question.
@@ -18,7 +18,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** How cooperative, competitive, or individualistic goal structures shape interaction and outcomes.
 - **Explanatory mechanism:** Goal interdependence changes promotive or oppositional interaction, effort, and peer relations.
-- **Evidence programme:** Educational and small-group experiments and meta-analyses, represented by [PA-DR-006](discovery-records.md#pa-dr-006--social-interdependence-meta-analysis).
+- **Evidence programme:** Educational and small-group experiments and meta-analyses, represented by [PA-DR-006](discovery-records.md#pa-dr-006-social-interdependence-meta-analysis).
 - **Strengths:** Measurable structural manipulations; small-group and developmental evidence; explicit alternatives to cooperation.
 - **Limitations:** Often tied to achievement settings; may embed favourable outcome expectations; terminology overlaps but is not identical to interpersonal interdependence theory.
 - **Fit:** High for small groups and task relations, lower for relationship formation generally.
@@ -28,7 +28,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Conditional behaviour under repeated, observed, or strategically linked interaction.
 - **Explanatory mechanism:** Future interaction, beliefs, incentives, reputation, communication, and response strategies alter current choices.
-- **Evidence programme:** Laboratory and field games, formal models, surveys, and meta-analyses; see [PA-DR-011](discovery-records.md#pa-dr-011--infinitely-repeated-games-survey) and [PA-DR-012](discovery-records.md#pa-dr-012--communication-in-social-dilemmas).
+- **Evidence programme:** Laboratory and field games, formal models, surveys, and meta-analyses; see [PA-DR-011](discovery-records.md#pa-dr-011-infinitely-repeated-games-survey) and [PA-DR-012](discovery-records.md#pa-dr-012-communication-in-social-dilemmas).
 - **Strengths:** Precise manipulations and outcomes; explicit counterfactuals; mature treatment of repeated interaction.
 - **Limitations:** Experimental abstraction; cooperation can be reduced to contribution rates; relational meaning, care, power, and culture may be thin.
 - **Fit:** High for strategic behavioural adaptation, partial for the wider question.
@@ -38,7 +38,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Expectations, willingness to accept vulnerability, reliance, and safeguards under uncertainty.
 - **Explanatory mechanism:** Perceived trustworthiness, risk, conflict, information, experience, guarantees, and relationship context alter reliance or trust judgements.
-- **Evidence programme:** Trust games, scales, field studies, health relationships, and meta-analyses; see [PA-DR-013](discovery-records.md#pa-dr-013--trust-conflict-and-cooperation), [PA-DR-014](discovery-records.md#pa-dr-014--human-trust-meta-analysis), and [PA-DR-016](discovery-records.md#pa-dr-016--trusting-patientphysician-relationships).
+- **Evidence programme:** Trust games, scales, field studies, health relationships, and meta-analyses; see [PA-DR-013](discovery-records.md#pa-dr-013-trust-conflict-and-cooperation), [PA-DR-014](discovery-records.md#pa-dr-014-human-trust-meta-analysis), and [PA-DR-016](discovery-records.md#pa-dr-016-trusting-patientphysician-relationships).
 - **Strengths:** Mature measures and reviews; explicit uncertainty and vulnerability; field and asymmetric relations.
 - **Limitations:** Trust, reliance, confidence, and trustworthiness are inconsistently separated; broad models may aggregate human–human and human–automation evidence.
 - **Fit:** High as a neighbouring construct and possible antecedent, not a synonym for responsiveness.
@@ -48,7 +48,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Persistence orientation, investments, alternatives, satisfaction, pledges, or constraints on future conduct.
 - **Explanatory mechanism:** In relationship science, satisfaction, investments, and alternatives shape commitment; strategic traditions use credibility, cost, and constraint.
-- **Evidence programme:** Investment Model scales, longitudinal relationship research, meta-analyses, bargaining, and signalling studies; see [PA-DR-008](discovery-records.md#pa-dr-008--investment-model-meta-analysis), [PA-DR-009](discovery-records.md#pa-dr-009--updated-investment-model-meta-analysis), and [PA-DR-010](discovery-records.md#pa-dr-010--cognitive-interdependence).
+- **Evidence programme:** Investment Model scales, longitudinal relationship research, meta-analyses, bargaining, and signalling studies; see [PA-DR-008](discovery-records.md#pa-dr-008-investment-model-meta-analysis), [PA-DR-009](discovery-records.md#pa-dr-009-updated-investment-model-meta-analysis), and [PA-DR-010](discovery-records.md#pa-dr-010-cognitive-interdependence).
 - **Strengths:** Established empirical programme; clear persistence and uncertainty questions; measurable determinants.
 - **Limitations:** One word spans attitude, promise, obligation, equilibrium device, and constraint; voluntary and imposed commitments can be conflated.
 - **Fit:** High for sustaining and revising relations; incomplete for initial responsiveness.
@@ -58,7 +58,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Joint goals, shared intentions, mutual knowledge, or normative relations created by acting together.
 - **Explanatory mechanism:** Coordinated attention, intention-reading, shared plans, and possibly obligations enable joint action.
-- **Evidence programme:** Developmental experiments, joint-action tasks, comparative work, and philosophical accounts; [PA-DR-017](discovery-records.md#pa-dr-017--shared-intentionality) is an orientation lead.
+- **Evidence programme:** Developmental experiments, joint-action tasks, comparative work, and philosophical accounts; [PA-DR-017](discovery-records.md#pa-dr-017-shared-intentionality) is an orientation lead.
 - **Strengths:** Makes participant understanding and joint agency visible; connects development and communication.
 - **Limitations:** “Joint commitment” is partly philosophical while “shared intentionality” is a disputed developmental construct; comparative content exceeds the active budget.
 - **Fit:** Moderate to high for communicative and developmental forms, low as a general explanation of all interdependence.
@@ -68,7 +68,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Perceived or enacted understanding, validation, caring, sensitivity, and adjustment by a partner.
 - **Explanatory mechanism:** Disclosure, motives, attention, interpretation, and partner behaviour shape perceived responsiveness and relational outcomes.
-- **Evidence programme:** Scales, dyadic surveys, diaries, longitudinal studies, and experiments; see [PA-DR-001](discovery-records.md#pa-dr-001--creating-good-relationships), [PA-DR-002](discovery-records.md#pa-dr-002--perceived-responsiveness-and-insensitivity-scale), and [PA-DR-003](discovery-records.md#pa-dr-003--responsiveness-after-failure).
+- **Evidence programme:** Scales, dyadic surveys, diaries, longitudinal studies, and experiments; see [PA-DR-001](discovery-records.md#pa-dr-001-creating-good-relationships), [PA-DR-002](discovery-records.md#pa-dr-002-perceived-responsiveness-and-insensitivity-scale), and [PA-DR-003](discovery-records.md#pa-dr-003-responsiveness-after-failure).
 - **Strengths:** Uses the exact candidate term; measurable; explicitly interpersonal and dyadic.
 - **Limitations:** Often close-relationship-specific, perception-centred, and positively valenced; may not cover strategic adaptation, groups, or prevention of interdependence.
 - **Fit:** High for one form of responsiveness, insufficient as the whole pilot frame.
@@ -78,7 +78,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Culturally meaningful forms through which people organise social relationships.
 - **Explanatory mechanism:** Different relational models structure expectations, obligations, allocation, and interpretation.
-- **Evidence programme:** Anthropological comparison, social-psychological studies, scale development, and theoretical work; [PA-DR-007](discovery-records.md#pa-dr-007--relational-models-theory) is the landmark lead.
+- **Evidence programme:** Anthropological comparison, social-psychological studies, scale development, and theoretical work; [PA-DR-007](discovery-records.md#pa-dr-007-relational-models-theory) is the landmark lead.
 - **Strengths:** Preserves plural relational logics and cultural meaning; resists one universal cooperation vocabulary.
 - **Limitations:** Measurement validity, number and boundaries of models, and cross-cultural transport require current review; framework is broad.
 - **Fit:** High as a corrective to uniform terminology, moderate as a causal framework.
@@ -98,7 +98,7 @@ This assessment maps candidate frameworks without endorsing them. Dispositions g
 
 - **Core object:** Action oriented toward mutual understanding versus action oriented toward success through instrumental influence.
 - **Explanatory mechanism:** Different orientations to reasons, validity claims, incentives, threats, or other participants shape interaction.
-- **Evidence programme:** Normative and social theory, discourse and deliberation studies, communication research; [PA-DR-022](discovery-records.md#pa-dr-022--emotional-dimensions-of-reason-giving) is an empirical bridge rather than validation of the full distinction.
+- **Evidence programme:** Normative and social theory, discourse and deliberation studies, communication research; [PA-DR-022](discovery-records.md#pa-dr-022-emotional-dimensions-of-reason-giving) is an empirical bridge rather than validation of the full distinction.
 - **Strengths:** Makes reason-giving, participant status, and power visible; helps formulate competing response modes.
 - **Limitations:** Categories may mix motives, observable conduct, and normative evaluation; strategic and communicative elements can coexist; empirical superiority is not established.
 - **Fit:** Useful for a secondary question, too theory-laden and thinly operationalised to organise discovery.

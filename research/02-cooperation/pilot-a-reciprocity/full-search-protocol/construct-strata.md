@@ -25,4 +25,3 @@ Responsiveness is decomposed by asking what the actor responds to. Candidate tar
 ## Construct-status rule
 
 Every later record must state whether the source treats the focal construct as a relational structure, perception, capacity, disposition, behaviour, mechanism, moderator, outcome, or unresolved. Terminological identity is not mechanistic identity.
-

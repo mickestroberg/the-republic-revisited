@@ -46,4 +46,3 @@ These strategies compensate partially; they do not erase subscription-index, lan
 Every full-search execution will record query ID, platform, exact request, timestamp, filters, coverage dates, reported count, page or cursor state, export format, checksum, and deviation. Credentials and personal contact parameters remain outside the repository.
 
 Precision tests are recorded separately and cannot be imported into the full-search result set.
-

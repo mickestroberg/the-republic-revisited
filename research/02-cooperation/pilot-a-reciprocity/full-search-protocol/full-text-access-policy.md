@@ -40,4 +40,3 @@ The fourteen principal discovery records with unresolved access remain bibliogra
 ## Evidence boundary
 
 No inaccessible or abstract-only source may support an evidence claim. Material missingness can narrow or withhold claim formation and must appear in the final coverage assessment.
-

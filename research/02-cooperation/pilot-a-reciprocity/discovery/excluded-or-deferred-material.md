@@ -24,7 +24,7 @@ The remaining 203 title candidates yielded 23 principal records. The other 180 w
 ## Unit-of-analysis deferrals
 
 - Large organisations, interorganisational alliances, supply chains, states, markets, and constitutional orders were not eligible as primary units.
-- [PA-DR-021](discovery-records.md#pa-dr-021--collaboration-coordination-and-cooperation) was retained only because its terminology review may clarify human-level construct distinctions.
+- [PA-DR-021](discovery-records.md#pa-dr-021-collaboration-coordination-and-cooperation) was retained only because its terminology review may clarify human-level construct distinctions.
 - Institutional trust records were deferred unless they exposed a human dyadic or small-group mechanism.
 
 ## Pilot B and later-phase exclusions
