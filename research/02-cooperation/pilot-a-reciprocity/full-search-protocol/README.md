@@ -29,6 +29,7 @@ Pilot B, comparative living systems, canonical claim formation, evidence grading
 - [Disciplinary query blocks](disciplinary-query-blocks.md)
 - [Database plan](database-plan.md)
 - [Precision-test plan and execution record](precision-test-plan.md)
+- [Precision-test log](precision-test-log.md)
 - [Full-text access policy](full-text-access-policy.md)
 - [Screening plan](screening-plan.md)
 - [Extraction revisions](extraction-revisions.md)
@@ -42,4 +43,3 @@ Pilot B, comparative living systems, canonical claim formation, evidence grading
 - **Discovery queries:** the closed orientation pass recorded in [`discovery/executed-search-log.md`](../discovery/executed-search-log.md).
 - **Precision tests:** small sampled executions labelled **PRECISION TEST — NOT FULL SEARCH** and recorded here only to assess query behaviour.
 - **Frozen full-search queries:** future authorised strings recorded in [`query-freeze-record.md`](query-freeze-record.md); they are not executed as the full search in this task.
-
